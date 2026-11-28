@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Progettare una piattaforma frontend moderna: quando le decisioni contano più del codice](https://dev.to/frontendfacile/progettare-una-piattaforma-frontend-moderna-quando-le-decisioni-contano-piu-del-codice-1efp)
-- [Upstream Vendor SPF Lookup Bloat: Why Your Record Breaks When Third Parties Rotate IPs](https://dev.to/bwoud/upstream-vendor-spf-lookup-bloat-why-your-record-breaks-when-third-parties-rotate-ips-1576)
-- [Build a Memory Card Game with JavaScript](https://dev.to/arhan_khan/build-a-memory-card-game-with-javascript-1jf1)
-- [Someone did their own Internet Download Manager: Mister Download Manager, written in Rust](https://dev.to/ididmyown/someone-did-their-own-internet-download-manager-mister-download-manager-written-in-rust-3cdi)
-- [Treating AI as a First-Class Data Consumer](https://dev.to/ben_watson_data/treating-ai-as-a-first-class-data-consumer-3n2k)
+- [EyeDOM: Click Any Broken CSS/DOM Element and Stream It Straight to Your AI Agent via MCP &lpar;No Extension&rpar;](https://dev.to/cosmicrouter/eyedom-click-any-broken-cssdom-element-and-stream-it-straight-to-your-ai-agent-via-mcp-no-1h05)
+- [We are Stuck In an Infinite Loop of Building &amp; Destroying God](https://dev.to/wiseai/we-are-stuck-in-an-infinite-loop-of-building-destroying-god-1h14)
+- [FiftyOne&#39;s 80 Title Matches Are a Dataset Review Queue](https://dev.to/kozhevniko/fiftyones-80-title-matches-are-a-dataset-review-queue-e3p)
+- [AI Daily Digest · November 29, 2026: OpenAI Countersues Apple, SpaceX Sells Compute to Google, and Kenya Writes Rules for Agent Payments](https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg)
+- [Persistent Docker Deployments on an Ubuntu VPS &lpar;Volumes, Traefik, Backups&rpar;](https://dev.to/flashrdp/persistent-docker-deployments-on-an-ubuntu-vps-volumes-traefik-backups-hmj)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
