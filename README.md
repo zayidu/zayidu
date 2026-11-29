@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Investigation | CSES - Algoritmit ongelmanratkaisussa](https://dev.to/guhan29/investigation-cses-algoritmit-ongelmanratkaisussa-14cn)
-- [Building a Local-First, WebRTC P2P + TinyBase CRDT Platform for Offline Robotics Arenas &lpar;Zero Cloud Cost&rpar;](https://dev.to/lucalmz/building-a-local-first-webrtc-p2p-tinybase-crdt-platform-for-offline-robotics-arenas-zero-cloud-4dfk)
-- [Flight Discount | CSES - Algoritmit ongelmanratkaisussa](https://dev.to/guhan29/flight-discount-cses-algoritmit-ongelmanratkaisussa-2lf5)
-- [Your Form Design Fails the Moment the User Hits Refresh](https://dev.to/nurrehman/your-form-design-fails-the-moment-the-user-hits-refresh-5523)
-- [Building Roads | CSES - Algoritmit ongelmanratkaisussa](https://dev.to/guhan29/building-roads-cses-algoritmit-ongelmanratkaisussa-1gm6)
+- [Your WhatsApp Number Got Banned for Sending Order Updates. Here Is Why.](https://dev.to/getdropflow/your-whatsapp-number-got-banned-for-sending-order-updates-here-is-why-f32)
+- [Offsite backups for self-hosted n8n: restic, Cloudflare R2 and a restore test](https://dev.to/kubmeta/offsite-backups-for-self-hosted-n8n-restic-cloudflare-r2-and-a-restore-test-57e4)
+- [Looking for contributors worldwide: an open-source PaaS for your own servers &lpar;Go, TypeScript, Angular, DevOps&rpar;](https://dev.to/samuelmbabhazi/-117g)
+- [Confluence Cloud: child pages don&#39;t inherit edit restrictions. Here are your options](https://dev.to/ritompuzari/confluence-cloud-child-pages-dont-inherit-edit-restrictions-here-are-your-options-5dpa)
+- [Designing the Human Handoff for AI Phone Agents: A Practical Checklist](https://dev.to/glovecars/designing-the-human-handoff-for-ai-phone-agents-a-practical-checklist-22cc)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
