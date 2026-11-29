@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [EyeDOM: Click Any Broken CSS/DOM Element and Stream It Straight to Your AI Agent via MCP &lpar;No Extension&rpar;](https://dev.to/cosmicrouter/eyedom-click-any-broken-cssdom-element-and-stream-it-straight-to-your-ai-agent-via-mcp-no-1h05)
-- [We are Stuck In an Infinite Loop of Building &amp; Destroying God](https://dev.to/wiseai/we-are-stuck-in-an-infinite-loop-of-building-destroying-god-1h14)
-- [FiftyOne&#39;s 80 Title Matches Are a Dataset Review Queue](https://dev.to/kozhevniko/fiftyones-80-title-matches-are-a-dataset-review-queue-e3p)
-- [AI Daily Digest · November 29, 2026: OpenAI Countersues Apple, SpaceX Sells Compute to Google, and Kenya Writes Rules for Agent Payments](https://dev.to/hiroki-ii-ai/ai-daily-digest-november-29-2026-openai-countersues-apple-spacex-sells-compute-to-google-and-2nhg)
-- [Persistent Docker Deployments on an Ubuntu VPS &lpar;Volumes, Traefik, Backups&rpar;](https://dev.to/flashrdp/persistent-docker-deployments-on-an-ubuntu-vps-volumes-traefik-backups-hmj)
+- [Weekly #49-2026: Drupal&#39;s Exploited Patch Gap, Do Coding Agents Over-Edit?, the Hex Breach, Laravel 13.44, the 2026 Job Market](https://dev.to/weekly/weekly-49-2026-drupals-exploited-patch-gap-do-coding-agents-over-edit-the-hex-breach-laravel-5gn6)
+- [Your first Sandscale sandbox from Codex: config.toml, login and a Go command in a microVM](https://dev.to/sandscale/your-first-sandscale-sandbox-from-codex-configtoml-login-and-a-go-command-in-a-microvm-1i9f)
+- [One Gesture, Two Opposite Meanings: Designing a Stealth Game Around a Single Input](https://dev.to/leo_wong_12555ba8c901c8ce/one-gesture-two-opposite-meanings-designing-a-stealth-game-around-a-single-input-1mmp)
+- [Migrating Google&#39;s A2UI Compose Renderer to Kotlin Multiplatform](https://dev.to/2bab/migrating-googles-a2ui-compose-renderer-to-kotlin-multiplatform-54bd)
+- [Bí kíp thiết kế hệ thống cho startup: Đao to búa lớn ngay từ đầu hay &quot;Scale as you need&quot;?](https://dev.to/dieupxse/bi-kip-thiet-ke-he-thong-cho-startup-dao-to-bua-lon-ngay-tu-dau-hay-scale-as-you-need-5h41)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
