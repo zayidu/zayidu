@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Flutter QR Code Scanner in 20 Minutes](https://dev.to/uzairxdev/flutter-qr-code-scanner-in-20-minutes-3ae6)
-- [How to use Pinecall: build your first voice receptionist, from install to first simulated call](https://dev.to/sugukavi/how-to-use-pinecall-build-your-first-voice-receptionist-from-install-to-first-simulated-call-1g7m)
-- [BugHunter Has 85 Skills, But Your Agent Still Can&#39;t Read a Scanned Document](https://dev.to/fenju_fu/bughunter-has-85-skills-but-your-agent-still-cant-read-a-scanned-document-15bf)
-- [Learning to Turn a Table into a Program with CS50R](https://dev.to/landisaac1/learning-to-turn-a-table-into-a-program-with-cs50r-27ko)
-- [ERPNext v16.61: Quotations Now Check Blanket Orders Before Save](https://dev.to/ao_plus_ff7363ccc30b88e8c/erpnext-v1661-quotations-now-check-blanket-orders-before-save-1fdp)
+- [Why Android Data Trackers Don&#39;t Need a Local VPN &lpar;and How I Replaced My Data Manager&rpar;](https://dev.to/_b11e1ad01378eddf05ae/why-android-data-trackers-dont-need-a-local-vpn-and-how-i-replaced-my-data-manager-1ekj)
+- [Qwen4-Max Tests Whether Cheaper AI Work Is Better AI](https://dev.to/spaisee/qwen4-max-tests-whether-cheaper-ai-work-is-better-ai-56c1)
+- [Membangun WariPOS: Solusi Kasir Digital Terpadu untuk UMKM dengan Supabase dan Kotlin](https://dev.to/ihwal_maulana_b9b1e37b1cf/membangun-waripos-solusi-kasir-digital-terpadu-untuk-umkm-dengan-supabase-dan-kotlin-3h45)
+- [From an Obsidian Vault to a Knowledge Package Your Assistant Can Mount — in 15 Minutes](https://dev.to/chaoscypherinc/from-an-obsidian-vault-to-a-knowledge-package-your-assistant-can-mount-in-15-minutes-4k72)
+- [Extracting Embedded Photographs from Home Scanner PDFs Locally in the Browser &lpar;and Fixing a 4K Canvas HTTP 413&rpar;](https://dev.to/miles_thorne_bc473686ca83/extracting-embedded-photographs-from-home-scanner-pdfs-locally-in-the-browser-and-fixing-a-4k-330o)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
