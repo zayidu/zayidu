@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Your WhatsApp Number Got Banned for Sending Order Updates. Here Is Why.](https://dev.to/getdropflow/your-whatsapp-number-got-banned-for-sending-order-updates-here-is-why-f32)
-- [Offsite backups for self-hosted n8n: restic, Cloudflare R2 and a restore test](https://dev.to/kubmeta/offsite-backups-for-self-hosted-n8n-restic-cloudflare-r2-and-a-restore-test-57e4)
-- [Looking for contributors worldwide: an open-source PaaS for your own servers &lpar;Go, TypeScript, Angular, DevOps&rpar;](https://dev.to/samuelmbabhazi/-117g)
-- [Confluence Cloud: child pages don&#39;t inherit edit restrictions. Here are your options](https://dev.to/ritompuzari/confluence-cloud-child-pages-dont-inherit-edit-restrictions-here-are-your-options-5dpa)
-- [Designing the Human Handoff for AI Phone Agents: A Practical Checklist](https://dev.to/glovecars/designing-the-human-handoff-for-ai-phone-agents-a-practical-checklist-22cc)
+- [Flutter QR Code Scanner in 20 Minutes](https://dev.to/uzairxdev/flutter-qr-code-scanner-in-20-minutes-3ae6)
+- [How to use Pinecall: build your first voice receptionist, from install to first simulated call](https://dev.to/sugukavi/how-to-use-pinecall-build-your-first-voice-receptionist-from-install-to-first-simulated-call-1g7m)
+- [BugHunter Has 85 Skills, But Your Agent Still Can&#39;t Read a Scanned Document](https://dev.to/fenju_fu/bughunter-has-85-skills-but-your-agent-still-cant-read-a-scanned-document-15bf)
+- [Learning to Turn a Table into a Program with CS50R](https://dev.to/landisaac1/learning-to-turn-a-table-into-a-program-with-cs50r-27ko)
+- [ERPNext v16.61: Quotations Now Check Blanket Orders Before Save](https://dev.to/ao_plus_ff7363ccc30b88e8c/erpnext-v1661-quotations-now-check-blanket-orders-before-save-1fdp)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
