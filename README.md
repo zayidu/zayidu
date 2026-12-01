@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Why Android Data Trackers Don&#39;t Need a Local VPN &lpar;and How I Replaced My Data Manager&rpar;](https://dev.to/_b11e1ad01378eddf05ae/why-android-data-trackers-dont-need-a-local-vpn-and-how-i-replaced-my-data-manager-1ekj)
-- [Qwen4-Max Tests Whether Cheaper AI Work Is Better AI](https://dev.to/spaisee/qwen4-max-tests-whether-cheaper-ai-work-is-better-ai-56c1)
-- [Membangun WariPOS: Solusi Kasir Digital Terpadu untuk UMKM dengan Supabase dan Kotlin](https://dev.to/ihwal_maulana_b9b1e37b1cf/membangun-waripos-solusi-kasir-digital-terpadu-untuk-umkm-dengan-supabase-dan-kotlin-3h45)
-- [From an Obsidian Vault to a Knowledge Package Your Assistant Can Mount — in 15 Minutes](https://dev.to/chaoscypherinc/from-an-obsidian-vault-to-a-knowledge-package-your-assistant-can-mount-in-15-minutes-4k72)
-- [Extracting Embedded Photographs from Home Scanner PDFs Locally in the Browser &lpar;and Fixing a 4K Canvas HTTP 413&rpar;](https://dev.to/miles_thorne_bc473686ca83/extracting-embedded-photographs-from-home-scanner-pdfs-locally-in-the-browser-and-fixing-a-4k-330o)
+- [Generating Dynamic Open Graph Images in a Next.js 13 App Router &lpar;ai‑business‑academy&rpar;](https://dev.to/zaerohell/generating-dynamic-open-graph-images-in-a-nextjs-13-app-router-ai-business-academy-1hbm)
+- [Does Watching Lectures at 2 Speed Actually Help You Learn Faster?](https://dev.to/devin_smith_deebe697da649/does-watching-lectures-at-2x-speed-actually-help-you-learn-faster-4cmi)
+- [Intune Maintenance Windows for Windows Updates: What MC1574383 Changes](https://dev.to/epifive/intune-maintenance-windows-for-windows-updates-what-mc1574383-changes-m8o)
+- [Audit-First ZIP Exports: Node.js Workers, Multipart Storage, and Link Policy](https://dev.to/riftg84/audit-first-zip-exports-nodejs-workers-multipart-storage-and-link-policy-b1n)
+- [The Request Was Approved. But Which Version Did the Manager Approve?](https://dev.to/testers_hub_c12fc7ee590d1/the-request-was-approved-but-which-version-did-the-manager-approve-48e9)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
