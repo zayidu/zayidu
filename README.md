@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Generating Dynamic Open Graph Images in a Next.js 13 App Router &lpar;ai‑business‑academy&rpar;](https://dev.to/zaerohell/generating-dynamic-open-graph-images-in-a-nextjs-13-app-router-ai-business-academy-1hbm)
-- [Does Watching Lectures at 2 Speed Actually Help You Learn Faster?](https://dev.to/devin_smith_deebe697da649/does-watching-lectures-at-2x-speed-actually-help-you-learn-faster-4cmi)
-- [Intune Maintenance Windows for Windows Updates: What MC1574383 Changes](https://dev.to/epifive/intune-maintenance-windows-for-windows-updates-what-mc1574383-changes-m8o)
-- [Audit-First ZIP Exports: Node.js Workers, Multipart Storage, and Link Policy](https://dev.to/riftg84/audit-first-zip-exports-nodejs-workers-multipart-storage-and-link-policy-b1n)
-- [The Request Was Approved. But Which Version Did the Manager Approve?](https://dev.to/testers_hub_c12fc7ee590d1/the-request-was-approved-but-which-version-did-the-manager-approve-48e9)
+- [Private Avatar Storage: Signed URL vs Public CDN for Auth App Profile Images](https://dev.to/paswkeria/private-avatar-storage-signed-url-vs-public-cdn-for-auth-app-profile-images-8ap)
+- [Tolkens: the savior and the problem.](https://dev.to/catundanatalia/tolkens-the-savior-and-the-problem-cej)
+- [Slicing 3D STL Meshes into Closed AutoCAD R12 DXF Polylines &amp; Stacked Laser Contour Sheets in Pure TypeScript](https://dev.to/cutpathcad/slicing-3d-stl-meshes-into-closed-autocad-r12-dxf-polylines-stacked-laser-contour-sheets-in-pure-2lpn)
+- [PostgreSQL failover drill with Patroni: 35 seconds, 0 lost writes](https://dev.to/moveinfra-eu/postgresql-failover-drill-with-patroni-35-seconds-0-lost-writes-45ib)
+- [I built a country filter for remote contracts. Here’s what I’m testing.](https://dev.to/alexandr_68cf28cfb415059f/i-built-a-country-filter-for-remote-contracts-heres-what-im-testing-i59)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
