@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Private Avatar Storage: Signed URL vs Public CDN for Auth App Profile Images](https://dev.to/paswkeria/private-avatar-storage-signed-url-vs-public-cdn-for-auth-app-profile-images-8ap)
-- [Tolkens: the savior and the problem.](https://dev.to/catundanatalia/tolkens-the-savior-and-the-problem-cej)
-- [Slicing 3D STL Meshes into Closed AutoCAD R12 DXF Polylines &amp; Stacked Laser Contour Sheets in Pure TypeScript](https://dev.to/cutpathcad/slicing-3d-stl-meshes-into-closed-autocad-r12-dxf-polylines-stacked-laser-contour-sheets-in-pure-2lpn)
-- [PostgreSQL failover drill with Patroni: 35 seconds, 0 lost writes](https://dev.to/moveinfra-eu/postgresql-failover-drill-with-patroni-35-seconds-0-lost-writes-45ib)
-- [I built a country filter for remote contracts. Here’s what I’m testing.](https://dev.to/alexandr_68cf28cfb415059f/i-built-a-country-filter-for-remote-contracts-heres-what-im-testing-i59)
+- [Parametric CNC Self-Cleaning Blast Gate, 80mm Magnetic Dust Shoe &amp; Thien Baffle DXF Generator](https://dev.to/cutpathcad/parametric-cnc-self-cleaning-blast-gate-80mm-magnetic-dust-shoe-thien-baffle-dxf-generator-4lb1)
+- [The most-starred Codex and Claude plugins for code review and testing &lpar;Dec 2026&rpar;](https://dev.to/pickaplugin/the-most-starred-codex-and-claude-plugins-for-code-review-and-testing-dec-2026-91n)
+- [From 0 to 13 Published Products in One Night: My Gumroad Automation Stack](https://dev.to/kai_dev/from-0-to-13-published-products-in-one-night-my-gumroad-automation-stack-1af3)
+- [Stripe Webhook Handler Processes the Same Event Twice: Idempotency With a Postgres Unique Constraint](https://dev.to/libme/stripe-webhook-handler-processes-the-same-event-twice-idempotency-with-a-postgres-unique-constraint-4cg6)
+- [RLVB Uses Exact Posteriors to Teach Agents When to Stop Gathering Evidence](https://dev.to/aimodels-fyi/rlvb-uses-exact-posteriors-to-teach-agents-when-to-stop-gathering-evidence-3f81)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
