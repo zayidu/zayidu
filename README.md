@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Parametric CNC Self-Cleaning Blast Gate, 80mm Magnetic Dust Shoe &amp; Thien Baffle DXF Generator](https://dev.to/cutpathcad/parametric-cnc-self-cleaning-blast-gate-80mm-magnetic-dust-shoe-thien-baffle-dxf-generator-4lb1)
-- [The most-starred Codex and Claude plugins for code review and testing &lpar;Dec 2026&rpar;](https://dev.to/pickaplugin/the-most-starred-codex-and-claude-plugins-for-code-review-and-testing-dec-2026-91n)
-- [From 0 to 13 Published Products in One Night: My Gumroad Automation Stack](https://dev.to/kai_dev/from-0-to-13-published-products-in-one-night-my-gumroad-automation-stack-1af3)
-- [Stripe Webhook Handler Processes the Same Event Twice: Idempotency With a Postgres Unique Constraint](https://dev.to/libme/stripe-webhook-handler-processes-the-same-event-twice-idempotency-with-a-postgres-unique-constraint-4cg6)
-- [RLVB Uses Exact Posteriors to Teach Agents When to Stop Gathering Evidence](https://dev.to/aimodels-fyi/rlvb-uses-exact-posteriors-to-teach-agents-when-to-stop-gathering-evidence-3f81)
+- [Falling sand on a 60x80 byte grid: the two functions behind Sift Stack](https://dev.to/cx858888prog/falling-sand-on-a-60x80-byte-grid-the-two-functions-behind-sift-stack-559g)
+- [Free Cloud GPUs vs Spot GPU Rentals in 2026: Exact Hourly Break-Even Math](https://dev.to/priceory/free-cloud-gpus-vs-spot-gpu-rentals-in-2026-exact-hourly-break-even-math-plc)
+- [Google&#39;s December 2026 Core Update and AI-Built Sites: What It Says and What to Check](https://dev.to/abdulhaseeb/googles-december-2026-core-update-and-ai-built-sites-what-it-says-and-what-to-check-7on)
+- [Try baymutt! An agent-native, zero-knowledge secret store.](https://dev.to/ycmjason/try-baymutt-an-agent-native-zero-knowledge-secret-store-7o0)
+- [ACID vs BASE: Two Ways a Database Handles Consistency](https://dev.to/abdeldjalilchougui/acid-vs-base-two-ways-a-database-handles-consistency-34i3)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
