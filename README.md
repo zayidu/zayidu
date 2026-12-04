@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [How I Built a Kruti Dev to Unicode &lpar;Mangal&rpar; Converter in Plain JavaScript](https://dev.to/typingpariksha/how-i-built-a-kruti-dev-to-unicode-mangal-converter-in-plain-javascript-4j5f)
-- [I broke our price code 35 ways and 26 were caught: the nine survivors, and the one that moves a price by seven shekels](https://dev.to/daniel_pertu/i-broke-our-price-code-35-ways-and-26-were-caught-the-nine-survivors-and-the-one-that-moves-a-3nfj)
-- [Our desktop app swallows 58 errors on purpose, and nine of the silent ones do not say why](https://dev.to/daniel_pertu/our-desktop-app-swallows-58-errors-on-purpose-and-nine-of-the-silent-ones-do-not-say-why-2dnh)
-- [I counted the import sites of every dependency we declare, and one has had none since the first commit](https://dev.to/daniel_pertu/i-counted-the-import-sites-of-every-dependency-we-declare-and-one-has-had-none-since-the-first-1oin)
-- [Our privacy page gained a paragraph on 1 December and still says it was last updated on 30 November](https://dev.to/daniel_pertu/our-privacy-page-gained-a-paragraph-on-1-december-and-still-says-it-was-last-updated-on-30-november-134i)
+- [The Hidden Risk Debt of Crypto: Why Transaction Security Should Be Designed Into Your Product](https://dev.to/telegraph_news/the-hidden-risk-debt-of-crypto-why-transaction-security-should-be-designed-into-your-product-2lj)
+- [7 Things to Know About Windows 11&#39;s New Search and Its Optional Copilot Layer](https://dev.to/mango7777/7-things-to-know-about-windows-11s-new-search-and-its-optional-copilot-layer-2i3)
+- [Job referrals: why 6% of applicants became 29% of hires, and what that means for you](https://dev.to/bhavishya_singla_05a678e6/job-referrals-why-6-of-applicants-became-29-of-hires-and-what-that-means-for-you-1n2g)
+- [Why I Stopped Sending Cold Resumes and Shipped 5 Live Clickable Client Prototypes Instead](https://dev.to/vlad61758eng/why-i-stopped-sending-cold-resumes-and-shipped-5-live-clickable-client-prototypes-instead-ea1)
+- [How We Built 147 Client-Side PDF, OCR &amp; Image Tools Without Uploading User Files](https://dev.to/dheeraj_patel_9579530d848/how-we-built-147-client-side-pdf-ocr-image-tools-without-uploading-user-files-5h59)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
