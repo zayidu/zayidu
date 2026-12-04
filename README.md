@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Falling sand on a 60x80 byte grid: the two functions behind Sift Stack](https://dev.to/cx858888prog/falling-sand-on-a-60x80-byte-grid-the-two-functions-behind-sift-stack-559g)
-- [Free Cloud GPUs vs Spot GPU Rentals in 2026: Exact Hourly Break-Even Math](https://dev.to/priceory/free-cloud-gpus-vs-spot-gpu-rentals-in-2026-exact-hourly-break-even-math-plc)
-- [Google&#39;s December 2026 Core Update and AI-Built Sites: What It Says and What to Check](https://dev.to/abdulhaseeb/googles-december-2026-core-update-and-ai-built-sites-what-it-says-and-what-to-check-7on)
-- [Try baymutt! An agent-native, zero-knowledge secret store.](https://dev.to/ycmjason/try-baymutt-an-agent-native-zero-knowledge-secret-store-7o0)
-- [ACID vs BASE: Two Ways a Database Handles Consistency](https://dev.to/abdeldjalilchougui/acid-vs-base-two-ways-a-database-handles-consistency-34i3)
+- [How I Built a Kruti Dev to Unicode &lpar;Mangal&rpar; Converter in Plain JavaScript](https://dev.to/typingpariksha/how-i-built-a-kruti-dev-to-unicode-mangal-converter-in-plain-javascript-4j5f)
+- [I broke our price code 35 ways and 26 were caught: the nine survivors, and the one that moves a price by seven shekels](https://dev.to/daniel_pertu/i-broke-our-price-code-35-ways-and-26-were-caught-the-nine-survivors-and-the-one-that-moves-a-3nfj)
+- [Our desktop app swallows 58 errors on purpose, and nine of the silent ones do not say why](https://dev.to/daniel_pertu/our-desktop-app-swallows-58-errors-on-purpose-and-nine-of-the-silent-ones-do-not-say-why-2dnh)
+- [I counted the import sites of every dependency we declare, and one has had none since the first commit](https://dev.to/daniel_pertu/i-counted-the-import-sites-of-every-dependency-we-declare-and-one-has-had-none-since-the-first-1oin)
+- [Our privacy page gained a paragraph on 1 December and still says it was last updated on 30 November](https://dev.to/daniel_pertu/our-privacy-page-gained-a-paragraph-on-1-december-and-still-says-it-was-last-updated-on-30-november-134i)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
