@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [How to put a REST API in front of a legacy database without exposing the database](https://dev.to/franrtorres77/how-to-put-a-rest-api-in-front-of-a-legacy-database-without-exposing-the-database-amm)
-- [Our web manifest sets a black splash screen and points at a black logo on a transparent background](https://dev.to/daniel_pertu/our-web-manifest-sets-a-black-splash-screen-and-points-at-a-black-logo-on-a-transparent-background-3332)
-- [GLM-5.4 for Three.js Frontend Work: Two Tasks, One Pass, 2.3x the Wait](https://dev.to/buluo/glm-54-for-threejs-frontend-work-two-tasks-one-pass-23x-the-wait-3143)
-- [Five sites carry the same file, one line differs, and a typed key stops a site listing itself as its own sibling](https://dev.to/daniel_pertu/five-sites-carry-the-same-file-one-line-differs-and-a-typed-key-stops-a-site-listing-itself-as-3dig)
-- [Gemini 3.8 vs. Gemini 4 Hydrogen in Antigravity 2.0: Was the Replacement Worth It?](https://dev.to/necoz/gemini-38-vs-gemini-4-hydrogen-in-antigravity-20-was-the-replacement-worth-it-ln7)
+- [Engineering Nabd Masr: Reaching 94.99% Mean AUROC on 14-Pathology Clinical Chest X-Rays with RAD-DINO &amp; Platt Calibration](https://dev.to/nbrain/engineering-nabd-masr-reaching-9499-mean-auroc-on-14-pathology-clinical-chest-x-rays-with-d7l)
+- [We pasted the same 90-word text with 15 facts into two free paraphrasers. One run lost 4 facts.](https://dev.to/fromtechie/we-pasted-the-same-90-word-text-with-15-facts-into-two-free-paraphrasers-one-run-lost-4-facts-3m85)
+- [A Coverage Number Is Not Proof](https://dev.to/marcusykim/a-coverage-number-is-not-proof-2b4g)
+- [Node.js Attachment Security — Binding SMS and Email OTP Login to Report Evidence](https://dev.to/uriahhawkins5489/nodejs-attachment-security-binding-sms-and-email-otp-login-to-report-evidence-3fpa)
+- [Guidage, autonomie et IA : ce que dit la recherche](https://dev.to/kaberadavid/guidage-autonomie-et-ia-ce-que-dit-la-recherche-10lg)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
