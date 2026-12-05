@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [When the Feature Is Flawless But the Underlying Code Is a Technical Wasteland](https://dev.to/yunkhngn/when-the-feature-is-flawless-but-the-underlying-code-is-a-technical-wasteland-2mi5)
-- [Claude Code API key setup: from first login to a cloud server](https://dev.to/alwaysagent/claude-code-api-key-setup-from-first-login-to-a-cloud-server-3ioj)
-- [We let 3 Claude models play Split or Steal for $1,000,000. Haiku lied.](https://dev.to/agentyak/we-let-3-claude-models-play-split-or-steal-for-1000000-haiku-lied-17dg)
-- [Chrome Extension Incognito Mode: Choosing a Manifest Value](https://dev.to/extensionbooster/chrome-extension-incognito-mode-choosing-a-manifest-value-41j7)
-- [Yapay Zeka Ajanının Ön Uç Çalışmasını Telefonunuzda Nasıl Önizleyebilirsiniz](https://dev.to/tobiass_hoffmann/yapay-zeka-ajaninin-on-uc-calismasini-telefonunuzda-nasil-onizleyebilirsiniz-3jlo)
+- [How to put a REST API in front of a legacy database without exposing the database](https://dev.to/franrtorres77/how-to-put-a-rest-api-in-front-of-a-legacy-database-without-exposing-the-database-amm)
+- [Our web manifest sets a black splash screen and points at a black logo on a transparent background](https://dev.to/daniel_pertu/our-web-manifest-sets-a-black-splash-screen-and-points-at-a-black-logo-on-a-transparent-background-3332)
+- [GLM-5.4 for Three.js Frontend Work: Two Tasks, One Pass, 2.3x the Wait](https://dev.to/buluo/glm-54-for-threejs-frontend-work-two-tasks-one-pass-23x-the-wait-3143)
+- [Five sites carry the same file, one line differs, and a typed key stops a site listing itself as its own sibling](https://dev.to/daniel_pertu/five-sites-carry-the-same-file-one-line-differs-and-a-typed-key-stops-a-site-listing-itself-as-3dig)
+- [Gemini 3.8 vs. Gemini 4 Hydrogen in Antigravity 2.0: Was the Replacement Worth It?](https://dev.to/necoz/gemini-38-vs-gemini-4-hydrogen-in-antigravity-20-was-the-replacement-worth-it-ln7)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
