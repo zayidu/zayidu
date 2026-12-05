@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [The Hidden Risk Debt of Crypto: Why Transaction Security Should Be Designed Into Your Product](https://dev.to/telegraph_news/the-hidden-risk-debt-of-crypto-why-transaction-security-should-be-designed-into-your-product-2lj)
-- [7 Things to Know About Windows 11&#39;s New Search and Its Optional Copilot Layer](https://dev.to/mango7777/7-things-to-know-about-windows-11s-new-search-and-its-optional-copilot-layer-2i3)
-- [Job referrals: why 6% of applicants became 29% of hires, and what that means for you](https://dev.to/bhavishya_singla_05a678e6/job-referrals-why-6-of-applicants-became-29-of-hires-and-what-that-means-for-you-1n2g)
-- [Why I Stopped Sending Cold Resumes and Shipped 5 Live Clickable Client Prototypes Instead](https://dev.to/vlad61758eng/why-i-stopped-sending-cold-resumes-and-shipped-5-live-clickable-client-prototypes-instead-ea1)
-- [How We Built 147 Client-Side PDF, OCR &amp; Image Tools Without Uploading User Files](https://dev.to/dheeraj_patel_9579530d848/how-we-built-147-client-side-pdf-ocr-image-tools-without-uploading-user-files-5h59)
+- [When the Feature Is Flawless But the Underlying Code Is a Technical Wasteland](https://dev.to/yunkhngn/when-the-feature-is-flawless-but-the-underlying-code-is-a-technical-wasteland-2mi5)
+- [Claude Code API key setup: from first login to a cloud server](https://dev.to/alwaysagent/claude-code-api-key-setup-from-first-login-to-a-cloud-server-3ioj)
+- [We let 3 Claude models play Split or Steal for $1,000,000. Haiku lied.](https://dev.to/agentyak/we-let-3-claude-models-play-split-or-steal-for-1000000-haiku-lied-17dg)
+- [Chrome Extension Incognito Mode: Choosing a Manifest Value](https://dev.to/extensionbooster/chrome-extension-incognito-mode-choosing-a-manifest-value-41j7)
+- [Yapay Zeka Ajanının Ön Uç Çalışmasını Telefonunuzda Nasıl Önizleyebilirsiniz](https://dev.to/tobiass_hoffmann/yapay-zeka-ajaninin-on-uc-calismasini-telefonunuzda-nasil-onizleyebilirsiniz-3jlo)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
