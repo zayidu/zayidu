@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Engineering Nabd Masr: Reaching 94.99% Mean AUROC on 14-Pathology Clinical Chest X-Rays with RAD-DINO &amp; Platt Calibration](https://dev.to/nbrain/engineering-nabd-masr-reaching-9499-mean-auroc-on-14-pathology-clinical-chest-x-rays-with-d7l)
-- [We pasted the same 90-word text with 15 facts into two free paraphrasers. One run lost 4 facts.](https://dev.to/fromtechie/we-pasted-the-same-90-word-text-with-15-facts-into-two-free-paraphrasers-one-run-lost-4-facts-3m85)
-- [A Coverage Number Is Not Proof](https://dev.to/marcusykim/a-coverage-number-is-not-proof-2b4g)
-- [Node.js Attachment Security — Binding SMS and Email OTP Login to Report Evidence](https://dev.to/uriahhawkins5489/nodejs-attachment-security-binding-sms-and-email-otp-login-to-report-evidence-3fpa)
-- [Guidage, autonomie et IA : ce que dit la recherche](https://dev.to/kaberadavid/guidage-autonomie-et-ia-ce-que-dit-la-recherche-10lg)
+- [Why Your 5-Axis Tool Tip Drifts — and the One Comparison That Shows It](https://dev.to/cncsvip/why-your-5-axis-tool-tip-drifts-and-the-one-comparison-that-shows-it-c58)
+- [FLUX 3 Image Klein on a 16 GB laptop GPU: seconds per image and peak VRAM, measured](https://dev.to/giggadev/flux-3-image-klein-on-a-16-gb-laptop-gpu-seconds-per-image-and-peak-vram-measured-3pc4)
+- [Your API Endpoint Got Slow and Nobody Knows Why: 8 Mac Tools I&#39;d Chain to Profile It With an AI Agent &lpar;2026&rpar;](https://dev.to/jeff_feldman_7ab3898/your-api-endpoint-got-slow-and-nobody-knows-why-8-mac-tools-id-chain-to-profile-it-with-an-ai-3ll8)
+- [我把收藏夹里 12 个 AI 工具挨个点了一遍，剩 7 个还活着](https://dev.to/360skill/wo-ba-shou-cang-jia-li-12-ge-ai-gong-ju-ai-ge-dian-liao-bian-sheng-7-ge-huan-huo-zhao-1mp9)
+- [Day 3: Fixing Telemetry Pollution, Adding 1-Click Micro-Feedback &amp; Opening a Live Builder Guestbook](https://dev.to/suyuelab/day-3-fixing-telemetry-pollution-adding-1-click-micro-feedback-opening-a-live-builder-guestbook-2d9p)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
