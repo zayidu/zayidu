@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [AWS Data Engineer Associate &lpar;DEA-C01&rpar; Notes #3: DynamoDB, Aurora, Purpose-Built Databases and Redshift](https://dev.to/techmahato/aws-data-engineer-associate-dea-c01-notes-3-dynamodb-aurora-purpose-built-databases-and-9ag)
-- [AWS Data Engineer Associate &lpar;DEA-C01&rpar; Notes #2: S3, S3 Tables, EBS, EFS and AWS Backup](https://dev.to/techmahato/aws-data-engineer-associate-dea-c01-notes-2-s3-s3-tables-ebs-efs-and-aws-backup-22de)
-- [AWS Data Engineer Associate &lpar;DEA-C01&rpar; Notes #1: Data Engineering Fundamentals](https://dev.to/techmahato/aws-data-engineer-associate-dea-c01-notes-1-data-engineering-fundamentals-34ln)
-- [What Is an AI Receptionist? How It Works, Use Cases and Setup](https://dev.to/piyuzz/what-is-an-ai-receptionist-how-it-works-use-cases-and-setup-887)
-- [Getting Started with NumPy: Understanding Numerical Computing in Python](https://dev.to/lesanaipei/-getting-started-with-numpy-understanding-numerical-computing-in-python-d01)
+- [Building Tool-Calling AI Agents with LangChain, LangGraph, Gemini and PostgreSQL | AI Engineering Series #5](https://dev.to/jayakrishna_chadalawada/building-tool-calling-ai-agents-with-langchain-langgraph-gemini-and-postgresql-ai-engineering-159a)
+- [Designing a Scalable Banking Microservices Architecture](https://dev.to/ramthearchitect/designing-a-scalable-banking-microservices-architecture-4l93)
+- [Why AI-written code drifts from the design, and how to check it](https://dev.to/skeletiq/why-ai-written-code-drifts-from-the-design-and-how-to-check-it-54fn)
+- [Run Your Nightly LLM Evals at Half Price: Claude&#39;s Message Batches API and the 5 Traps to Avoid](https://dev.to/mvplab/run-your-nightly-llm-evals-at-half-price-claudes-message-batches-api-and-the-5-traps-to-avoid-50a7)
+- [Shipping an AI Mobile App in Expo &lpar;React Native&rpar;: Streaming SSE, Custom Markdown AST, Token Budgets &amp; RevenueCat](https://dev.to/yunseokseo/shipping-an-ai-mobile-app-in-expo-react-native-streaming-sse-custom-markdown-ast-token-budgets-2gmo)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
