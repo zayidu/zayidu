@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [From a 1997 aquarium forum to the Android store: how I built and shipped an app in 60 days](https://dev.to/dadado/from-a-1997-aquarium-forum-to-the-android-store-how-i-built-and-shipped-an-app-in-60-days-bed)
-- [Healthtech Vector Upserts: Fixing Dimension Mismatch Before Relevance Reranking](https://dev.to/caspianhayes3586/healthtech-vector-upserts-fixing-dimension-mismatch-before-relevance-reranking-4da)
-- [Extracting ZUGFeRD PDF/A-3 XML in Node.js Without Heavy Dependencies &lpar;Plus XXE &amp; Zip Bomb Guards&rpar;](https://dev.to/s_l_d1e1e748350b92d29c733/extracting-zugferd-pdfa-3-xml-in-nodejs-without-heavy-dependencies-plus-xxe-zip-bomb-guards-4f0j)
-- [n8n Queue Mode: Worker Scaling, Concurrency Controls, and Test Setup](https://dev.to/jangwook_kim_e31e7291ad98/n8n-queue-mode-worker-scaling-concurrency-controls-and-test-setup-d33)
-- [Five Gold Strategies, 802 Months and the Correlation That Killed the Diversification Argument](https://dev.to/auriagold8653/five-gold-strategies-802-months-and-the-correlation-that-killed-the-diversification-argument-1629)
+- [Launching a Crypto Exchange in Nigeria: 5 BD Lessons](https://dev.to/oluwaseyi_oshunwusi_e168a/launching-a-crypto-exchange-in-nigeria-5-bd-lessons-3mo)
+- [Agent Adds Four Mechanisms, Harness Adds Six Defences: Where Each Layer Stops Holding](https://dev.to/buluo/agent-adds-four-mechanisms-harness-adds-six-defences-where-each-layer-stops-holding-hic)
+- [Designing an Order Intake System for a Perishable Wholesale Food Business: Lessons and Patterns](https://dev.to/banhbaosausy/designing-an-order-intake-system-for-a-perishable-wholesale-food-business-lessons-and-patterns-1kfi)
+- [I asked an AI agent to design developer Christmas gifts: here&#39;s what it made and what it cost](https://dev.to/markedasdupe/i-asked-an-ai-agent-to-design-developer-christmas-gifts-heres-what-it-made-and-what-it-cost-1o3p)
+- [Designing Low-Cognitive-Load UI for Tired Brains: 28 Practical Checks and an Open-Source Linter](https://dev.to/gennay/designing-low-cognitive-load-ui-for-tired-brains-28-practical-checks-and-an-open-source-linter-7cl)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
