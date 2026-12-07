@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Launching a Crypto Exchange in Nigeria: 5 BD Lessons](https://dev.to/oluwaseyi_oshunwusi_e168a/launching-a-crypto-exchange-in-nigeria-5-bd-lessons-3mo)
-- [Agent Adds Four Mechanisms, Harness Adds Six Defences: Where Each Layer Stops Holding](https://dev.to/buluo/agent-adds-four-mechanisms-harness-adds-six-defences-where-each-layer-stops-holding-hic)
-- [Designing an Order Intake System for a Perishable Wholesale Food Business: Lessons and Patterns](https://dev.to/banhbaosausy/designing-an-order-intake-system-for-a-perishable-wholesale-food-business-lessons-and-patterns-1kfi)
-- [I asked an AI agent to design developer Christmas gifts: here&#39;s what it made and what it cost](https://dev.to/markedasdupe/i-asked-an-ai-agent-to-design-developer-christmas-gifts-heres-what-it-made-and-what-it-cost-1o3p)
-- [Designing Low-Cognitive-Load UI for Tired Brains: 28 Practical Checks and an Open-Source Linter](https://dev.to/gennay/designing-low-cognitive-load-ui-for-tired-brains-28-practical-checks-and-an-open-source-linter-7cl)
+- [Building an AI agent orchestration engine into your admin: 9 node types, wave execution, and why every loop must pass a condition](https://dev.to/tx7do/building-an-ai-agent-orchestration-engine-into-your-admin-9-node-types-wave-execution-and-why-5144)
+- [A digital photo is not reality: what your camera really records](https://dev.to/semenklenov/a-digital-photo-is-not-reality-what-your-camera-really-records-35cl)
+- [Inside an admin framework&#39;s AI module: encrypted providers, metered embeddings, RAG with an auto-HNSW threshold, and NL2SQL behind five guardrails](https://dev.to/tx7do/inside-an-admin-frameworks-ai-module-encrypted-providers-metered-embeddings-rag-with-an-3hh)
+- [A BI dashboard designer where the backend never parses your schema: three frontends, optimistic locking, reversible history](https://dev.to/tx7do/a-bi-dashboard-designer-where-the-backend-never-parses-your-schema-three-frontends-optimistic-2ikj)
+- [PNG vs Lossless WebP for 2D Game Sprite Sheets: Real Download Bytes, Decoded RGBA8 VRAM, and Hidden Alpha Pixels](https://dev.to/member_ecae9f8e/png-vs-lossless-webp-for-2d-game-sprite-sheets-real-download-bytes-decoded-rgba8-vram-and-hidden-2l25)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
