@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Building an AI agent orchestration engine into your admin: 9 node types, wave execution, and why every loop must pass a condition](https://dev.to/tx7do/building-an-ai-agent-orchestration-engine-into-your-admin-9-node-types-wave-execution-and-why-5144)
-- [A digital photo is not reality: what your camera really records](https://dev.to/semenklenov/a-digital-photo-is-not-reality-what-your-camera-really-records-35cl)
-- [Inside an admin framework&#39;s AI module: encrypted providers, metered embeddings, RAG with an auto-HNSW threshold, and NL2SQL behind five guardrails](https://dev.to/tx7do/inside-an-admin-frameworks-ai-module-encrypted-providers-metered-embeddings-rag-with-an-3hh)
-- [A BI dashboard designer where the backend never parses your schema: three frontends, optimistic locking, reversible history](https://dev.to/tx7do/a-bi-dashboard-designer-where-the-backend-never-parses-your-schema-three-frontends-optimistic-2ikj)
-- [PNG vs Lossless WebP for 2D Game Sprite Sheets: Real Download Bytes, Decoded RGBA8 VRAM, and Hidden Alpha Pixels](https://dev.to/member_ecae9f8e/png-vs-lossless-webp-for-2d-game-sprite-sheets-real-download-bytes-decoded-rgba8-vram-and-hidden-2l25)
+- [Claude Code und Codex im Vergleich: Was bleibt noch in menschlicher Hand?](https://dev.to/emree_demir/claude-code-und-codex-im-vergleich-was-bleibt-noch-in-menschlicher-hand-55fm)
+- [Dangling DNS records let anyone get a valid certificate for your subdomain](https://dev.to/xdsai/dangling-dns-records-let-anyone-get-a-valid-certificate-for-your-subdomain-44kg)
+- [Claude Code ve Codex İncelemesi: İnsanın Hâlâ Sahip Olduğu Güç Nedir?](https://dev.to/tobiass_hoffmann/claude-code-ve-codex-incelemesi-insanin-hala-sahip-oldugu-guc-nedir-51eb)
+- [CCAR-F Practice Questions &lpar;2026&rpar;: Claude Certified Architect Foundations Exam Guide and 8 Scenario Questions](https://dev.to/getnivaro/ccar-f-practice-questions-2026-claude-certified-architect-foundations-exam-guide-and-8-scenario-404n)
+- [Monitoring Target Accounts&#39; Hiring Signals from Company Domains &lpar;Greenhouse, Ashby, Lever, SmartRecruiters&rpar; Without Proxies](https://dev.to/jckdj_icks_917496e6e63aa6/monitoring-target-accounts-hiring-signals-from-company-domains-greenhouse-ashby-lever-15b1)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
