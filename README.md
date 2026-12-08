@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Claude Code und Codex im Vergleich: Was bleibt noch in menschlicher Hand?](https://dev.to/emree_demir/claude-code-und-codex-im-vergleich-was-bleibt-noch-in-menschlicher-hand-55fm)
-- [Dangling DNS records let anyone get a valid certificate for your subdomain](https://dev.to/xdsai/dangling-dns-records-let-anyone-get-a-valid-certificate-for-your-subdomain-44kg)
-- [Claude Code ve Codex İncelemesi: İnsanın Hâlâ Sahip Olduğu Güç Nedir?](https://dev.to/tobiass_hoffmann/claude-code-ve-codex-incelemesi-insanin-hala-sahip-oldugu-guc-nedir-51eb)
-- [CCAR-F Practice Questions &lpar;2026&rpar;: Claude Certified Architect Foundations Exam Guide and 8 Scenario Questions](https://dev.to/getnivaro/ccar-f-practice-questions-2026-claude-certified-architect-foundations-exam-guide-and-8-scenario-404n)
-- [Monitoring Target Accounts&#39; Hiring Signals from Company Domains &lpar;Greenhouse, Ashby, Lever, SmartRecruiters&rpar; Without Proxies](https://dev.to/jckdj_icks_917496e6e63aa6/monitoring-target-accounts-hiring-signals-from-company-domains-greenhouse-ashby-lever-15b1)
+- [My Keyword Filter Thinks &#39;Maintain&#39; Contains &#39;AI&#39;. It Is One Line of JavaScript.](https://dev.to/nabeelbaghoor/my-keyword-filter-thinks-maintain-contains-ai-it-is-one-line-of-javascript-5fh1)
+- [How to deploy Laravel to your own VPS with zero downtime &lpar;and stop paying hosting markup&rpar;](https://dev.to/hanoocloud_cb60863858049e/how-to-deploy-laravel-to-your-own-vps-with-zero-downtime-and-stop-paying-hosting-markup-38gg)
+- [How to Encrypt Sensitive PDFs &amp; Tax Files in Browser RAM Before Uploading to Google Drive &lpar;Web Crypto AES-256-GCM&rpar;](https://dev.to/kitwharf/how-to-encrypt-sensitive-pdfs-tax-files-in-browser-ram-before-uploading-to-google-drive-web-4em6)
+- [Secure Password Reset Email Link Flow With Hashed Token Expiry &lpar;Patient Suppression&rpar;](https://dev.to/eliasfischer8351/secure-password-reset-email-link-flow-with-hashed-token-expiry-patient-suppression-5cfn)
+- [OCI artifacts on node-managed runtimes](https://dev.to/edera/oci-artifacts-on-node-managed-runtimes-3fee)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
