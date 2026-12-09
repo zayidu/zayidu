@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [My Keyword Filter Thinks &#39;Maintain&#39; Contains &#39;AI&#39;. It Is One Line of JavaScript.](https://dev.to/nabeelbaghoor/my-keyword-filter-thinks-maintain-contains-ai-it-is-one-line-of-javascript-5fh1)
-- [How to deploy Laravel to your own VPS with zero downtime &lpar;and stop paying hosting markup&rpar;](https://dev.to/hanoocloud_cb60863858049e/how-to-deploy-laravel-to-your-own-vps-with-zero-downtime-and-stop-paying-hosting-markup-38gg)
-- [How to Encrypt Sensitive PDFs &amp; Tax Files in Browser RAM Before Uploading to Google Drive &lpar;Web Crypto AES-256-GCM&rpar;](https://dev.to/kitwharf/how-to-encrypt-sensitive-pdfs-tax-files-in-browser-ram-before-uploading-to-google-drive-web-4em6)
-- [Secure Password Reset Email Link Flow With Hashed Token Expiry &lpar;Patient Suppression&rpar;](https://dev.to/eliasfischer8351/secure-password-reset-email-link-flow-with-hashed-token-expiry-patient-suppression-5cfn)
-- [OCI artifacts on node-managed runtimes](https://dev.to/edera/oci-artifacts-on-node-managed-runtimes-3fee)
+- [Intl.ListFormat Is for Display, Not Recovering a List of Original Values](https://dev.to/tom_8d160ea57bf5c0395981d/intllistformat-is-for-display-not-recovering-a-list-of-original-values-27o7)
+- [Stepped Keen-Edge 3D Printable Cookie &amp; Polymer Clay Cutter STL Geometry in Pure TypeScript](https://dev.to/almighty3d/stepped-keen-edge-3d-printable-cookie-polymer-clay-cutter-stl-geometry-in-pure-typescript-53mg)
+- [Build a crypto inventory before you migrate to PQC: TLS, SSH, VPN and certificates](https://dev.to/aykutmayali/build-a-crypto-inventory-before-you-migrate-to-pqc-tls-ssh-vpn-and-certificates-409k)
+- [Why Customers Delete Apps — and How Small Businesses Keep Them](https://dev.to/nurulalamjewel/why-customers-delete-apps-and-how-small-businesses-keep-them-58bl)
+- [2 Database Mistakes in AI-Generated Code, Measured in SSMS](https://dev.to/alfat_dev/2-database-mistakes-in-ai-generated-code-measured-in-ssms-p2b)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
