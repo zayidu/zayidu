@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Intl.ListFormat Is for Display, Not Recovering a List of Original Values](https://dev.to/tom_8d160ea57bf5c0395981d/intllistformat-is-for-display-not-recovering-a-list-of-original-values-27o7)
-- [Stepped Keen-Edge 3D Printable Cookie &amp; Polymer Clay Cutter STL Geometry in Pure TypeScript](https://dev.to/almighty3d/stepped-keen-edge-3d-printable-cookie-polymer-clay-cutter-stl-geometry-in-pure-typescript-53mg)
-- [Build a crypto inventory before you migrate to PQC: TLS, SSH, VPN and certificates](https://dev.to/aykutmayali/build-a-crypto-inventory-before-you-migrate-to-pqc-tls-ssh-vpn-and-certificates-409k)
-- [Why Customers Delete Apps — and How Small Businesses Keep Them](https://dev.to/nurulalamjewel/why-customers-delete-apps-and-how-small-businesses-keep-them-58bl)
-- [2 Database Mistakes in AI-Generated Code, Measured in SSMS](https://dev.to/alfat_dev/2-database-mistakes-in-ai-generated-code-measured-in-ssms-p2b)
+- [Fixing Temporal &quot;Blob data size exceeds limit&quot; &lpar;2MB&rpar; and Inngest &quot;output_too_large&quot; &lpar;4MB&rpar; in AI Agent Workflows](https://dev.to/tryflux/fixing-temporal-blob-data-size-exceeds-limit-2mb-and-inngest-outputtoolarge-4mb-in-ai-4lg8)
+- [Daily Dose of DevOps — Golden path: for legacy modernization programs](https://dev.to/marco13moo/daily-dose-of-devops-golden-path-for-legacy-modernization-programs-56cd)
+- [What it takes to build an MMO backend for thousands of players in one match](https://dev.to/ifustudios/what-it-takes-to-build-an-mmo-backend-for-thousands-of-players-in-one-match-5cpp)
+- [Retroactive Warranty Cut Leaves Grey-Market Seagate Drive Uncovered, Prompting Buyer Recourse Options](https://dev.to/elenbit/retroactive-warranty-cut-leaves-grey-market-seagate-drive-uncovered-prompting-buyer-recourse-1hda)
+- [How to keep a New Year&#39;s resolution with a friend](https://dev.to/rajbhadane/how-to-keep-a-new-years-resolution-with-a-friend-1kfa)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
