@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Fixing Temporal &quot;Blob data size exceeds limit&quot; &lpar;2MB&rpar; and Inngest &quot;output_too_large&quot; &lpar;4MB&rpar; in AI Agent Workflows](https://dev.to/tryflux/fixing-temporal-blob-data-size-exceeds-limit-2mb-and-inngest-outputtoolarge-4mb-in-ai-4lg8)
-- [Daily Dose of DevOps — Golden path: for legacy modernization programs](https://dev.to/marco13moo/daily-dose-of-devops-golden-path-for-legacy-modernization-programs-56cd)
-- [What it takes to build an MMO backend for thousands of players in one match](https://dev.to/ifustudios/what-it-takes-to-build-an-mmo-backend-for-thousands-of-players-in-one-match-5cpp)
-- [Retroactive Warranty Cut Leaves Grey-Market Seagate Drive Uncovered, Prompting Buyer Recourse Options](https://dev.to/elenbit/retroactive-warranty-cut-leaves-grey-market-seagate-drive-uncovered-prompting-buyer-recourse-1hda)
-- [How to keep a New Year&#39;s resolution with a friend](https://dev.to/rajbhadane/how-to-keep-a-new-years-resolution-with-a-friend-1kfa)
+- [CLAUDE.md for Codex: Move to AGENTS.md Step by Step](https://dev.to/aisaaswithmustafa/claudemd-for-codex-move-to-agentsmd-step-by-step-21b4)
+- [與其叫模型讀 log，不如先改工具的輸出](https://dev.to/yang_goufang_23c7ba674984/yu-qi-jiao-mo-xing-du-logbu-ru-xian-gai-gong-ju-de-shu-chu-2fc1)
+- [用 AI 搬一個老模組：我們的十個步驟，和每一步怎麼知道做對了](https://dev.to/yang_goufang_23c7ba674984/yong-ai-ban-ge-lao-mo-zu-wo-men-de-shi-ge-bu-zou-he-mei-bu-zen-mo-zhi-dao-zuo-dui-liao-nch)
+- [Apache OFBiz Has a Visible Internet Footprint](https://dev.to/stark_zhuang_df5076f35c68/apache-ofbiz-has-a-visible-internet-footprint-h02)
+- [Your Agent Ran 8 Steps and Crashed on Step 9. Now What?](https://dev.to/fenju_fu/your-agent-ran-8-steps-and-crashed-on-step-9-now-what-44ph)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
