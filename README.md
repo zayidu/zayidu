@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [CLAUDE.md for Codex: Move to AGENTS.md Step by Step](https://dev.to/aisaaswithmustafa/claudemd-for-codex-move-to-agentsmd-step-by-step-21b4)
-- [與其叫模型讀 log，不如先改工具的輸出](https://dev.to/yang_goufang_23c7ba674984/yu-qi-jiao-mo-xing-du-logbu-ru-xian-gai-gong-ju-de-shu-chu-2fc1)
-- [用 AI 搬一個老模組：我們的十個步驟，和每一步怎麼知道做對了](https://dev.to/yang_goufang_23c7ba674984/yong-ai-ban-ge-lao-mo-zu-wo-men-de-shi-ge-bu-zou-he-mei-bu-zen-mo-zhi-dao-zuo-dui-liao-nch)
-- [Apache OFBiz Has a Visible Internet Footprint](https://dev.to/stark_zhuang_df5076f35c68/apache-ofbiz-has-a-visible-internet-footprint-h02)
-- [Your Agent Ran 8 Steps and Crashed on Step 9. Now What?](https://dev.to/fenju_fu/your-agent-ran-8-steps-and-crashed-on-step-9-now-what-44ph)
+- [Supabase &#39;Invalid Refresh Token: Not Found&#39; Logging Users Out](https://dev.to/try_relia/supabase-invalid-refresh-token-not-found-logging-users-out-2a95)
+- [Lazy Tool Schemas Cost More Than Full Ones](https://dev.to/aheadkit/lazy-tool-schemas-cost-more-than-full-ones-1lcn)
+- [Addressing IP, privacy, accessibility, and licensing risks for the page-gremlin web widget](https://dev.to/pavkode/addressing-ip-privacy-accessibility-and-licensing-risks-for-the-page-gremlin-web-widget-48fe)
+- [The 2-Minute Backup That Saves a Used LED Wall: RCFGX Before Any Card Swap](https://dev.to/stelluxled/the-2-minute-backup-that-saves-a-used-led-wall-rcfgx-before-any-card-swap-2da4)
+- [Node.js Import Alerts: 2-Signal API Polling Sends Unresolved Errors to Slack](https://dev.to/colbyhayes3521/nodejs-import-alerts-2-signal-api-polling-sends-unresolved-errors-to-slack-63d)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
