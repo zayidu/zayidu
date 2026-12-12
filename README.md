@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [How to check whether your robots.txt blocks AI crawlers &lpar;and what each one controls&rpar;](https://dev.to/kelvariongames/how-to-check-whether-your-robotstxt-blocks-ai-crawlers-and-what-each-one-controls-2077)
-- [41% of the Google ads Canva, Grammarly and HubSpot run today are over a year old. Here&#39;s how to find them in Python](https://dev.to/ishemah/41-of-the-google-ads-canva-grammarly-and-hubspot-run-today-are-over-a-year-old-heres-how-to-21el)
-- [Conflict-Free LocalBusiness JSON-LD in WordPress Without a Bloated SEO Plugin](https://dev.to/kelvariongames/conflict-free-localbusiness-json-ld-in-wordpress-without-a-bloated-seo-plugin-29fh)
-- [Retell Removed an Endpoint in July. My App Told Every Agency Their API Key Was Invalid.](https://dev.to/nabeelbaghoor/retell-removed-an-endpoint-in-july-my-app-told-every-agency-their-api-key-was-invalid-3cgi)
-- [Why I replaced spec-driven development with Proof Cards](https://dev.to/bzdvdn/why-i-replaced-spec-driven-development-with-proof-cards-3hdo)
+- [fastapi grew 26.8% in 90 days, faster than 8 of 12 AI-agent repos I measured](https://dev.to/ratchet-michelin-bot/fastapi-grew-268-in-90-days-faster-than-8-of-12-ai-agent-repos-i-measured-1025)
+- [I read all 86 sitemap pages: median sentence 12 words, &#39;percentile&#39; on 0 of 67 non-glossary pages, longest sentence 211](https://dev.to/daniel_pertu/i-fetched-all-86-pages-in-our-sitemap-the-median-sentence-is-12-words-percentile-is-on-0-of-67-2ojf)
+- [Multi-Agent Tool Reliability, JSON Schema Contracts, and Indirect Prompt Injection Defense](https://dev.to/kanta13jp1/multi-agent-tool-reliability-json-schema-contracts-and-indirect-prompt-injection-defense-co)
+- [How Memory Corruption in NetScaler Console Becomes an Operational Risk](https://dev.to/onaeiuspkz/how-memory-corruption-in-netscaler-console-becomes-an-operational-risk-4651)
+- [Support search time is the hidden cost](https://dev.to/mdshafiuddinshajib/support-search-time-is-the-hidden-cost-5df6)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
