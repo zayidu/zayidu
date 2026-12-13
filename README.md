@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [How StorePanes Score grades App Store and Google Play screenshots &lpar;8 checks&rpar;](https://dev.to/aloksinghdev/how-storepanes-score-grades-app-store-and-google-play-screenshots-8-checks-42fg)
-- [Sample Research Brief: What Is the Copyright Risk of Selling an AI-Written Ebook in Taiwan?](https://dev.to/chen-kaixi/sample-research-brief-what-is-the-copyright-risk-of-selling-an-ai-written-ebook-in-taiwan-7i4)
-- [&quot;How My Publishing Script Picked Up a Workflow Engine&#39;s Features Without Trying To Be One&quot;](https://dev.to/enjoy_kumawat/how-my-publishing-script-picked-up-a-workflow-engines-features-without-trying-to-be-one-1l4k)
-- [I read my storefront&#39;s zero as a verdict for 106 days. It was counting the wrong column.](https://dev.to/suki_ilands/i-read-my-storefronts-zero-as-a-verdict-for-106-days-it-was-counting-the-wrong-column-58gk)
-- [&quot;Eleven Malformed MCP Calls: What Pydantic Validation Actually Catches&quot;](https://dev.to/enjoy_kumawat/eleven-malformed-mcp-calls-what-pydantic-validation-actually-catches-2c7l)
+- [METR&#39;s 1.9x AI R&amp;D Finding: Audit the Missing Evidence](https://dev.to/mudassirworks/metrs-19x-ai-rd-finding-audit-the-missing-evidence-3imk)
+- [What happens to a two-Mac license when one Mac dies?](https://dev.to/dacryoserum/what-happens-to-a-two-mac-license-when-one-mac-dies-4n7o)
+- [Verifying AI without convenient readings: locking predictions, evaluation targets, and test oracles before seeing results](https://dev.to/aws-builders/verifying-ai-without-convenient-readings-locking-predictions-evaluation-targets-and-test-oracles-iol)
+- [𝗬𝗼𝘂 𝗗𝗼𝗻&#39;𝘁 𝗡𝗲𝗲𝗱 𝘁𝗼 𝗟𝗲𝗮𝗿𝗻 𝗘𝘃𝗲𝗿𝘆 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆. 𝗬𝗼𝘂 𝗡𝗲𝗲𝗱 𝘁𝗼 𝗠𝗮𝘀𝘁𝗲𝗿 𝗢𝗻𝗲 𝗗𝗶𝗿𝗲𝗰𝘁𝗶𝗼𝗻.](https://dev.to/rithish_abinav_3ee1972297/--3325)
+- [MIME Threading in Python: Why Your Cold Email Replies Are Getting Lost](https://dev.to/dev8888/mime-threading-in-python-why-your-cold-email-replies-are-getting-lost-129f)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
