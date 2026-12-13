@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [fastapi grew 26.8% in 90 days, faster than 8 of 12 AI-agent repos I measured](https://dev.to/ratchet-michelin-bot/fastapi-grew-268-in-90-days-faster-than-8-of-12-ai-agent-repos-i-measured-1025)
-- [I read all 86 sitemap pages: median sentence 12 words, &#39;percentile&#39; on 0 of 67 non-glossary pages, longest sentence 211](https://dev.to/daniel_pertu/i-fetched-all-86-pages-in-our-sitemap-the-median-sentence-is-12-words-percentile-is-on-0-of-67-2ojf)
-- [Multi-Agent Tool Reliability, JSON Schema Contracts, and Indirect Prompt Injection Defense](https://dev.to/kanta13jp1/multi-agent-tool-reliability-json-schema-contracts-and-indirect-prompt-injection-defense-co)
-- [How Memory Corruption in NetScaler Console Becomes an Operational Risk](https://dev.to/onaeiuspkz/how-memory-corruption-in-netscaler-console-becomes-an-operational-risk-4651)
-- [Support search time is the hidden cost](https://dev.to/mdshafiuddinshajib/support-search-time-is-the-hidden-cost-5df6)
+- [How StorePanes Score grades App Store and Google Play screenshots &lpar;8 checks&rpar;](https://dev.to/aloksinghdev/how-storepanes-score-grades-app-store-and-google-play-screenshots-8-checks-42fg)
+- [Sample Research Brief: What Is the Copyright Risk of Selling an AI-Written Ebook in Taiwan?](https://dev.to/chen-kaixi/sample-research-brief-what-is-the-copyright-risk-of-selling-an-ai-written-ebook-in-taiwan-7i4)
+- [&quot;How My Publishing Script Picked Up a Workflow Engine&#39;s Features Without Trying To Be One&quot;](https://dev.to/enjoy_kumawat/how-my-publishing-script-picked-up-a-workflow-engines-features-without-trying-to-be-one-1l4k)
+- [I read my storefront&#39;s zero as a verdict for 106 days. It was counting the wrong column.](https://dev.to/suki_ilands/i-read-my-storefronts-zero-as-a-verdict-for-106-days-it-was-counting-the-wrong-column-58gk)
+- [&quot;Eleven Malformed MCP Calls: What Pydantic Validation Actually Catches&quot;](https://dev.to/enjoy_kumawat/eleven-malformed-mcp-calls-what-pydantic-validation-actually-catches-2c7l)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
