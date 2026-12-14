@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [METR&#39;s 1.9x AI R&amp;D Finding: Audit the Missing Evidence](https://dev.to/mudassirworks/metrs-19x-ai-rd-finding-audit-the-missing-evidence-3imk)
-- [What happens to a two-Mac license when one Mac dies?](https://dev.to/dacryoserum/what-happens-to-a-two-mac-license-when-one-mac-dies-4n7o)
-- [Verifying AI without convenient readings: locking predictions, evaluation targets, and test oracles before seeing results](https://dev.to/aws-builders/verifying-ai-without-convenient-readings-locking-predictions-evaluation-targets-and-test-oracles-iol)
-- [𝗬𝗼𝘂 𝗗𝗼𝗻&#39;𝘁 𝗡𝗲𝗲𝗱 𝘁𝗼 𝗟𝗲𝗮𝗿𝗻 𝗘𝘃𝗲𝗿𝘆 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆. 𝗬𝗼𝘂 𝗡𝗲𝗲𝗱 𝘁𝗼 𝗠𝗮𝘀𝘁𝗲𝗿 𝗢𝗻𝗲 𝗗𝗶𝗿𝗲𝗰𝘁𝗶𝗼𝗻.](https://dev.to/rithish_abinav_3ee1972297/--3325)
-- [MIME Threading in Python: Why Your Cold Email Replies Are Getting Lost](https://dev.to/dev8888/mime-threading-in-python-why-your-cold-email-replies-are-getting-lost-129f)
+- [Cosmopolitan 5.0 and the Unglamorous Half of Portability](https://dev.to/korayyalcin/cosmopolitan-50-and-the-unglamorous-half-of-portability-3ld)
+- [Giving some Shopify blog posts their own layout: an alternate article.json isn&#39;t enough](https://dev.to/ecomstorepro/giving-some-shopify-blog-posts-their-own-layout-an-alternate-articlejson-isnt-enough-4k67)
+- [Network defenses for CVE-2026-28333 must support, not replace, the patch](https://dev.to/fredericktolliver/network-defenses-for-cve-2026-28333-must-support-not-replace-the-patch-3fbd)
+- [What broke when I ran headless Claude Code on users&#39; own machines](https://dev.to/alisndev/what-broke-when-i-ran-headless-claude-code-on-users-own-machines-3kd7)
+- [Can AI Break Bitcoin? What the Anthropic–OpenAI Cryptography Warning Actually Says](https://dev.to/neuportal/can-ai-break-bitcoin-what-the-anthropic-openai-cryptography-warning-actually-says-5hdh)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
