@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Cosmopolitan 5.0 and the Unglamorous Half of Portability](https://dev.to/korayyalcin/cosmopolitan-50-and-the-unglamorous-half-of-portability-3ld)
-- [Giving some Shopify blog posts their own layout: an alternate article.json isn&#39;t enough](https://dev.to/ecomstorepro/giving-some-shopify-blog-posts-their-own-layout-an-alternate-articlejson-isnt-enough-4k67)
-- [Network defenses for CVE-2026-28333 must support, not replace, the patch](https://dev.to/fredericktolliver/network-defenses-for-cve-2026-28333-must-support-not-replace-the-patch-3fbd)
-- [What broke when I ran headless Claude Code on users&#39; own machines](https://dev.to/alisndev/what-broke-when-i-ran-headless-claude-code-on-users-own-machines-3kd7)
-- [Can AI Break Bitcoin? What the Anthropic–OpenAI Cryptography Warning Actually Says](https://dev.to/neuportal/can-ai-break-bitcoin-what-the-anthropic-openai-cryptography-warning-actually-says-5hdh)
+- [Internal linking for programmatic SEO pages in Next.js &lpar;without the &quot;first 6 pages&quot; trap&rpar;](https://dev.to/pawan_mehra_c4bd26f605d38/internal-linking-for-programmatic-seo-pages-in-nextjs-without-the-first-6-pages-trap-cki)
+- [Scrubbing PDF Metadata In-Place Without Breaking xref Offsets &lpar;and When You Need Page Flattening Instead&rpar;](https://dev.to/nextcy/scrubbing-pdf-metadata-in-place-without-breaking-xref-offsets-and-when-you-need-page-flattening-2lec)
+- [What attacked one internet-facing server in November 2026: 0 SSH guesses, 39,896 web probes](https://dev.to/logtriage/what-attacked-one-internet-facing-server-in-november-2026-0-ssh-guesses-39896-web-probes-3e00)
+- [Custom ERP vs Off the Shelf: An Honest Build or Buy Framework](https://dev.to/icanio_technologies/custom-erp-vs-off-the-shelf-an-honest-build-or-buy-framework-35jk)
+- [After approval, the tool list can still change: rug-pull diffs and a change-watch hash log](https://dev.to/aisoltricsinc/after-approval-the-tool-list-can-still-change-rug-pull-diffs-and-a-change-watch-hash-log-1kll)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
