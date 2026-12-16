@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Internal linking for programmatic SEO pages in Next.js &lpar;without the &quot;first 6 pages&quot; trap&rpar;](https://dev.to/pawan_mehra_c4bd26f605d38/internal-linking-for-programmatic-seo-pages-in-nextjs-without-the-first-6-pages-trap-cki)
-- [Scrubbing PDF Metadata In-Place Without Breaking xref Offsets &lpar;and When You Need Page Flattening Instead&rpar;](https://dev.to/nextcy/scrubbing-pdf-metadata-in-place-without-breaking-xref-offsets-and-when-you-need-page-flattening-2lec)
-- [What attacked one internet-facing server in November 2026: 0 SSH guesses, 39,896 web probes](https://dev.to/logtriage/what-attacked-one-internet-facing-server-in-november-2026-0-ssh-guesses-39896-web-probes-3e00)
-- [Custom ERP vs Off the Shelf: An Honest Build or Buy Framework](https://dev.to/icanio_technologies/custom-erp-vs-off-the-shelf-an-honest-build-or-buy-framework-35jk)
-- [After approval, the tool list can still change: rug-pull diffs and a change-watch hash log](https://dev.to/aisoltricsinc/after-approval-the-tool-list-can-still-change-rug-pull-diffs-and-a-change-watch-hash-log-1kll)
+- [Anthropic Finds Faster Productivity Growth in AI-Exposed US Industries, With Limits on Causation](https://dev.to/alifar/anthropic-finds-faster-productivity-growth-in-ai-exposed-us-industries-with-limits-on-causation-4pfi)
+- [How to Reconcile Parking Records After a Network Outage](https://dev.to/fastbee_f2f02dbd9fa604d19/how-to-reconcile-parking-records-after-a-network-outage-437p)
+- [Find the PID of a Running Command with ps](https://dev.to/labex/find-the-pid-of-a-running-command-with-ps-497i)
+- [Sharing your second monitor? Check what its taskbar shows first &lpar;Windows 11&rpar;](https://dev.to/madobecraft/sharing-your-second-monitor-check-what-its-taskbar-shows-first-windows-11-3fgm)
+- [The GPU Landlords: Who Gets Rich Renting Out the Machines Behind Your Prompts](https://dev.to/faraz_farhan_83ed23a154a2/the-gpu-landlords-who-gets-rich-renting-out-the-machines-behind-your-prompts-1oig)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
