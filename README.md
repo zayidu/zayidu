@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Our test suite was talking to production. Claude Code launched it 83 times in three days.](https://dev.to/pierrelaurentmedori/our-test-suite-was-talking-to-production-claude-code-launched-it-83-times-in-three-days-2khk)
-- [How to Compare Two AWR Reports: The Slow Day Had the Same DB Time](https://dev.to/uptimearchitect/how-to-compare-two-awr-reports-the-slow-day-had-the-same-db-time-432b)
-- [Designing grid and DCA trading bots in a local-first desktop app](https://dev.to/cryptotradingdesktop/designing-grid-and-dca-trading-bots-in-a-local-first-desktop-app-210n)
-- [NEBULAR: O Jogo de 14 MB para Celular Fraco Sem Anúncios Que Realmente Entrega o Gameplay dos Vídeos &lpar;2026&rpar;](https://dev.to/navula_llc_cf798752300cfa/nebular-o-jogo-de-14-mb-para-celular-fraco-sem-anuncios-que-realmente-entrega-o-gameplay-dos-22n0)
-- [Why Cloudflare Quick Tunnels Break SSE &amp; Cap at 200 Requests &lpar;And How to Stream Ollama Without GPU OOM&rpar;](https://dev.to/dev-ajayshukla/why-cloudflare-quick-tunnels-break-sse-cap-at-200-requests-and-how-to-stream-ollama-without-gpu-432d)
+- [Discord bot permissions: the number in the invite link, explained](https://dev.to/mamalubitlal/discord-bot-permissions-the-number-in-the-invite-link-explained-4774)
+- [Escuadrón de Subagentes con Derecho a Veto: De Prompts Frágiles a Contratos Pydantic v2](https://dev.to/datalaria/escuadron-de-subagentes-con-derecho-a-veto-de-prompts-fragiles-a-contratos-pydantic-v2-2bkc)
+- [Five curl requests that show whether your Supabase tables are open](https://dev.to/wyodeb/five-curl-requests-that-show-whether-your-supabase-tables-are-open-480n)
+- [Perplexity Hits $35B Against Google](https://dev.to/turodo100/perplexity-hits-35b-against-google-4dgk)
+- [How a Privacy Screen Filter Actually Works: Micro-Louvers Explained](https://dev.to/sandeepchaitanya/how-a-privacy-screen-filter-actually-works-micro-louvers-explained-h9k)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
