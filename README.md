@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Anthropic Finds Faster Productivity Growth in AI-Exposed US Industries, With Limits on Causation](https://dev.to/alifar/anthropic-finds-faster-productivity-growth-in-ai-exposed-us-industries-with-limits-on-causation-4pfi)
-- [How to Reconcile Parking Records After a Network Outage](https://dev.to/fastbee_f2f02dbd9fa604d19/how-to-reconcile-parking-records-after-a-network-outage-437p)
-- [Find the PID of a Running Command with ps](https://dev.to/labex/find-the-pid-of-a-running-command-with-ps-497i)
-- [Sharing your second monitor? Check what its taskbar shows first &lpar;Windows 11&rpar;](https://dev.to/madobecraft/sharing-your-second-monitor-check-what-its-taskbar-shows-first-windows-11-3fgm)
-- [The GPU Landlords: Who Gets Rich Renting Out the Machines Behind Your Prompts](https://dev.to/faraz_farhan_83ed23a154a2/the-gpu-landlords-who-gets-rich-renting-out-the-machines-behind-your-prompts-1oig)
+- [Our test suite was talking to production. Claude Code launched it 83 times in three days.](https://dev.to/pierrelaurentmedori/our-test-suite-was-talking-to-production-claude-code-launched-it-83-times-in-three-days-2khk)
+- [How to Compare Two AWR Reports: The Slow Day Had the Same DB Time](https://dev.to/uptimearchitect/how-to-compare-two-awr-reports-the-slow-day-had-the-same-db-time-432b)
+- [Designing grid and DCA trading bots in a local-first desktop app](https://dev.to/cryptotradingdesktop/designing-grid-and-dca-trading-bots-in-a-local-first-desktop-app-210n)
+- [NEBULAR: O Jogo de 14 MB para Celular Fraco Sem Anúncios Que Realmente Entrega o Gameplay dos Vídeos &lpar;2026&rpar;](https://dev.to/navula_llc_cf798752300cfa/nebular-o-jogo-de-14-mb-para-celular-fraco-sem-anuncios-que-realmente-entrega-o-gameplay-dos-22n0)
+- [Why Cloudflare Quick Tunnels Break SSE &amp; Cap at 200 Requests &lpar;And How to Stream Ollama Without GPU OOM&rpar;](https://dev.to/dev-ajayshukla/why-cloudflare-quick-tunnels-break-sse-cap-at-200-requests-and-how-to-stream-ollama-without-gpu-432d)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
