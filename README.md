@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Discord bot permissions: the number in the invite link, explained](https://dev.to/mamalubitlal/discord-bot-permissions-the-number-in-the-invite-link-explained-4774)
-- [Escuadrón de Subagentes con Derecho a Veto: De Prompts Frágiles a Contratos Pydantic v2](https://dev.to/datalaria/escuadron-de-subagentes-con-derecho-a-veto-de-prompts-fragiles-a-contratos-pydantic-v2-2bkc)
-- [Five curl requests that show whether your Supabase tables are open](https://dev.to/wyodeb/five-curl-requests-that-show-whether-your-supabase-tables-are-open-480n)
-- [Perplexity Hits $35B Against Google](https://dev.to/turodo100/perplexity-hits-35b-against-google-4dgk)
-- [How a Privacy Screen Filter Actually Works: Micro-Louvers Explained](https://dev.to/sandeepchaitanya/how-a-privacy-screen-filter-actually-works-micro-louvers-explained-h9k)
+- [Claude vs ChatGPT API Cost: What the $20 Price Tie Hides](https://dev.to/metechtech/claude-vs-chatgpt-api-cost-what-the-20-price-tie-hides-3d7f)
+- [last30days: สกิลที่ให้ AI ไล่อ่าน Reddit, X, YouTube ย้อนหลัง 30 วัน แล้วจัดอันดับตามคนจริง](https://dev.to/sarantoon/last30days-skilthiiaih-ai-ailaan-reddit-x-youtube-ynhlang-30-wan-aelwcchadandabtaamkhncchring-4hmb)
+- [图生视频 API 请求超时后，为什么不该直接重跑？](https://dev.to/aiden_0611/tu-sheng-shi-pin-api-qing-qiu-chao-shi-hou-wei-shi-yao-bu-gai-zhi-jie-zhong-pao--5b4e)
+- [Parsing an FBA Label PDF Without Chrome, Ghostscript or Tears](https://dev.to/fancy39_9841cbc02f99f729c/parsing-an-fba-label-pdf-without-chrome-ghostscript-or-tears-4c8f)
+- [Claude Code Memory Deep Dive &lpar;6&rpar;: How a Team Memory Sync Could Work](https://dev.to/_94be737e156beb4d74df2/claude-code-memory-deep-dive-6-how-a-team-memory-sync-could-work-1e2m)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
