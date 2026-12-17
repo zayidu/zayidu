@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Claude vs ChatGPT API Cost: What the $20 Price Tie Hides](https://dev.to/metechtech/claude-vs-chatgpt-api-cost-what-the-20-price-tie-hides-3d7f)
-- [last30days: สกิลที่ให้ AI ไล่อ่าน Reddit, X, YouTube ย้อนหลัง 30 วัน แล้วจัดอันดับตามคนจริง](https://dev.to/sarantoon/last30days-skilthiiaih-ai-ailaan-reddit-x-youtube-ynhlang-30-wan-aelwcchadandabtaamkhncchring-4hmb)
-- [图生视频 API 请求超时后，为什么不该直接重跑？](https://dev.to/aiden_0611/tu-sheng-shi-pin-api-qing-qiu-chao-shi-hou-wei-shi-yao-bu-gai-zhi-jie-zhong-pao--5b4e)
-- [Parsing an FBA Label PDF Without Chrome, Ghostscript or Tears](https://dev.to/fancy39_9841cbc02f99f729c/parsing-an-fba-label-pdf-without-chrome-ghostscript-or-tears-4c8f)
-- [Claude Code Memory Deep Dive &lpar;6&rpar;: How a Team Memory Sync Could Work](https://dev.to/_94be737e156beb4d74df2/claude-code-memory-deep-dive-6-how-a-team-memory-sync-could-work-1e2m)
+- [Cloudflare OS Shows Why Agent Access Should Be Capability-Based](https://dev.to/neticslabs/cloudflare-os-shows-why-agent-access-should-be-capability-based-194a)
+- [Go API observability: slog, Prometheus and OpenTelemetry linked by a trace_id](https://dev.to/ohugonnot/go-api-observability-slog-prometheus-and-opentelemetry-linked-by-a-traceid-375l)
+- [Migrer les e-mails en même temps que le site, le piège qu&#39;on découvre trop tard](https://dev.to/creebs/migrer-les-e-mails-en-meme-temps-que-le-site-le-piege-quon-decouvre-trop-tard-17jd)
+- [The 40 Year Old Who Has to Reskill and the 22 Year Old Who Does Not](https://dev.to/faraz_farhan_83ed23a154a2/the-40-year-old-who-has-to-reskill-and-the-22-year-old-who-does-not-3joe)
+- [One Row Out of Millions: I Ran My 3D Index Film in a Real Oracle Lab](https://dev.to/der_dba/one-row-out-of-millions-i-ran-my-3d-index-film-in-a-real-oracle-lab-50a)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
