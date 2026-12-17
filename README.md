@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Cloudflare OS Shows Why Agent Access Should Be Capability-Based](https://dev.to/neticslabs/cloudflare-os-shows-why-agent-access-should-be-capability-based-194a)
-- [Go API observability: slog, Prometheus and OpenTelemetry linked by a trace_id](https://dev.to/ohugonnot/go-api-observability-slog-prometheus-and-opentelemetry-linked-by-a-traceid-375l)
-- [Migrer les e-mails en même temps que le site, le piège qu&#39;on découvre trop tard](https://dev.to/creebs/migrer-les-e-mails-en-meme-temps-que-le-site-le-piege-quon-decouvre-trop-tard-17jd)
-- [The 40 Year Old Who Has to Reskill and the 22 Year Old Who Does Not](https://dev.to/faraz_farhan_83ed23a154a2/the-40-year-old-who-has-to-reskill-and-the-22-year-old-who-does-not-3joe)
-- [One Row Out of Millions: I Ran My 3D Index Film in a Real Oracle Lab](https://dev.to/der_dba/one-row-out-of-millions-i-ran-my-3d-index-film-in-a-real-oracle-lab-50a)
+- [AI, AGI, SI: The Name Changes, the Work Doesn&#39;t](https://dev.to/aiorg/ai-agi-si-the-name-changes-the-work-doesnt-1hdc)
+- [Same server, $3 apart: I benchmarked Cloudways Standard vs Premium in place](https://dev.to/khanhvo_perk/same-server-3-apart-i-benchmarked-cloudways-standard-vs-premium-in-place-2efg)
+- [Zero-Dependency Sprite Sheet Slicer &amp; MaxRects Atlas Packer in One 52 KB HTML File &lpar;With a Pure-JS CRC32 ZIP&rpar;](https://dev.to/tesserapaper/zero-dependency-sprite-sheet-slicer-maxrects-atlas-packer-in-one-52-kb-html-file-with-a-pure-js-1i3o)
+- [The Re-Learning Tax](https://dev.to/aiorg/the-re-learning-tax-fg2)
+- [Your event handler assumed a hike. The Bank of England voted 5–4 to hold.](https://dev.to/algorover1/your-event-handler-assumed-a-hike-the-bank-of-england-voted-5-4-to-hold-2bmg)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
