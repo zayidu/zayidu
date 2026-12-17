@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [AI, AGI, SI: The Name Changes, the Work Doesn&#39;t](https://dev.to/aiorg/ai-agi-si-the-name-changes-the-work-doesnt-1hdc)
-- [Same server, $3 apart: I benchmarked Cloudways Standard vs Premium in place](https://dev.to/khanhvo_perk/same-server-3-apart-i-benchmarked-cloudways-standard-vs-premium-in-place-2efg)
-- [Zero-Dependency Sprite Sheet Slicer &amp; MaxRects Atlas Packer in One 52 KB HTML File &lpar;With a Pure-JS CRC32 ZIP&rpar;](https://dev.to/tesserapaper/zero-dependency-sprite-sheet-slicer-maxrects-atlas-packer-in-one-52-kb-html-file-with-a-pure-js-1i3o)
-- [The Re-Learning Tax](https://dev.to/aiorg/the-re-learning-tax-fg2)
-- [Your event handler assumed a hike. The Bank of England voted 5–4 to hold.](https://dev.to/algorover1/your-event-handler-assumed-a-hike-the-bank-of-england-voted-5-4-to-hold-2bmg)
+- [Claude Duet vs a Home-Built Agent Setup](https://dev.to/sazm_/claude-duet-vs-a-home-built-agent-setup-5hed)
+- [A Group ID Under memberIds: Auditing a MonkeyAI Model Grant](https://dev.to/byteio_3726/a-group-id-under-memberids-auditing-a-monkeyai-model-grant-5dj5)
+- [Meta Muse Realtime Voice Is Live for Developers at 2 Cents a Minute: Silence Is Billed, Reasoning Is Extra](https://dev.to/paullovelace/meta-muse-realtime-voice-is-live-for-developers-at-2-cents-a-minute-silence-is-billed-reasoning-3f75)
+- [Add a Chats tab to an existing SwiftUI app with Ethora](https://dev.to/ethora/add-a-chats-tab-to-an-existing-swiftui-app-with-ethora-3kfg)
+- [The Model Editor Lists Groups, Not Their Members](https://dev.to/codepro_3283/the-model-editor-lists-groups-not-their-members-5gji)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
