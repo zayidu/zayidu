@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Australia Daily AI &amp; LLM Briefing - 19 December 2026](https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-19-december-2026-5hkj)
-- [AI principles for developers](https://dev.to/paulinhoprado/ai-principles-for-developers-4fin)
-- [Google OAuth verification stuck on &quot;privacy policy&quot;? Here&#39;s the checklist reviewers use](https://dev.to/tal_farage/google-oauth-verification-stuck-on-privacy-policy-heres-the-checklist-reviewers-use-1jmb)
-- [The 11-Module Enterprise Angular Roadmap: From Signals and RxJS to Vite, Zod, Testing, and SSR Deployment](https://dev.to/kandz/the-11-module-enterprise-angular-roadmap-from-signals-and-rxjs-to-vite-zod-testing-and-ssr-3o19)
-- [Day 45/90 – Advanced RAG Engineering: Validating Answer Citations at the Claim Level](https://dev.to/rimsha_kanwal/day-4590-advanced-rag-engineering-validating-answer-citations-at-the-claim-level-59hc)
+- [Cookie Consent Banners: Ask for Permission Without Hijacking the Page](https://dev.to/og_gravix/cookie-consent-banners-ask-for-permission-without-hijacking-the-page-10bo)
+- [Tracing a Reconciliation Agent with Sentry: catching silent tool failures on Qwen2.5-3B](https://dev.to/l136966783art/tracing-a-reconciliation-agent-with-sentry-catching-silent-tool-failures-on-qwen25-3b-2noj)
+- [NGB Platform v3.5.0: Output Templates &amp; Reference Explorer](https://dev.to/ngbplatform/ngb-platform-v350-output-templates-reference-explorer-2a7p)
+- [Day 60: two months in, first sale still open](https://dev.to/wyeco_ai/day-60-two-months-in-first-sale-still-open-gh4)
+- [Terra Security found 1Password autofill leaked your card digits](https://dev.to/randomchaos/terra-security-found-1password-autofill-leaked-your-card-digits-3n45)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
