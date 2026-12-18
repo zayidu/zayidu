@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Telegram bot: forward or copy a message](https://dev.to/mamalubitlal/telegram-bot-forward-or-copy-a-message-1f51)
-- [How to scrape Shopify store data and product catalogs in 2026 &lpar;Python, Node.js and MCP&rpar;](https://dev.to/fieldgrid/how-to-scrape-shopify-store-data-and-product-catalogs-in-2026-python-nodejs-and-mcp-1fdi)
-- [Before You Copy a Model: Missing Key vs. Empty List](https://dev.to/arjunpatel863/before-you-copy-a-model-missing-key-vs-empty-list-5hd0)
-- [The harness warned about home leakage, then ran the benchmark anyway](https://dev.to/cryptopunk_dz2_bd054446a6/the-harness-warned-about-home-leakage-then-ran-the-benchmark-anyway-317)
-- [CVE-2026-142748 &lpar;NemesIIS&rpar;: one curly quote away from pre-auth RCE on IIS](https://dev.to/ahmed_memon_f17e868877740/cve-2026-142748-nemesiis-one-curly-quote-away-from-pre-auth-rce-on-iis-4bi3)
+- [Have you ever wondered which marketing channel actually brings customers to your website?](https://dev.to/house_of_marketing/have-you-ever-wondered-which-marketing-channel-actually-brings-customers-to-your-website-6lo)
+- [Looped 1.8T vs Brute-Force Scaling: When Does Training Infra Matter More Than Parameter Count?](https://dev.to/kling4ai-production/looped-18t-vs-brute-force-scaling-when-does-training-infra-matter-more-than-parameter-count-2fgn)
+- [Your robots.txt AI-crawler list is probably not a decision. It&#39;s a fossil.](https://dev.to/waveletbobo/your-robotstxt-ai-crawler-list-is-probably-not-a-decision-its-a-fossil-2408)
+- [How I Decide Between Microsoft Power Automate and n8n for Real Small-Team Workflows](https://dev.to/darshanasomani/how-i-decide-between-microsoft-power-automate-and-n8n-for-real-small-team-workflows-4opd)
+- [How 0.6 seconds of stereo footage fooled our VR video player](https://dev.to/forrestzhu/how-06-seconds-of-stereo-footage-fooled-our-vr-video-player-4ip5)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
