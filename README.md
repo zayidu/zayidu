@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Have you ever wondered which marketing channel actually brings customers to your website?](https://dev.to/house_of_marketing/have-you-ever-wondered-which-marketing-channel-actually-brings-customers-to-your-website-6lo)
-- [Looped 1.8T vs Brute-Force Scaling: When Does Training Infra Matter More Than Parameter Count?](https://dev.to/kling4ai-production/looped-18t-vs-brute-force-scaling-when-does-training-infra-matter-more-than-parameter-count-2fgn)
-- [Your robots.txt AI-crawler list is probably not a decision. It&#39;s a fossil.](https://dev.to/waveletbobo/your-robotstxt-ai-crawler-list-is-probably-not-a-decision-its-a-fossil-2408)
-- [How I Decide Between Microsoft Power Automate and n8n for Real Small-Team Workflows](https://dev.to/darshanasomani/how-i-decide-between-microsoft-power-automate-and-n8n-for-real-small-team-workflows-4opd)
-- [How 0.6 seconds of stereo footage fooled our VR video player](https://dev.to/forrestzhu/how-06-seconds-of-stereo-footage-fooled-our-vr-video-player-4ip5)
+- [What Exactly-Once Execution Really Means in a Trading System](https://dev.to/serge_ger/what-exactly-once-execution-really-means-in-a-trading-system-6f6)
+- [Jan 1, 2027 U.S. Energy Code Deadlines: FL 9th Ed., LA 2024 IECC &amp; DC 2024 COMcheck in TypeScript](https://dev.to/clearload/jan-1-2027-us-energy-code-deadlines-fl-9th-ed-la-2024-iecc-dc-2024-comcheck-in-typescript-3f95)
+- [Your Internal AI Search Knows More Than Your Employees Should: Document Permissions, Vector Indexes and the Quiet Leak in Enterprise RAG](https://dev.to/arknetdigital/your-internal-ai-search-knows-more-than-your-employees-should-document-permissions-vector-indexes-240n)
+- [Handling Underpaid, Overpaid and Late Crypto Payments in Your Billing System](https://dev.to/billions_works_inc/handling-underpaid-overpaid-and-late-crypto-payments-in-your-billing-system-53a5)
+- [Telegram bot: how to get a phone number with request_contact](https://dev.to/mamalubitlal/telegram-bot-how-to-get-a-phone-number-with-requestcontact-3ci1)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
