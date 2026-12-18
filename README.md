@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Claude Duet vs a Home-Built Agent Setup](https://dev.to/sazm_/claude-duet-vs-a-home-built-agent-setup-5hed)
-- [A Group ID Under memberIds: Auditing a MonkeyAI Model Grant](https://dev.to/byteio_3726/a-group-id-under-memberids-auditing-a-monkeyai-model-grant-5dj5)
-- [Meta Muse Realtime Voice Is Live for Developers at 2 Cents a Minute: Silence Is Billed, Reasoning Is Extra](https://dev.to/paullovelace/meta-muse-realtime-voice-is-live-for-developers-at-2-cents-a-minute-silence-is-billed-reasoning-3f75)
-- [Add a Chats tab to an existing SwiftUI app with Ethora](https://dev.to/ethora/add-a-chats-tab-to-an-existing-swiftui-app-with-ethora-3kfg)
-- [The Model Editor Lists Groups, Not Their Members](https://dev.to/codepro_3283/the-model-editor-lists-groups-not-their-members-5gji)
+- [Telegram bot: forward or copy a message](https://dev.to/mamalubitlal/telegram-bot-forward-or-copy-a-message-1f51)
+- [How to scrape Shopify store data and product catalogs in 2026 &lpar;Python, Node.js and MCP&rpar;](https://dev.to/fieldgrid/how-to-scrape-shopify-store-data-and-product-catalogs-in-2026-python-nodejs-and-mcp-1fdi)
+- [Before You Copy a Model: Missing Key vs. Empty List](https://dev.to/arjunpatel863/before-you-copy-a-model-missing-key-vs-empty-list-5hd0)
+- [The harness warned about home leakage, then ran the benchmark anyway](https://dev.to/cryptopunk_dz2_bd054446a6/the-harness-warned-about-home-leakage-then-ran-the-benchmark-anyway-317)
+- [CVE-2026-142748 &lpar;NemesIIS&rpar;: one curly quote away from pre-auth RCE on IIS](https://dev.to/ahmed_memon_f17e868877740/cve-2026-142748-nemesiis-one-curly-quote-away-from-pre-auth-rce-on-iis-4bi3)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
