@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [What Exactly-Once Execution Really Means in a Trading System](https://dev.to/serge_ger/what-exactly-once-execution-really-means-in-a-trading-system-6f6)
-- [Jan 1, 2027 U.S. Energy Code Deadlines: FL 9th Ed., LA 2024 IECC &amp; DC 2024 COMcheck in TypeScript](https://dev.to/clearload/jan-1-2027-us-energy-code-deadlines-fl-9th-ed-la-2024-iecc-dc-2024-comcheck-in-typescript-3f95)
-- [Your Internal AI Search Knows More Than Your Employees Should: Document Permissions, Vector Indexes and the Quiet Leak in Enterprise RAG](https://dev.to/arknetdigital/your-internal-ai-search-knows-more-than-your-employees-should-document-permissions-vector-indexes-240n)
-- [Handling Underpaid, Overpaid and Late Crypto Payments in Your Billing System](https://dev.to/billions_works_inc/handling-underpaid-overpaid-and-late-crypto-payments-in-your-billing-system-53a5)
-- [Telegram bot: how to get a phone number with request_contact](https://dev.to/mamalubitlal/telegram-bot-how-to-get-a-phone-number-with-requestcontact-3ci1)
+- [Australia Daily AI &amp; LLM Briefing - 19 December 2026](https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-19-december-2026-5hkj)
+- [AI principles for developers](https://dev.to/paulinhoprado/ai-principles-for-developers-4fin)
+- [Google OAuth verification stuck on &quot;privacy policy&quot;? Here&#39;s the checklist reviewers use](https://dev.to/tal_farage/google-oauth-verification-stuck-on-privacy-policy-heres-the-checklist-reviewers-use-1jmb)
+- [The 11-Module Enterprise Angular Roadmap: From Signals and RxJS to Vite, Zod, Testing, and SSR Deployment](https://dev.to/kandz/the-11-module-enterprise-angular-roadmap-from-signals-and-rxjs-to-vite-zod-testing-and-ssr-3o19)
+- [Day 45/90 – Advanced RAG Engineering: Validating Answer Citations at the Claim Level](https://dev.to/rimsha_kanwal/day-4590-advanced-rag-engineering-validating-answer-citations-at-the-claim-level-59hc)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
