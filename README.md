@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Can Proactive Failure Prediction Improve MTTR in Cloud Infrastructure?](https://dev.to/shieldx_/can-proactive-failure-prediction-improve-mttr-in-cloud-infrastructure-4pk4)
-- [Exploring CPU Caches](https://dev.to/david-alvarez-rosa/exploring-cpu-caches-5c8f)
-- [We asked the speaker to say one line. It asked a model what to say back.](https://dev.to/ilya_mozerov_867dbdd91feb/we-asked-the-speaker-to-say-one-line-it-asked-a-model-what-to-say-back-lg2)
-- [How a Cached amd64 Docker Image Made PostgreSQL 18 Look 46% Slower](https://dev.to/taras_h_7a24f2b356a6e/how-a-cached-amd64-docker-image-made-postgresql-18-look-46-slower-47j7)
-- [Dual-CNAME Custom Domains &amp; Client-Side WebCrypto TOTP: Decoupling Live Chat and 2FA from Shared SaaS Fingerprints](https://dev.to/llinkgrowth/dual-cname-custom-domains-client-side-webcrypto-totp-decoupling-live-chat-and-2fa-from-shared-c0i)
+- [NumPy for AI/ML: Numerical Computing and Array Operations in Python](https://dev.to/manislab96/numpy-for-aiml-numerical-computing-and-array-operations-in-python-5ddb)
+- [How to Persist State in an MV3 Service Worker &lpar;Without 300 Lines of Glue&rpar;](https://dev.to/dmitry_cherstvyi_0c87fabd/how-to-persist-state-in-an-mv3-service-worker-without-300-lines-of-glue-4nmm)
+- [Why Teams Keep Reusing the Wrong Production Fixes — And How We Built SentinelOps to Stop It](https://dev.to/sanjay_majji/why-teams-keep-reusing-the-wrong-production-fixes-and-how-we-built-sentinelops-to-stop-it-4paf)
+- [Green checks are not done](https://dev.to/kriegercisneros/green-checks-are-not-done-3984)
+- [SmaranAI](https://dev.to/deekshitha_gilla/smaranai-3kkd)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
