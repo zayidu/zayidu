@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [NumPy for AI/ML: Numerical Computing and Array Operations in Python](https://dev.to/manislab96/numpy-for-aiml-numerical-computing-and-array-operations-in-python-5ddb)
-- [How to Persist State in an MV3 Service Worker &lpar;Without 300 Lines of Glue&rpar;](https://dev.to/dmitry_cherstvyi_0c87fabd/how-to-persist-state-in-an-mv3-service-worker-without-300-lines-of-glue-4nmm)
-- [Why Teams Keep Reusing the Wrong Production Fixes — And How We Built SentinelOps to Stop It](https://dev.to/sanjay_majji/why-teams-keep-reusing-the-wrong-production-fixes-and-how-we-built-sentinelops-to-stop-it-4paf)
-- [Green checks are not done](https://dev.to/kriegercisneros/green-checks-are-not-done-3984)
-- [SmaranAI](https://dev.to/deekshitha_gilla/smaranai-3kkd)
+- [Boat and sub moving](https://dev.to/sister_mariamonahan_65f5/boat-and-sub-moving-57a5)
+- [One puzzle per date: seeding a daily Christmas-tree board from the calendar, checked by a solver](https://dev.to/cx858888prog/one-puzzle-per-date-seeding-a-daily-christmas-tree-board-from-the-calendar-checked-by-a-solver-2b4a)
+- [Fishes](https://dev.to/sister_mariamonahan_65f5/fishes-658)
+- [Deploy a Telegram bot from GitHub: one push and a restart](https://dev.to/mamalubitlal/deploy-a-telegram-bot-from-github-one-push-and-a-restart-183o)
+- [moving squares optical illusion](https://dev.to/sister_mariamonahan_65f5/moving-squares-optical-illusion-3dnc)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
