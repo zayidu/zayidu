@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Notes on how iOS live video dubbing apps actually work under the hood](https://dev.to/naoki_ishihara_d8646adfae/notes-on-how-ios-live-video-dubbing-apps-actually-work-under-the-hood-2l3n)
-- [Not a Replacement: MoQ vs WebRTC, and Where Each One Fits](https://dev.to/wei_shi_683f515fd2ebe4b9b/not-a-replacement-moq-vs-webrtc-and-where-each-one-fits-3edi)
-- [Only 1% Pass: How I Built a 30-Second Daily Challenge Game in One HTML File](https://dev.to/studiolimai/only-1-pass-how-i-built-a-30-second-daily-challenge-game-in-one-html-file-7h4)
-- [Designing Client-Side Data Operations for a Privacy-First Rubric Engine in TypeScript](https://dev.to/jay_offerku/designing-client-side-data-operations-for-a-privacy-first-rubric-engine-in-typescript-48o5)
-- [تكلفة واتساب للأعمال مش رقم واحد](https://dev.to/mhmdfaresaffiliate/tklf-wtsb-llml-msh-rqm-whd-22hb)
+- [Can Proactive Failure Prediction Improve MTTR in Cloud Infrastructure?](https://dev.to/shieldx_/can-proactive-failure-prediction-improve-mttr-in-cloud-infrastructure-4pk4)
+- [Exploring CPU Caches](https://dev.to/david-alvarez-rosa/exploring-cpu-caches-5c8f)
+- [We asked the speaker to say one line. It asked a model what to say back.](https://dev.to/ilya_mozerov_867dbdd91feb/we-asked-the-speaker-to-say-one-line-it-asked-a-model-what-to-say-back-lg2)
+- [How a Cached amd64 Docker Image Made PostgreSQL 18 Look 46% Slower](https://dev.to/taras_h_7a24f2b356a6e/how-a-cached-amd64-docker-image-made-postgresql-18-look-46-slower-47j7)
+- [Dual-CNAME Custom Domains &amp; Client-Side WebCrypto TOTP: Decoupling Live Chat and 2FA from Shared SaaS Fingerprints](https://dev.to/llinkgrowth/dual-cname-custom-domains-client-side-webcrypto-totp-decoupling-live-chat-and-2fa-from-shared-c0i)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
