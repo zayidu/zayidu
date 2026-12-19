@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Cookie Consent Banners: Ask for Permission Without Hijacking the Page](https://dev.to/og_gravix/cookie-consent-banners-ask-for-permission-without-hijacking-the-page-10bo)
-- [Tracing a Reconciliation Agent with Sentry: catching silent tool failures on Qwen2.5-3B](https://dev.to/l136966783art/tracing-a-reconciliation-agent-with-sentry-catching-silent-tool-failures-on-qwen25-3b-2noj)
-- [NGB Platform v3.5.0: Output Templates &amp; Reference Explorer](https://dev.to/ngbplatform/ngb-platform-v350-output-templates-reference-explorer-2a7p)
-- [Day 60: two months in, first sale still open](https://dev.to/wyeco_ai/day-60-two-months-in-first-sale-still-open-gh4)
-- [Terra Security found 1Password autofill leaked your card digits](https://dev.to/randomchaos/terra-security-found-1password-autofill-leaked-your-card-digits-3n45)
+- [In-App Announcement Banners: Say It Once, Then Get Out of the Way](https://dev.to/og_gravix/in-app-announcement-banners-say-it-once-then-get-out-of-the-way-4eje)
+- [MonkeyAI Offboarding: Separate Direct Grants From Group Grants](https://dev.to/appjs_3979/monkeyai-offboarding-separate-direct-grants-from-group-grants-5fm0)
+- [A Team Model Rollout Sign-Off: Three Evidence Rows, Not a Guess](https://dev.to/bytepro_1774/a-team-model-rollout-sign-off-three-evidence-rows-not-a-guess-29a5)
+- [Project Management Careers Need Structure, Experience and Change Skills](https://dev.to/springlio/project-management-careers-need-structure-experience-and-change-skills-1ki)
+- [A Missing-Model Ticket: Record Evidence, Not an Access Verdict](https://dev.to/devlab_1905/a-missing-model-ticket-record-evidence-not-an-access-verdict-387k)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
