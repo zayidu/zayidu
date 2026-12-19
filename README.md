@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [In-App Announcement Banners: Say It Once, Then Get Out of the Way](https://dev.to/og_gravix/in-app-announcement-banners-say-it-once-then-get-out-of-the-way-4eje)
-- [MonkeyAI Offboarding: Separate Direct Grants From Group Grants](https://dev.to/appjs_3979/monkeyai-offboarding-separate-direct-grants-from-group-grants-5fm0)
-- [A Team Model Rollout Sign-Off: Three Evidence Rows, Not a Guess](https://dev.to/bytepro_1774/a-team-model-rollout-sign-off-three-evidence-rows-not-a-guess-29a5)
-- [Project Management Careers Need Structure, Experience and Change Skills](https://dev.to/springlio/project-management-careers-need-structure-experience-and-change-skills-1ki)
-- [A Missing-Model Ticket: Record Evidence, Not an Access Verdict](https://dev.to/devlab_1905/a-missing-model-ticket-record-evidence-not-an-access-verdict-387k)
+- [Notes on how iOS live video dubbing apps actually work under the hood](https://dev.to/naoki_ishihara_d8646adfae/notes-on-how-ios-live-video-dubbing-apps-actually-work-under-the-hood-2l3n)
+- [Not a Replacement: MoQ vs WebRTC, and Where Each One Fits](https://dev.to/wei_shi_683f515fd2ebe4b9b/not-a-replacement-moq-vs-webrtc-and-where-each-one-fits-3edi)
+- [Only 1% Pass: How I Built a 30-Second Daily Challenge Game in One HTML File](https://dev.to/studiolimai/only-1-pass-how-i-built-a-30-second-daily-challenge-game-in-one-html-file-7h4)
+- [Designing Client-Side Data Operations for a Privacy-First Rubric Engine in TypeScript](https://dev.to/jay_offerku/designing-client-side-data-operations-for-a-privacy-first-rubric-engine-in-typescript-48o5)
+- [تكلفة واتساب للأعمال مش رقم واحد](https://dev.to/mhmdfaresaffiliate/tklf-wtsb-llml-msh-rqm-whd-22hb)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
