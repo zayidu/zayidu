@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [I built a JSON repair benchmark out of real broken JSON](https://dev.to/henrybingleton/i-built-a-json-repair-benchmark-out-of-real-broken-json-1afb)
-- [Two node-influx References: Counting a Client Library Without Overclaiming](https://dev.to/fredericktolliver/two-node-influx-references-counting-a-client-library-without-overclaiming-3f24)
-- [Devlog #6: cuatro notas de jugadores que cambiaron mi onboarding en un juego gratis de agencia K-pop](https://dev.to/gilboard_boss/devlog-6-cuatro-notas-de-jugadores-que-cambiaron-mi-onboarding-en-un-juego-gratis-de-agencia-k-pop-3in0)
-- [How far is a range of zero? Testing 180 shots on a ten-tile board](https://dev.to/mechafrontier/how-far-is-a-range-of-zero-testing-180-shots-on-a-ten-tile-board-1ce3)
-- [Don&#39;t Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead](https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb)
+- [Building a Zero-Backend IRS Schedule 1-A Tax Calculator &amp; Live NHTSA VIN Assembly Checker with Next.js Static Export](https://dev.to/aa_dd_404c31620627b3af89c/building-a-zero-backend-irs-schedule-1-a-tax-calculator-live-nhtsa-vin-assembly-checker-with-49jg)
+- [Merging 4 Acceptance PDFs with 14 Verified Clickable Bookmarks in 21.6s via Gemini and BFBTcode MCP](https://dev.to/dongfutong/merging-4-acceptance-pdfs-with-14-verified-clickable-bookmarks-in-216s-via-gemini-and-bfbtcode-mcp-3p85)
+- [Questions to Ask Before Your Business Software Becomes a Liability](https://dev.to/foundry5/questions-to-ask-before-your-business-software-becomes-a-liability-50ea)
+- [Taking an AI-built app to production: the deploy-day checklist I run](https://dev.to/tirumala_rao_42902c822616/taking-an-ai-built-app-to-production-the-deploy-day-checklist-i-run-1n8n)
+- [Part 13: Content enricher: retrieval or a tool call?](https://dev.to/thasha/part-13-content-enricher-retrieval-or-a-tool-call-29g3)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
