@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Hello DEV! Building Solo with Next.js &amp; AI](https://dev.to/ipaoding/hello-dev-building-solo-with-nextjs-ai-4n16)
-- [The RSI Never Traded in 2024. Delete 2024 and It Jumps from 41st to 85th Percentile.](https://dev.to/leichenbuilds/the-rsi-never-traded-in-2024-delete-2024-and-it-jumps-from-41st-to-85th-percentile-3doi)
-- [WhatsApp AI Agent Block: Why Meta Muse is Triggering Government Scrutiny](https://dev.to/claudecraftai/whatsapp-ai-agent-block-why-meta-muse-is-triggering-government-scrutiny-1f8o)
-- [Turn Jira tickets into a client update someone can act on](https://dev.to/effortless_reports/turn-jira-tickets-into-a-client-update-someone-can-act-on-3jpb)
-- [Did the image prompt work? Measuring empty space with Python](https://dev.to/laconicleon/did-the-image-prompt-work-measuring-empty-space-with-python-25dh)
+- [Two coding agents, two Git worktrees, one very confused test database](https://dev.to/chen_whaz/two-coding-agents-two-git-worktrees-one-very-confused-test-database-k7f)
+- [How to change App Store screenshots after release](https://dev.to/keymaker_technologies/how-to-change-app-store-screenshots-after-release-4gl6)
+- [Modeling Human Circadian Phase-Response Curves &lpar;PRC&rpar; Completely Offline in SwiftUI for Long-Haul Flyers](https://dev.to/leotechstack/modeling-human-circadian-phase-response-curves-prc-completely-offline-in-swiftui-for-long-haul-1nkc)
+- [Optimizing Image Transformations and Category Pagination for a Next.js Game Portal](https://dev.to/hoko_games_02c7ae7ddd3db3/optimizing-image-transformations-and-category-pagination-for-a-nextjs-game-portal-2f2c)
+- [Luminary-MINT: drag predictions that barely move when the mesh changes](https://dev.to/ryutai_ai/luminary-mint-drag-predictions-that-barely-move-when-the-mesh-changes-2nj2)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
