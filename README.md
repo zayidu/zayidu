@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Boat and sub moving](https://dev.to/sister_mariamonahan_65f5/boat-and-sub-moving-57a5)
-- [One puzzle per date: seeding a daily Christmas-tree board from the calendar, checked by a solver](https://dev.to/cx858888prog/one-puzzle-per-date-seeding-a-daily-christmas-tree-board-from-the-calendar-checked-by-a-solver-2b4a)
-- [Fishes](https://dev.to/sister_mariamonahan_65f5/fishes-658)
-- [Deploy a Telegram bot from GitHub: one push and a restart](https://dev.to/mamalubitlal/deploy-a-telegram-bot-from-github-one-push-and-a-restart-183o)
-- [moving squares optical illusion](https://dev.to/sister_mariamonahan_65f5/moving-squares-optical-illusion-3dnc)
+- [I built a JSON repair benchmark out of real broken JSON](https://dev.to/henrybingleton/i-built-a-json-repair-benchmark-out-of-real-broken-json-1afb)
+- [Two node-influx References: Counting a Client Library Without Overclaiming](https://dev.to/fredericktolliver/two-node-influx-references-counting-a-client-library-without-overclaiming-3f24)
+- [Devlog #6: cuatro notas de jugadores que cambiaron mi onboarding en un juego gratis de agencia K-pop](https://dev.to/gilboard_boss/devlog-6-cuatro-notas-de-jugadores-que-cambiaron-mi-onboarding-en-un-juego-gratis-de-agencia-k-pop-3in0)
+- [How far is a range of zero? Testing 180 shots on a ten-tile board](https://dev.to/mechafrontier/how-far-is-a-range-of-zero-testing-180-shots-on-a-ten-tile-board-1ce3)
+- [Don&#39;t Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead](https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
