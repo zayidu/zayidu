@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Two coding agents, two Git worktrees, one very confused test database](https://dev.to/chen_whaz/two-coding-agents-two-git-worktrees-one-very-confused-test-database-k7f)
-- [How to change App Store screenshots after release](https://dev.to/keymaker_technologies/how-to-change-app-store-screenshots-after-release-4gl6)
-- [Modeling Human Circadian Phase-Response Curves &lpar;PRC&rpar; Completely Offline in SwiftUI for Long-Haul Flyers](https://dev.to/leotechstack/modeling-human-circadian-phase-response-curves-prc-completely-offline-in-swiftui-for-long-haul-1nkc)
-- [Optimizing Image Transformations and Category Pagination for a Next.js Game Portal](https://dev.to/hoko_games_02c7ae7ddd3db3/optimizing-image-transformations-and-category-pagination-for-a-nextjs-game-portal-2f2c)
-- [Luminary-MINT: drag predictions that barely move when the mesh changes](https://dev.to/ryutai_ai/luminary-mint-drag-predictions-that-barely-move-when-the-mesh-changes-2nj2)
+- [Fixing an Off-by-One Inventory Bug with 12 Boundary Tests &amp; Verification Report in 52s via BFBTcode](https://dev.to/dongfutong/fixing-an-off-by-one-inventory-bug-with-12-boundary-tests-verification-report-in-52s-via-bfbtcode-4mol)
+- [What We Learned Building a Decoy System Against AI-Powered Attacks](https://dev.to/richard_smith_154156d471ef/what-we-learned-building-a-decoy-system-against-ai-powered-attacks-1dk7)
+- [أغلب وكلاء الذكاء الاصطناعي اليوم يطلبون منك حاسوب مفتوح أو خوادم معقدة حتى تبدأ تجربة بسيطة لكن الفكرة التي بدأت بها مشروع Lamsa Agent مختلفة تماما أردت تطبيق أندرويد أصلي مكتوب بلغة Kotlin و Jetpack Compose يشتغل في جيبك مباشرة ويدعم العربية والإنجليزية](https://dev.to/atr7a/glb-wkl-ldhk-lstny-lywm-ytlbwn-mnk-hswb-mftwh-w-khwdm-mqd-ht-tbd-tjrb-bsyt-lkn-383e)
+- [Stop Pasting Secrets and Losing Context: A Self-Hosted Open-Source Stack for AI Agents](https://dev.to/n24q02m/stop-pasting-secrets-and-losing-context-a-self-hosted-open-source-stack-for-ai-agents-2lfm)
+- [When CVE-2026-155706 Patching Slips: Compensating Controls That Reduce Risk](https://dev.to/stark_zhuang_df5076f35c68/when-cve-2026-155706-patching-slips-compensating-controls-that-reduce-risk-3m71)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
