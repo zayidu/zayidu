@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Building a Zero-Backend IRS Schedule 1-A Tax Calculator &amp; Live NHTSA VIN Assembly Checker with Next.js Static Export](https://dev.to/aa_dd_404c31620627b3af89c/building-a-zero-backend-irs-schedule-1-a-tax-calculator-live-nhtsa-vin-assembly-checker-with-49jg)
-- [Merging 4 Acceptance PDFs with 14 Verified Clickable Bookmarks in 21.6s via Gemini and BFBTcode MCP](https://dev.to/dongfutong/merging-4-acceptance-pdfs-with-14-verified-clickable-bookmarks-in-216s-via-gemini-and-bfbtcode-mcp-3p85)
-- [Questions to Ask Before Your Business Software Becomes a Liability](https://dev.to/foundry5/questions-to-ask-before-your-business-software-becomes-a-liability-50ea)
-- [Taking an AI-built app to production: the deploy-day checklist I run](https://dev.to/tirumala_rao_42902c822616/taking-an-ai-built-app-to-production-the-deploy-day-checklist-i-run-1n8n)
-- [Part 13: Content enricher: retrieval or a tool call?](https://dev.to/thasha/part-13-content-enricher-retrieval-or-a-tool-call-29g3)
+- [Hello DEV! Building Solo with Next.js &amp; AI](https://dev.to/ipaoding/hello-dev-building-solo-with-nextjs-ai-4n16)
+- [The RSI Never Traded in 2024. Delete 2024 and It Jumps from 41st to 85th Percentile.](https://dev.to/leichenbuilds/the-rsi-never-traded-in-2024-delete-2024-and-it-jumps-from-41st-to-85th-percentile-3doi)
+- [WhatsApp AI Agent Block: Why Meta Muse is Triggering Government Scrutiny](https://dev.to/claudecraftai/whatsapp-ai-agent-block-why-meta-muse-is-triggering-government-scrutiny-1f8o)
+- [Turn Jira tickets into a client update someone can act on](https://dev.to/effortless_reports/turn-jira-tickets-into-a-client-update-someone-can-act-on-3jpb)
+- [Did the image prompt work? Measuring empty space with Python](https://dev.to/laconicleon/did-the-image-prompt-work-measuring-empty-space-with-python-25dh)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
