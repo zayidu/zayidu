@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [What Is Q4_K_M Quantization? A Plain-English Guide for Local AI](https://dev.to/sarma_bkp_b06a8e69f8c20e5/what-is-q4km-quantization-a-plain-english-guide-for-local-ai-3pdc)
-- [Why I Built a Local-First, Fail-Closed Browser Video &amp; Screenshot MCP for AI Coding Agents](https://dev.to/senih_bayankulu/why-i-built-a-local-first-fail-closed-browser-video-screenshot-mcp-for-ai-coding-agents-m8m)
-- [Make vs n8n Real Cost &lpar;2026&rpar;: Managed Cloud vs Self-Hosted VPS &amp; Maintenance Math](https://dev.to/taime_ai/make-vs-n8n-real-cost-2026-managed-cloud-vs-self-hosted-vps-maintenance-math-1m00)
-- [AI Avatar v32 &lpar;Anki Flashcards, Voxel Avatar, Image Generation, Avatar Run&rpar;🤩](https://dev.to/webdeveloperhyper/ai-avatar-v32-anki-flashcards-voxel-avatar-image-generation-avatar-run-m7o)
-- [Zero errors in Sentry. My print agent still misread five words.](https://dev.to/darren_d/zero-errors-in-sentry-my-print-agent-still-misread-five-words-3kei)
+- [What a bot slot does not give you, and when you need a VPS instead](https://dev.to/mamalubitlal/what-a-bot-slot-does-not-give-you-and-when-you-need-a-vps-instead-35ml)
+- [Custom software development in Vietnam for building retrofit handovers](https://dev.to/khanhmicroads/custom-software-development-in-vietnam-for-building-retrofit-handovers-46dn)
+- [What nginx does when the DNS record behind proxy_pass changes](https://dev.to/remdore/what-nginx-does-when-the-dns-record-behind-proxypass-changes-480a)
+- [Building a 30-companion tactical roguelike in Godot: ALOES Tactics 1.1](https://dev.to/aloestactics/building-a-30-companion-tactical-roguelike-in-godot-aloes-tactics-11-3bcc)
+- [Your Coding Agent&#39;s Login Is Now the Target. Not Your App. 🔐🤖](https://dev.to/aheadkit/your-coding-agents-login-is-now-the-target-not-your-app-25m6)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
