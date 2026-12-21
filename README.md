@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Fixing an Off-by-One Inventory Bug with 12 Boundary Tests &amp; Verification Report in 52s via BFBTcode](https://dev.to/dongfutong/fixing-an-off-by-one-inventory-bug-with-12-boundary-tests-verification-report-in-52s-via-bfbtcode-4mol)
-- [What We Learned Building a Decoy System Against AI-Powered Attacks](https://dev.to/richard_smith_154156d471ef/what-we-learned-building-a-decoy-system-against-ai-powered-attacks-1dk7)
-- [أغلب وكلاء الذكاء الاصطناعي اليوم يطلبون منك حاسوب مفتوح أو خوادم معقدة حتى تبدأ تجربة بسيطة لكن الفكرة التي بدأت بها مشروع Lamsa Agent مختلفة تماما أردت تطبيق أندرويد أصلي مكتوب بلغة Kotlin و Jetpack Compose يشتغل في جيبك مباشرة ويدعم العربية والإنجليزية](https://dev.to/atr7a/glb-wkl-ldhk-lstny-lywm-ytlbwn-mnk-hswb-mftwh-w-khwdm-mqd-ht-tbd-tjrb-bsyt-lkn-383e)
-- [Stop Pasting Secrets and Losing Context: A Self-Hosted Open-Source Stack for AI Agents](https://dev.to/n24q02m/stop-pasting-secrets-and-losing-context-a-self-hosted-open-source-stack-for-ai-agents-2lfm)
-- [When CVE-2026-155706 Patching Slips: Compensating Controls That Reduce Risk](https://dev.to/stark_zhuang_df5076f35c68/when-cve-2026-155706-patching-slips-compensating-controls-that-reduce-risk-3m71)
+- [What Is Q4_K_M Quantization? A Plain-English Guide for Local AI](https://dev.to/sarma_bkp_b06a8e69f8c20e5/what-is-q4km-quantization-a-plain-english-guide-for-local-ai-3pdc)
+- [Why I Built a Local-First, Fail-Closed Browser Video &amp; Screenshot MCP for AI Coding Agents](https://dev.to/senih_bayankulu/why-i-built-a-local-first-fail-closed-browser-video-screenshot-mcp-for-ai-coding-agents-m8m)
+- [Make vs n8n Real Cost &lpar;2026&rpar;: Managed Cloud vs Self-Hosted VPS &amp; Maintenance Math](https://dev.to/taime_ai/make-vs-n8n-real-cost-2026-managed-cloud-vs-self-hosted-vps-maintenance-math-1m00)
+- [AI Avatar v32 &lpar;Anki Flashcards, Voxel Avatar, Image Generation, Avatar Run&rpar;🤩](https://dev.to/webdeveloperhyper/ai-avatar-v32-anki-flashcards-voxel-avatar-image-generation-avatar-run-m7o)
+- [Zero errors in Sentry. My print agent still misread five words.](https://dev.to/darren_d/zero-errors-in-sentry-my-print-agent-still-misread-five-words-3kei)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
