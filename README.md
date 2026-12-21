@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [What a bot slot does not give you, and when you need a VPS instead](https://dev.to/mamalubitlal/what-a-bot-slot-does-not-give-you-and-when-you-need-a-vps-instead-35ml)
-- [Custom software development in Vietnam for building retrofit handovers](https://dev.to/khanhmicroads/custom-software-development-in-vietnam-for-building-retrofit-handovers-46dn)
-- [What nginx does when the DNS record behind proxy_pass changes](https://dev.to/remdore/what-nginx-does-when-the-dns-record-behind-proxypass-changes-480a)
-- [Building a 30-companion tactical roguelike in Godot: ALOES Tactics 1.1](https://dev.to/aloestactics/building-a-30-companion-tactical-roguelike-in-godot-aloes-tactics-11-3bcc)
-- [Your Coding Agent&#39;s Login Is Now the Target. Not Your App. 🔐🤖](https://dev.to/aheadkit/your-coding-agents-login-is-now-the-target-not-your-app-25m6)
+- [OpenAI Says GPT-Ada Controlled a Robot on Household and Manufacturing Tasks](https://dev.to/alifar/openai-says-gpt-ada-controlled-a-robot-on-household-and-manufacturing-tasks-4pkm)
+- [ITMS-90683: Missing purpose string error](https://dev.to/keymaker_technologies/itms-90683-missing-purpose-string-error-1ia6)
+- [Daily Dose of DevOps — Platform capability: with strong compliance requirements](https://dev.to/marco13moo/daily-dose-of-devops-platform-capability-with-strong-compliance-requirements-2cj4)
+- [Idempotency Keys &amp; Retry-Safe APIs: How to Stop Double-Charging Users](https://dev.to/samareshdas/idempotency-keys-retry-safe-apis-how-to-stop-double-charging-users-n07)
+- [How retrieval augmented generation AI improves model accuracy and reliability](https://dev.to/ai_automationblueprint_8/how-retrieval-augmented-generation-ai-improves-model-accuracy-and-reliability-2882)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
