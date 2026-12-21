@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [OpenAI Says GPT-Ada Controlled a Robot on Household and Manufacturing Tasks](https://dev.to/alifar/openai-says-gpt-ada-controlled-a-robot-on-household-and-manufacturing-tasks-4pkm)
-- [ITMS-90683: Missing purpose string error](https://dev.to/keymaker_technologies/itms-90683-missing-purpose-string-error-1ia6)
-- [Daily Dose of DevOps — Platform capability: with strong compliance requirements](https://dev.to/marco13moo/daily-dose-of-devops-platform-capability-with-strong-compliance-requirements-2cj4)
-- [Idempotency Keys &amp; Retry-Safe APIs: How to Stop Double-Charging Users](https://dev.to/samareshdas/idempotency-keys-retry-safe-apis-how-to-stop-double-charging-users-n07)
-- [How retrieval augmented generation AI improves model accuracy and reliability](https://dev.to/ai_automationblueprint_8/how-retrieval-augmented-generation-ai-improves-model-accuracy-and-reliability-2882)
+- [Meta Ads MCP: Connect Claude or ChatGPT to Meta Ads &lpar;2026 Guide&rpar;](https://dev.to/siamak_freydoonnejad_bf1c/meta-ads-mcp-connect-claude-or-chatgpt-to-meta-ads-2026-guide-5pd)
+- [كيف تقيس جودة تحويل الكلام إلى نص بالدارجة الجزائرية الممزوجة بالفرنسية؟](https://dev.to/natiq/kyf-tqys-jwd-thwyl-lklm-l-ns-bldrj-ljzyry-lmmzwj-blfrnsy-4947)
+- [From a Figma URL to a custom WordPress theme with Claude Code or Codex&quot;](https://dev.to/saidmounaim/from-a-figma-url-to-a-custom-wordpress-theme-with-claude-code-or-codex-4lga)
+- [Five same-seed runs, two varying chats: a 70% pooled rate is one chat plus a flat floor](https://dev.to/ilya_mozerov_867dbdd91feb/five-same-seed-runs-two-varying-chats-a-70-pooled-rate-is-one-chat-plus-a-flat-floor-3an1)
+- [Darija et français dans la même phrase : comment noter une reconnaissance vocale ?](https://dev.to/natiq/darija-et-francais-dans-la-meme-phrase-comment-noter-une-reconnaissance-vocale--5308)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
