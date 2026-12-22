@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [With Turborepo&#39;s cache, tests that pass in PR CI fail after merge](https://dev.to/shinagawa-web/with-turborepos-cache-tests-that-pass-in-pr-ci-fail-after-merge-2b8m)
-- [When AI Coding Agents Live on Three Machines, Where Does the Work Run?](https://dev.to/bargan/when-ai-coding-agents-live-on-three-machines-where-does-the-work-run-35il)
-- [Claude Code&#39;s New Code Mode Runs JavaScript. Are Your Guardrails Still Checking the Right Thing?](https://dev.to/bargan/claude-codes-new-code-mode-runs-javascript-are-your-guardrails-still-checking-the-right-thing-2n3e)
-- [Ludo rules explained from the first six to the last piece home](https://dev.to/board_it_b11ff7d58bf863f8/ludo-rules-explained-from-the-first-six-to-the-last-piece-home-92e)
-- [Credit Card Statement as a State Machine: From UNPAID to FULLY_PAID Without Invalid States](https://dev.to/devanshu_patil/credit-card-statement-as-a-state-machine-from-unpaid-to-fullypaid-without-invalid-states-13ld)
+- [cloud-init: The Things I Automate on Every Server&#39;s First Boot](https://dev.to/kaizhou_sec/cloud-init-the-things-i-automate-on-every-servers-first-boot-5269)
+- [Benchmarking Opus against Sonnet for agent tasks and cutting the results into a 60s walkthrough](https://dev.to/imapphelp/benchmarking-opus-against-sonnet-for-agent-tasks-and-cutting-the-results-into-a-60s-walkthrough-3k12)
+- [How Ben Safdi Used Claude to Model and Design an Axion Dark Matter Search](https://dev.to/alifar/how-ben-safdi-used-claude-to-model-and-design-an-axion-dark-matter-search-faf)
+- [Lecture 10: The Mechanics of FlashAttention — IO-Awareness, Tiling and Fused Softmax](https://dev.to/suresh_kumar_de3920bedd1c/lecture-10-the-mechanics-of-flashattention-io-awareness-tiling-and-fused-softmax-12i)
+- [Why open-source apps say &#39;Unknown publisher&#39;: the economics of code signing](https://dev.to/team-spotube/why-open-source-apps-say-unknown-publisher-the-economics-of-code-signing-326e)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
