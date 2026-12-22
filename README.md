@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [We promised a bot. Discord had other plans.](https://dev.to/maref/we-promised-a-bot-discord-had-other-plans-3h29)
-- [Chai Deep Equal Ignore Fields: A Practical Guide](https://dev.to/nora-whitfield/chai-deep-equal-ignore-fields-a-practical-guide-239f)
-- [Bun 1.5 Changed Defaults That Can Quietly Break Your Tests and Builds](https://dev.to/harsh_navadiya/bun-15-changed-defaults-that-can-quietly-break-your-tests-and-builds-37i3)
-- [How to Build a Vet Clinic Website and Landing Page in the UAE, Step by Step](https://dev.to/mythex/how-to-build-a-vet-clinic-website-and-landing-page-in-the-uae-step-by-step-2iph)
-- [A prompt is a work instruction: a six-part stack, versioned library, golden-set rubric and release gates by risk](https://dev.to/careernote/a-prompt-is-a-work-instruction-a-six-part-stack-versioned-library-golden-set-rubric-and-release-4kp2)
+- [With Turborepo&#39;s cache, tests that pass in PR CI fail after merge](https://dev.to/shinagawa-web/with-turborepos-cache-tests-that-pass-in-pr-ci-fail-after-merge-2b8m)
+- [When AI Coding Agents Live on Three Machines, Where Does the Work Run?](https://dev.to/bargan/when-ai-coding-agents-live-on-three-machines-where-does-the-work-run-35il)
+- [Claude Code&#39;s New Code Mode Runs JavaScript. Are Your Guardrails Still Checking the Right Thing?](https://dev.to/bargan/claude-codes-new-code-mode-runs-javascript-are-your-guardrails-still-checking-the-right-thing-2n3e)
+- [Ludo rules explained from the first six to the last piece home](https://dev.to/board_it_b11ff7d58bf863f8/ludo-rules-explained-from-the-first-six-to-the-last-piece-home-92e)
+- [Credit Card Statement as a State Machine: From UNPAID to FULLY_PAID Without Invalid States](https://dev.to/devanshu_patil/credit-card-statement-as-a-state-machine-from-unpaid-to-fullypaid-without-invalid-states-13ld)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
