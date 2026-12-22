@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Meta Ads MCP: Connect Claude or ChatGPT to Meta Ads &lpar;2026 Guide&rpar;](https://dev.to/siamak_freydoonnejad_bf1c/meta-ads-mcp-connect-claude-or-chatgpt-to-meta-ads-2026-guide-5pd)
-- [كيف تقيس جودة تحويل الكلام إلى نص بالدارجة الجزائرية الممزوجة بالفرنسية؟](https://dev.to/natiq/kyf-tqys-jwd-thwyl-lklm-l-ns-bldrj-ljzyry-lmmzwj-blfrnsy-4947)
-- [From a Figma URL to a custom WordPress theme with Claude Code or Codex&quot;](https://dev.to/saidmounaim/from-a-figma-url-to-a-custom-wordpress-theme-with-claude-code-or-codex-4lga)
-- [Five same-seed runs, two varying chats: a 70% pooled rate is one chat plus a flat floor](https://dev.to/ilya_mozerov_867dbdd91feb/five-same-seed-runs-two-varying-chats-a-70-pooled-rate-is-one-chat-plus-a-flat-floor-3an1)
-- [Darija et français dans la même phrase : comment noter une reconnaissance vocale ?](https://dev.to/natiq/darija-et-francais-dans-la-meme-phrase-comment-noter-une-reconnaissance-vocale--5308)
+- [We promised a bot. Discord had other plans.](https://dev.to/maref/we-promised-a-bot-discord-had-other-plans-3h29)
+- [Chai Deep Equal Ignore Fields: A Practical Guide](https://dev.to/nora-whitfield/chai-deep-equal-ignore-fields-a-practical-guide-239f)
+- [Bun 1.5 Changed Defaults That Can Quietly Break Your Tests and Builds](https://dev.to/harsh_navadiya/bun-15-changed-defaults-that-can-quietly-break-your-tests-and-builds-37i3)
+- [How to Build a Vet Clinic Website and Landing Page in the UAE, Step by Step](https://dev.to/mythex/how-to-build-a-vet-clinic-website-and-landing-page-in-the-uae-step-by-step-2iph)
+- [A prompt is a work instruction: a six-part stack, versioned library, golden-set rubric and release gates by risk](https://dev.to/careernote/a-prompt-is-a-work-instruction-a-six-part-stack-versioned-library-golden-set-rubric-and-release-4kp2)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
