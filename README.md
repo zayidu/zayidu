@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [cloud-init: The Things I Automate on Every Server&#39;s First Boot](https://dev.to/kaizhou_sec/cloud-init-the-things-i-automate-on-every-servers-first-boot-5269)
-- [Benchmarking Opus against Sonnet for agent tasks and cutting the results into a 60s walkthrough](https://dev.to/imapphelp/benchmarking-opus-against-sonnet-for-agent-tasks-and-cutting-the-results-into-a-60s-walkthrough-3k12)
-- [How Ben Safdi Used Claude to Model and Design an Axion Dark Matter Search](https://dev.to/alifar/how-ben-safdi-used-claude-to-model-and-design-an-axion-dark-matter-search-faf)
-- [Lecture 10: The Mechanics of FlashAttention — IO-Awareness, Tiling and Fused Softmax](https://dev.to/suresh_kumar_de3920bedd1c/lecture-10-the-mechanics-of-flashattention-io-awareness-tiling-and-fused-softmax-12i)
-- [Why open-source apps say &#39;Unknown publisher&#39;: the economics of code signing](https://dev.to/team-spotube/why-open-source-apps-say-unknown-publisher-the-economics-of-code-signing-326e)
+- [Google Rebuilt Gemini&#39;s Post-Training Loop. The Rubric Is the Interesting Part](https://dev.to/kartalioai/google-rebuilt-geminis-post-training-loop-the-rubric-is-the-interesting-part-226)
+- [Illinois AI in employment notice rules and NYC Local Law 144: a practical compliance checklist for hiring teams](https://dev.to/infyva/illinois-ai-in-employment-notice-rules-and-nyc-local-law-144-a-practical-compliance-checklist-for-11e6)
+- [How to Take Full-Page Screenshots of 1,000 Websites &lpar;No Code, or 10 Lines of Python&rpar;](https://dev.to/tdargenio/how-to-take-full-page-screenshots-of-1000-websites-no-code-or-10-lines-of-python-6fe)
+- [Sibling discount, monthly churn and contribution per student: modelling a kids lesson academy in plain JavaScript](https://dev.to/dampoostudio/sibling-discount-monthly-churn-and-contribution-per-student-modelling-a-kids-lesson-academy-in-3g7p)
+- [Software engineer interview questions: a 20-question technical screening bank with 1–5 scoring anchors](https://dev.to/infyva/software-engineer-interview-questions-a-20-question-technical-screening-bank-with-1-5-scoring-35a1)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
