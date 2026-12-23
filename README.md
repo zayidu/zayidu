@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Kimi K3.2 Flash at $0.30: Why Cost Per Task Beats Cost Per Token for Developers](https://dev.to/artificial_intelligencef/kimi-k32-flash-at-030-why-cost-per-task-beats-cost-per-token-for-developers-4li7)
-- [A 2027 U-shaped kitchen measured wall to wall: 46.22 sqft, not 55.25 - and a 113.8-inch back wall needs a second slab](https://dev.to/gjsdly1star/a-2027-u-shaped-kitchen-measured-wall-to-wall-4622-sqft-not-5525-and-a-1138-inch-back-wall-3g6d)
-- [What an AI coding session costs: token counts from 401 real sessions](https://dev.to/bynguts/what-an-ai-coding-session-costs-token-counts-from-401-real-sessions-3cg3)
-- [Plus 60% attack or half your loot: the expedition map in my idle RPG](https://dev.to/husband_sk/plus-60-attack-or-half-your-loot-the-expedition-map-in-my-idle-rpg-59ig)
-- [How to Point an Existing Captcha Client at a New API in Python](https://dev.to/kaptra/how-to-point-an-existing-captcha-client-at-a-new-api-in-python-1p2d)
+- [Cloud architect resumes work better when they show scale fast](https://dev.to/sarah_m/cloud-architect-resumes-work-better-when-they-show-scale-fast-1p4m)
+- [How to Read 2-Column arXiv &amp; PubMed PDFs Aloud Without Losing Figures or Equations &lpar;100% Offline Swift + PDFKit&rpar;](https://dev.to/freeleo/how-to-read-2-column-arxiv-pubmed-pdfs-aloud-without-losing-figures-or-equations-100-offline-2cj1)
+- [I built a Chrome extension that exports YouTube, Reddit and TikTok comments to CSV — 100% local](https://dev.to/joohong87hue/i-built-a-chrome-extension-that-exports-youtube-reddit-and-tiktok-comments-to-csv-100-local-3b2m)
+- [How Pydantic Implicit Type Coercion Broke Our Frontend—and Building a Test Harness to Catch Schema Drift](https://dev.to/toai/how-pydantic-implicit-type-coercion-broke-our-frontend-and-building-a-test-harness-to-catch-schema-59hp)
+- [多角色 AI 配音短视频自动化：TTS、Pillow 与 ffmpeg 侧链闪避流水线](https://dev.to/whjin/duo-jiao-se-ai-pei-yin-duan-shi-pin-zi-dong-hua-tts-pillow-yu-ffmpeg-ce-lian-shan-bi-liu-shui-xian-oa7)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
