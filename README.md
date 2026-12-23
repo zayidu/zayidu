@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Google Rebuilt Gemini&#39;s Post-Training Loop. The Rubric Is the Interesting Part](https://dev.to/kartalioai/google-rebuilt-geminis-post-training-loop-the-rubric-is-the-interesting-part-226)
-- [Illinois AI in employment notice rules and NYC Local Law 144: a practical compliance checklist for hiring teams](https://dev.to/infyva/illinois-ai-in-employment-notice-rules-and-nyc-local-law-144-a-practical-compliance-checklist-for-11e6)
-- [How to Take Full-Page Screenshots of 1,000 Websites &lpar;No Code, or 10 Lines of Python&rpar;](https://dev.to/tdargenio/how-to-take-full-page-screenshots-of-1000-websites-no-code-or-10-lines-of-python-6fe)
-- [Sibling discount, monthly churn and contribution per student: modelling a kids lesson academy in plain JavaScript](https://dev.to/dampoostudio/sibling-discount-monthly-churn-and-contribution-per-student-modelling-a-kids-lesson-academy-in-3g7p)
-- [Software engineer interview questions: a 20-question technical screening bank with 1–5 scoring anchors](https://dev.to/infyva/software-engineer-interview-questions-a-20-question-technical-screening-bank-with-1-5-scoring-35a1)
+- [Kimi K3.2 Flash at $0.30: Why Cost Per Task Beats Cost Per Token for Developers](https://dev.to/artificial_intelligencef/kimi-k32-flash-at-030-why-cost-per-task-beats-cost-per-token-for-developers-4li7)
+- [A 2027 U-shaped kitchen measured wall to wall: 46.22 sqft, not 55.25 - and a 113.8-inch back wall needs a second slab](https://dev.to/gjsdly1star/a-2027-u-shaped-kitchen-measured-wall-to-wall-4622-sqft-not-5525-and-a-1138-inch-back-wall-3g6d)
+- [What an AI coding session costs: token counts from 401 real sessions](https://dev.to/bynguts/what-an-ai-coding-session-costs-token-counts-from-401-real-sessions-3cg3)
+- [Plus 60% attack or half your loot: the expedition map in my idle RPG](https://dev.to/husband_sk/plus-60-attack-or-half-your-loot-the-expedition-map-in-my-idle-rpg-59ig)
+- [How to Point an Existing Captcha Client at a New API in Python](https://dev.to/kaptra/how-to-point-an-existing-captcha-client-at-a-new-api-in-python-1p2d)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
