@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Cloud architect resumes work better when they show scale fast](https://dev.to/sarah_m/cloud-architect-resumes-work-better-when-they-show-scale-fast-1p4m)
-- [How to Read 2-Column arXiv &amp; PubMed PDFs Aloud Without Losing Figures or Equations &lpar;100% Offline Swift + PDFKit&rpar;](https://dev.to/freeleo/how-to-read-2-column-arxiv-pubmed-pdfs-aloud-without-losing-figures-or-equations-100-offline-2cj1)
-- [I built a Chrome extension that exports YouTube, Reddit and TikTok comments to CSV — 100% local](https://dev.to/joohong87hue/i-built-a-chrome-extension-that-exports-youtube-reddit-and-tiktok-comments-to-csv-100-local-3b2m)
-- [How Pydantic Implicit Type Coercion Broke Our Frontend—and Building a Test Harness to Catch Schema Drift](https://dev.to/toai/how-pydantic-implicit-type-coercion-broke-our-frontend-and-building-a-test-harness-to-catch-schema-59hp)
-- [多角色 AI 配音短视频自动化：TTS、Pillow 与 ffmpeg 侧链闪避流水线](https://dev.to/whjin/duo-jiao-se-ai-pei-yin-duan-shi-pin-zi-dong-hua-tts-pillow-yu-ffmpeg-ce-lian-shan-bi-liu-shui-xian-oa7)
+- [The rule that worked every time on Claude did almost nothing on Codex](https://dev.to/kushoevskiv/the-rule-that-worked-every-time-on-claude-did-almost-nothing-on-codex-1gj8)
+- [From First Build to Shippable: Taking an AI Invoice Generator Live in Lovable, Bolt and Base44](https://dev.to/prototypeverdict/from-first-build-to-shippable-taking-an-ai-invoice-generator-live-in-lovable-bolt-and-base44-5egj)
+- [buildlens: A Zero-Dependency C++20 CLI Tool for Analyzing Build Bottlenecks &amp; CI Regressions](https://dev.to/dinesh_jingar/buildlens-a-zero-dependency-c20-cli-tool-for-analyzing-build-bottlenecks-ci-regressions-1c6i)
+- [CVE-2026-158251: Cluster Nodes, Multi-Tenant Networks and Blast Radius](https://dev.to/sloanewinterbourne/cve-2026-158251-cluster-nodes-multi-tenant-networks-and-blast-radius-5c9a)
+- [21.000 g out, 21.000 g back. OpenClaw found two wrong entries.](https://dev.to/rocksanatanioriginal/21000-g-out-21000-g-back-openclaw-found-two-wrong-entries-1ea4)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
