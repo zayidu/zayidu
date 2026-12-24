@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [What 314 public property listing photos revealed about hidden metadata](https://dev.to/redactlocal/what-314-public-property-listing-photos-revealed-about-hidden-metadata-877)
-- [Why Client-Side Media &amp; Dev Tools Beat Cloud Converters for Everyday Privacy](https://dev.to/gentil_m/why-client-side-media-dev-tools-beat-cloud-converters-for-everyday-privacy-3do3)
-- [How to turn the JIT off in Ruby, PHP, Erlang, Guile, Raku, Node and Java &lpar;and what it costs&rpar;](https://dev.to/hackathon_raptors/how-to-turn-the-jit-off-in-ruby-php-erlang-guile-raku-node-and-java-and-what-it-costs-47o7)
-- [I met few students who are preparing for IIT JEE, These mock tests are creating a havoc in their life. So I have built a Android application that students can swipe in leisure without any stress and still revise the syllabus.](https://dev.to/gadget_gyan/i-met-few-students-who-are-preparing-for-iit-jee-these-mock-tests-are-creating-a-havoc-in-their-3c1l)
-- [Merry Christmas! How We Built a 120Hz Metal 3D Word-Root Star Map in SwiftUI &lpar;Zero Ads, 100% Offline, 6,240★ CC BY 4.0&rpar;](https://dev.to/ciguang_app/merry-christmas-how-we-built-a-120hz-metal-3d-word-root-star-map-in-swiftui-zero-ads-100-of0)
+- [Three-point lighting in Blender, and the one setting most people get wrong](https://dev.to/cero_notes/three-point-lighting-in-blender-and-the-one-setting-most-people-get-wrong-49ad)
+- [Choosing VIP Tier Colours People Can Tell Apart: A Tiny Luminance-Contrast Checker](https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n)
+- [Make product videos and launch posts from Claude Code or Cursor with an MCP server](https://dev.to/deloar_dev/make-product-videos-and-launch-posts-from-claude-code-or-cursor-with-an-mcp-server-25m)
+- [How to Remove Metadata From a DOCM File](https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-a-docm-file-4lae)
+- [BDIX VPS in Bangladesh: Why Local Routing Matters More Than Raw Specs](https://dev.to/altaf_hossen/bdix-vps-in-bangladesh-why-local-routing-matters-more-than-raw-specs-3hod)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
