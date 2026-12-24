@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [The rule that worked every time on Claude did almost nothing on Codex](https://dev.to/kushoevskiv/the-rule-that-worked-every-time-on-claude-did-almost-nothing-on-codex-1gj8)
-- [From First Build to Shippable: Taking an AI Invoice Generator Live in Lovable, Bolt and Base44](https://dev.to/prototypeverdict/from-first-build-to-shippable-taking-an-ai-invoice-generator-live-in-lovable-bolt-and-base44-5egj)
-- [buildlens: A Zero-Dependency C++20 CLI Tool for Analyzing Build Bottlenecks &amp; CI Regressions](https://dev.to/dinesh_jingar/buildlens-a-zero-dependency-c20-cli-tool-for-analyzing-build-bottlenecks-ci-regressions-1c6i)
-- [CVE-2026-158251: Cluster Nodes, Multi-Tenant Networks and Blast Radius](https://dev.to/sloanewinterbourne/cve-2026-158251-cluster-nodes-multi-tenant-networks-and-blast-radius-5c9a)
-- [21.000 g out, 21.000 g back. OpenClaw found two wrong entries.](https://dev.to/rocksanatanioriginal/21000-g-out-21000-g-back-openclaw-found-two-wrong-entries-1ea4)
+- [Your Model Is Hungry and Your Data Is Locked. Synthetic Data Is the Bridge, With a Trap.](https://dev.to/faraz_farhan_83ed23a154a2/your-model-is-hungry-and-your-data-is-locked-synthetic-data-is-the-bridge-with-a-trap-387b)
+- [Omitted Grant List vs Empty: What the Editor Mapping Says](https://dev.to/jiwootran135/omitted-grant-list-vs-empty-what-the-editor-mapping-says-62n)
+- [Merging and deduplicating dozens of CSV and Excel files in Python without broken encodings](https://dev.to/druganoff21/merging-and-deduplicating-dozens-of-csv-and-excel-files-in-python-without-broken-encodings-283)
+- [Preventing Layout Shift on Directory Listing Cards With CSS](https://dev.to/1clickdirectorybuilder/preventing-layout-shift-on-directory-listing-cards-with-css-g26)
+- [Cursor Bugbot alternatives in 2026: replaying usage-based billing on real PostHog PRs](https://dev.to/entelligence-ai/cursor-bugbot-alternatives-in-2026-replaying-usage-based-billing-on-real-posthog-prs-318p)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
