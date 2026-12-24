@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Your Model Is Hungry and Your Data Is Locked. Synthetic Data Is the Bridge, With a Trap.](https://dev.to/faraz_farhan_83ed23a154a2/your-model-is-hungry-and-your-data-is-locked-synthetic-data-is-the-bridge-with-a-trap-387b)
-- [Omitted Grant List vs Empty: What the Editor Mapping Says](https://dev.to/jiwootran135/omitted-grant-list-vs-empty-what-the-editor-mapping-says-62n)
-- [Merging and deduplicating dozens of CSV and Excel files in Python without broken encodings](https://dev.to/druganoff21/merging-and-deduplicating-dozens-of-csv-and-excel-files-in-python-without-broken-encodings-283)
-- [Preventing Layout Shift on Directory Listing Cards With CSS](https://dev.to/1clickdirectorybuilder/preventing-layout-shift-on-directory-listing-cards-with-css-g26)
-- [Cursor Bugbot alternatives in 2026: replaying usage-based billing on real PostHog PRs](https://dev.to/entelligence-ai/cursor-bugbot-alternatives-in-2026-replaying-usage-based-billing-on-real-posthog-prs-318p)
+- [Shipping a 3 MiB Portrait 3D WebGL Roguelite with Three.js: Slingshot Ricochets &amp; Deterministic Stomach Alchemy](https://dev.to/neosoulmini/shipping-a-3-mib-portrait-3d-webgl-roguelite-with-threejs-slingshot-ricochets-deterministic-1bij)
+- [AI 朋友月租 999 美元，那 AI 師父呢？](https://dev.to/yanggf8/ai-peng-you-yue-zu-999-mei-yuan-na-ai-shi-fu-ni--22md)
+- [I built a statistics tool that runs entirely in your browser with Pyodide — now on Product Hunt](https://dev.to/kaisekikun/i-built-a-statistics-tool-that-runs-entirely-in-your-browser-with-pyodide-now-on-product-hunt-maa)
+- [Kalshi API Read Host: How to Move Your Bot&#39;s GET Requests](https://dev.to/casatrick/kalshi-api-read-host-how-to-move-your-bots-get-requests-352g)
+- [SLO vs SLA vs SLI: Error Budgets, Burn Rate Alerts and Targets Users Feel](https://dev.to/naveedkumbhar/slo-vs-sla-vs-sli-error-budgets-burn-rate-alerts-and-targets-users-feel-26fe)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
