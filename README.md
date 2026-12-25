@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Turn Off Fast-Math in WebGPU and Detect Real Hardware FMA in WGSL](https://dev.to/munrocket/how-to-turn-off-fast-math-in-webgpu-and-detect-real-hardware-fma-in-wgsl-510d)
-- [Build a Crypto Screener with One API Call](https://dev.to/lmond/build-a-crypto-screener-with-one-api-call-2ncj)
-- [I Built an Autonomous GitHub Agent That Reviews, Fixes, Approves and Merges Pull Requests](https://dev.to/mohammadsijan/i-built-an-autonomous-github-agent-that-reviews-fixes-approves-and-merges-pull-requests-37ad)
-- [Germany Tech Hiring Report: 9,167 Open Roles, €86.7k Median Salary and a Market That Is Becoming More Selective](https://dev.to/toproleseu/germany-tech-hiring-report-9167-open-roles-eu867k-median-salary-and-a-market-that-is-becoming-4ko7)
-- [System Design, Plainly — Season 5, Part 6: Connection Pooling: The 100 Milliseconds Before Your Request](https://dev.to/danielsamfdo/system-design-plainly-season-5-part-6-connection-pooling-the-100-milliseconds-before-your-2j7a)
+- [Checking every par with BFS: what 645,120 positions taught me about a flag-flipping puzzle](https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941)
+- [How News Organizations Use AI Voice for Breaking Stories](https://dev.to/voice_developer/how-news-organizations-use-ai-voice-for-breaking-stories-100i)
+- [What I Noticed When My Mac Broke and I Had to Switch](https://dev.to/koshirok096/what-i-noticed-when-my-mac-broke-and-i-had-to-switch-5dnp)
+- [Sikia : une messagerie où chacun écrit et lit dans sa langue](https://dev.to/mrsizzy/sikia-une-messagerie-ou-chacun-ecrit-et-lit-dans-sa-langue-6og)
+- [My AI trader&#39;s books said ₦7,400 profit. She had lost ₦20,600.](https://dev.to/0xbaqi/my-ai-traders-books-said-n7400-profit-she-had-lost-n20600-2e9)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
