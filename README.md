@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Cara Hitung ROI Aplikasi Kasir untuk UMKM Toko Kelontong](https://dev.to/udevart/cara-hitung-roi-aplikasi-kasir-untuk-umkm-toko-kelontong-5bf9)
-- [Inference Architecture vs Model Selection: Why You’re Fixing the Wrong Thing](https://dev.to/metechtech/inference-architecture-vs-model-selection-why-youre-fixing-the-wrong-thing-jdg)
-- [Fujitsu Kozuchi PHOTON Promises 10x Faster Transformer LLMs and Sovereign Orchestration](https://dev.to/mango7777/fujitsu-kozuchi-photon-promises-10x-faster-transformer-llms-and-sovereign-orchestration-4ge9)
-- [Duplicate and Delayed Payment Webhooks in Ecommerce: Making Order State Safe](https://dev.to/techhub_asia/duplicate-and-delayed-payment-webhooks-in-ecommerce-making-order-state-safe-l0n)
-- [Notion vs Google Sheets as an Ops Tracker: When to Switch and How to Sync](https://dev.to/worktoolkitlab/notion-vs-google-sheets-as-an-ops-tracker-when-to-switch-and-how-to-sync-2b7l)
+- [7 Bugs an External Security Review Caught in Our Go 1.27 Post-Quantum HTTP 402 Verifier](https://dev.to/nyxsynth/7-bugs-an-external-security-review-caught-in-our-go-127-post-quantum-http-402-verifier-4di2)
+- [Building a Sports Data Quality MCP Server with Sportmicro API](https://dev.to/mezilaptop/building-a-sports-data-quality-mcp-server-with-sportmicro-api-1o1k)
+- [A QA Checklist for AI Voiceover Segments &lpar;and the Manifest That Saves Rework&rpar;](https://dev.to/shawcreates/a-qa-checklist-for-ai-voiceover-segments-and-the-manifest-that-saves-rework-1686)
+- [When AIDE Disk Checks Slow Down GBase 8a Data Loading](https://dev.to/michaelfv/when-aide-disk-checks-slow-down-gbase-8a-data-loading-epo)
+- [Why Your Phone Makes Every White Page Look Grey](https://dev.to/sergheipogor/why-your-phone-makes-every-white-page-look-grey-2o1b)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
