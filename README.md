@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Three-point lighting in Blender, and the one setting most people get wrong](https://dev.to/cero_notes/three-point-lighting-in-blender-and-the-one-setting-most-people-get-wrong-49ad)
-- [Choosing VIP Tier Colours People Can Tell Apart: A Tiny Luminance-Contrast Checker](https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n)
-- [Make product videos and launch posts from Claude Code or Cursor with an MCP server](https://dev.to/deloar_dev/make-product-videos-and-launch-posts-from-claude-code-or-cursor-with-an-mcp-server-25m)
-- [How to Remove Metadata From a DOCM File](https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-a-docm-file-4lae)
-- [BDIX VPS in Bangladesh: Why Local Routing Matters More Than Raw Specs](https://dev.to/altaf_hossen/bdix-vps-in-bangladesh-why-local-routing-matters-more-than-raw-specs-3hod)
+- [Cara Hitung ROI Aplikasi Kasir untuk UMKM Toko Kelontong](https://dev.to/udevart/cara-hitung-roi-aplikasi-kasir-untuk-umkm-toko-kelontong-5bf9)
+- [Inference Architecture vs Model Selection: Why You’re Fixing the Wrong Thing](https://dev.to/metechtech/inference-architecture-vs-model-selection-why-youre-fixing-the-wrong-thing-jdg)
+- [Fujitsu Kozuchi PHOTON Promises 10x Faster Transformer LLMs and Sovereign Orchestration](https://dev.to/mango7777/fujitsu-kozuchi-photon-promises-10x-faster-transformer-llms-and-sovereign-orchestration-4ge9)
+- [Duplicate and Delayed Payment Webhooks in Ecommerce: Making Order State Safe](https://dev.to/techhub_asia/duplicate-and-delayed-payment-webhooks-in-ecommerce-making-order-state-safe-l0n)
+- [Notion vs Google Sheets as an Ops Tracker: When to Switch and How to Sync](https://dev.to/worktoolkitlab/notion-vs-google-sheets-as-an-ops-tracker-when-to-switch-and-how-to-sync-2b7l)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
