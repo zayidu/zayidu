@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [7 Bugs an External Security Review Caught in Our Go 1.27 Post-Quantum HTTP 402 Verifier](https://dev.to/nyxsynth/7-bugs-an-external-security-review-caught-in-our-go-127-post-quantum-http-402-verifier-4di2)
-- [Building a Sports Data Quality MCP Server with Sportmicro API](https://dev.to/mezilaptop/building-a-sports-data-quality-mcp-server-with-sportmicro-api-1o1k)
-- [A QA Checklist for AI Voiceover Segments &lpar;and the Manifest That Saves Rework&rpar;](https://dev.to/shawcreates/a-qa-checklist-for-ai-voiceover-segments-and-the-manifest-that-saves-rework-1686)
-- [When AIDE Disk Checks Slow Down GBase 8a Data Loading](https://dev.to/michaelfv/when-aide-disk-checks-slow-down-gbase-8a-data-loading-epo)
-- [Why Your Phone Makes Every White Page Look Grey](https://dev.to/sergheipogor/why-your-phone-makes-every-white-page-look-grey-2o1b)
+- [How to Turn Off Fast-Math in WebGPU and Detect Real Hardware FMA in WGSL](https://dev.to/munrocket/how-to-turn-off-fast-math-in-webgpu-and-detect-real-hardware-fma-in-wgsl-510d)
+- [Build a Crypto Screener with One API Call](https://dev.to/lmond/build-a-crypto-screener-with-one-api-call-2ncj)
+- [I Built an Autonomous GitHub Agent That Reviews, Fixes, Approves and Merges Pull Requests](https://dev.to/mohammadsijan/i-built-an-autonomous-github-agent-that-reviews-fixes-approves-and-merges-pull-requests-37ad)
+- [Germany Tech Hiring Report: 9,167 Open Roles, €86.7k Median Salary and a Market That Is Becoming More Selective](https://dev.to/toproleseu/germany-tech-hiring-report-9167-open-roles-eu867k-median-salary-and-a-market-that-is-becoming-4ko7)
+- [System Design, Plainly — Season 5, Part 6: Connection Pooling: The 100 Milliseconds Before Your Request](https://dev.to/danielsamfdo/system-design-plainly-season-5-part-6-connection-pooling-the-100-milliseconds-before-your-2j7a)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
