@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Node.js Backend Mobile Login: Session Refresh and Device Revoke Explained](https://dev.to/rivenor85/nodejs-backend-mobile-login-session-refresh-and-device-revoke-explained-41g)
-- [62,846 Argo CD title matches exceed a useful repository-trust audit on their own](https://dev.to/bianliang/62846-argo-cd-title-matches-exceed-a-useful-repository-trust-audit-on-their-own-ep2)
-- [7 HAProxy configuration mistakes you can catch directly in your IDE](https://dev.to/opendatascrapers/7-haproxy-configuration-mistakes-you-can-catch-directly-in-your-ide-20in)
-- [A Backup Script Printed 0 Failed With One of Five Clips Missing and Exited 0: forEach Does Not Wait for async Functions](https://dev.to/superfunicular/a-backup-script-printed-0-failed-with-one-of-five-clips-missing-and-exited-0-foreach-does-not-wait-4bce)
-- [Slug Generator: How to Turn German and Turkish Titles into Clean 60-Character URLs &lpar;Python 3.11 &amp; Node 22&rpar;](https://dev.to/meng_meng_56f17e28e55f140/slug-generator-how-to-turn-german-and-turkish-titles-into-clean-60-character-urls-python-311--42dm)
+- [I moved one limit. Five sentences were still wrong.](https://dev.to/mamalubitlal/i-moved-one-limit-five-sentences-were-still-wrong-3982)
+- [A dry pen costs Otsu 10% of the stroke: handwritten receipt digits at 24-32 px &lpar;synthetic&rpar;](https://dev.to/chobonggi3/a-dry-pen-costs-otsu-10-of-the-stroke-handwritten-receipt-digits-at-24-32-px-synthetic-2oaf)
+- [Retiring a MonkeyAI Group Without Losing Model Access](https://dev.to/codego_3211/retiring-a-monkeyai-group-without-losing-model-access-304p)
+- [Ling-3.3-flash: 560B Total, 25B Active, 1M Context — and an 11-Point Jump at the Same Size](https://dev.to/lm_phlinh_b142146bb585/ling-33-flash-560b-total-25b-active-1m-context-and-an-11-point-jump-at-the-same-size-43ek)
+- [Why 7 of Our 8 MCP Servers Auto-Indexed on Glama — and the One-Line Manifest Fix for the 8th](https://dev.to/creasework/why-7-of-our-8-mcp-servers-auto-indexed-on-glama-and-the-one-line-manifest-fix-for-the-8th-50ad)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
