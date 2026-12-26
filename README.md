@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [I moved one limit. Five sentences were still wrong.](https://dev.to/mamalubitlal/i-moved-one-limit-five-sentences-were-still-wrong-3982)
-- [A dry pen costs Otsu 10% of the stroke: handwritten receipt digits at 24-32 px &lpar;synthetic&rpar;](https://dev.to/chobonggi3/a-dry-pen-costs-otsu-10-of-the-stroke-handwritten-receipt-digits-at-24-32-px-synthetic-2oaf)
-- [Retiring a MonkeyAI Group Without Losing Model Access](https://dev.to/codego_3211/retiring-a-monkeyai-group-without-losing-model-access-304p)
-- [Ling-3.3-flash: 560B Total, 25B Active, 1M Context — and an 11-Point Jump at the Same Size](https://dev.to/lm_phlinh_b142146bb585/ling-33-flash-560b-total-25b-active-1m-context-and-an-11-point-jump-at-the-same-size-43ek)
-- [Why 7 of Our 8 MCP Servers Auto-Indexed on Glama — and the One-Line Manifest Fix for the 8th](https://dev.to/creasework/why-7-of-our-8-mcp-servers-auto-indexed-on-glama-and-the-one-line-manifest-fix-for-the-8th-50ad)
+- [What I Learned Building 42 Free Browser-Based Tools](https://dev.to/pkboss/what-i-learned-building-42-free-browser-based-tools-27a4)
+- [Stop Waiting for the Alert. Start Profiling the Attacker. Be Proactive.](https://dev.to/aetherintel/stop-waiting-for-the-alert-start-profiling-the-attacker-be-proactive-cdf)
+- [How We Run 489 Zero-Upload Apps on Cloudflare Workers for $0 &lpar;and Fixed a 164-Error Subrequest Storm&rpar;](https://dev.to/ronineymessjr/how-we-run-489-zero-upload-apps-on-cloudflare-workers-for-0-and-fixed-a-164-error-subrequest-55nm)
+- [Gerber, BOM and pick-and-place files explained](https://dev.to/logictechlabsil/gerber-bom-and-pick-and-place-files-explained-5dho)
+- [Free GPU for ComfyUI on Kaggle &lpar;2026&rpar;: Rules, Setup, Speeds](https://dev.to/furkangozukara/free-gpu-for-comfyui-on-kaggle-2026-rules-setup-speeds-3jk4)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
