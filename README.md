@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Checking every par with BFS: what 645,120 positions taught me about a flag-flipping puzzle](https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941)
-- [How News Organizations Use AI Voice for Breaking Stories](https://dev.to/voice_developer/how-news-organizations-use-ai-voice-for-breaking-stories-100i)
-- [What I Noticed When My Mac Broke and I Had to Switch](https://dev.to/koshirok096/what-i-noticed-when-my-mac-broke-and-i-had-to-switch-5dnp)
-- [Sikia : une messagerie où chacun écrit et lit dans sa langue](https://dev.to/mrsizzy/sikia-une-messagerie-ou-chacun-ecrit-et-lit-dans-sa-langue-6og)
-- [My AI trader&#39;s books said ₦7,400 profit. She had lost ₦20,600.](https://dev.to/0xbaqi/my-ai-traders-books-said-n7400-profit-she-had-lost-n20600-2e9)
+- [Node.js Backend Mobile Login: Session Refresh and Device Revoke Explained](https://dev.to/rivenor85/nodejs-backend-mobile-login-session-refresh-and-device-revoke-explained-41g)
+- [62,846 Argo CD title matches exceed a useful repository-trust audit on their own](https://dev.to/bianliang/62846-argo-cd-title-matches-exceed-a-useful-repository-trust-audit-on-their-own-ep2)
+- [7 HAProxy configuration mistakes you can catch directly in your IDE](https://dev.to/opendatascrapers/7-haproxy-configuration-mistakes-you-can-catch-directly-in-your-ide-20in)
+- [A Backup Script Printed 0 Failed With One of Five Clips Missing and Exited 0: forEach Does Not Wait for async Functions](https://dev.to/superfunicular/a-backup-script-printed-0-failed-with-one-of-five-clips-missing-and-exited-0-foreach-does-not-wait-4bce)
+- [Slug Generator: How to Turn German and Turkish Titles into Clean 60-Character URLs &lpar;Python 3.11 &amp; Node 22&rpar;](https://dev.to/meng_meng_56f17e28e55f140/slug-generator-how-to-turn-german-and-turkish-titles-into-clean-60-character-urls-python-311--42dm)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
