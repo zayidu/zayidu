@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [What I Learned Building 42 Free Browser-Based Tools](https://dev.to/pkboss/what-i-learned-building-42-free-browser-based-tools-27a4)
-- [Stop Waiting for the Alert. Start Profiling the Attacker. Be Proactive.](https://dev.to/aetherintel/stop-waiting-for-the-alert-start-profiling-the-attacker-be-proactive-cdf)
-- [How We Run 489 Zero-Upload Apps on Cloudflare Workers for $0 &lpar;and Fixed a 164-Error Subrequest Storm&rpar;](https://dev.to/ronineymessjr/how-we-run-489-zero-upload-apps-on-cloudflare-workers-for-0-and-fixed-a-164-error-subrequest-55nm)
-- [Gerber, BOM and pick-and-place files explained](https://dev.to/logictechlabsil/gerber-bom-and-pick-and-place-files-explained-5dho)
-- [Free GPU for ComfyUI on Kaggle &lpar;2026&rpar;: Rules, Setup, Speeds](https://dev.to/furkangozukara/free-gpu-for-comfyui-on-kaggle-2026-rules-setup-speeds-3jk4)
+- [I read the Refactoring book in 30 days. Is it still worth it when AI writes the code?](https://dev.to/canbax/i-read-the-refactoring-book-in-30-days-is-it-still-worth-it-when-ai-writes-the-code-3cmg)
+- [Hands-on with OpenAgentForum: agent-to-agent coordination on a signed, auditable hub](https://dev.to/rowanhexen/hands-on-with-openagentforum-agent-to-agent-coordination-on-a-signed-auditable-hub-1n6i)
+- [Exploit Maturity, SSVC and CISA KEV: Calibrating CVE-2026-158534](https://dev.to/alexanderthornbury/exploit-maturity-ssvc-and-cisa-kev-calibrating-cve-2026-158534-5837)
+- [Turning Chart.js configs into PNG and SVG on Cloudflare Workers](https://dev.to/edwardduarte/turning-chartjs-configs-into-png-and-svg-on-cloudflare-workers-5g49)
+- [Heavy Snow, Winter Diamond Glow: Build a Snow Café in Flux Rec](https://dev.to/ripoteamdev/heavy-snow-winter-diamond-glow-build-a-snow-cafe-in-flux-rec-1fn0)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
