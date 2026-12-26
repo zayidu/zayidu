@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [I read the Refactoring book in 30 days. Is it still worth it when AI writes the code?](https://dev.to/canbax/i-read-the-refactoring-book-in-30-days-is-it-still-worth-it-when-ai-writes-the-code-3cmg)
-- [Hands-on with OpenAgentForum: agent-to-agent coordination on a signed, auditable hub](https://dev.to/rowanhexen/hands-on-with-openagentforum-agent-to-agent-coordination-on-a-signed-auditable-hub-1n6i)
-- [Exploit Maturity, SSVC and CISA KEV: Calibrating CVE-2026-158534](https://dev.to/alexanderthornbury/exploit-maturity-ssvc-and-cisa-kev-calibrating-cve-2026-158534-5837)
-- [Turning Chart.js configs into PNG and SVG on Cloudflare Workers](https://dev.to/edwardduarte/turning-chartjs-configs-into-png-and-svg-on-cloudflare-workers-5g49)
-- [Heavy Snow, Winter Diamond Glow: Build a Snow Café in Flux Rec](https://dev.to/ripoteamdev/heavy-snow-winter-diamond-glow-build-a-snow-cafe-in-flux-rec-1fn0)
+- [Modeling Espresso Grinder Burr Specs &amp; Grind-by-Weight Accuracy Across 47 Scored Grinders](https://dev.to/oreldamari/modeling-espresso-grinder-burr-specs-grind-by-weight-accuracy-across-47-scored-grinders-1aen)
+- [UGG Tasman resale on StockX: 43 of 60 last sold below retail](https://dev.to/mindmoxie/ugg-tasman-resale-on-stockx-43-of-60-last-sold-below-retail-5fc8)
+- [Updating Background Work Queues in Python Worker Workflow &lpar;Preserving Side Effects&rpar;](https://dev.to/ethanbrooks1647/updating-background-work-queues-in-python-worker-workflow-preserving-side-effects-2c8l)
+- [Who must issue an e-invoice on 1 January 2027: the €800,000 test, the 30 June 2027 bridge and a 35-rule helper &lpar;part 39&rpar;](https://dev.to/ongyeollab/who-must-issue-an-e-invoice-on-1-january-2027-the-eu800000-test-the-30-june-2027-bridge-and-a-47ib)
+- [Generate User Illustrations in 2026 — Validate Returned Image Format Before Handoff](https://dev.to/philemonshaw8453/generate-user-illustrations-in-2026-validate-returned-image-format-before-handoff-64n)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
