@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [A free, open source reader that groups one story across the left, centre and right](https://dev.to/rninej/a-free-open-source-reader-that-groups-one-story-across-the-left-centre-and-right-cma)
-- [Sdcb Chats shipped a public placeholder key that signed anonymous file links](https://dev.to/jeffreyciend/sdcb-chats-shipped-a-public-placeholder-key-that-signed-anonymous-file-links-27l2)
-- [Rendering Crisp Outlined Meme Text on HTML5 Canvas: Wrapping, Stroke Order, and DPR Scaling](https://dev.to/rudy_steiner_fe8d01a5c492/rendering-crisp-outlined-meme-text-on-html5-canvas-wrapping-stroke-order-and-dpr-scaling-5de2)
-- [Trunk-Based Writing: Small Daily Merges to One Manuscript Instead of Long-Lived Drafts](https://dev.to/builtwithrubel/trunk-based-writing-small-daily-merges-to-one-manuscript-instead-of-long-lived-drafts-55n6)
-- [Cutting 59.8% of Image Payload &lpar;and Fixing Entity Schema&rpar; on a Live Browser-Game Fan Hub](https://dev.to/hdlgboxuywer/cutting-598-of-image-payload-and-fixing-entity-schema-on-a-live-browser-game-fan-hub-4bee)
+- [How to continue a ChatGPT conversation after the usage limit?](https://dev.to/izgorodin/how-to-continue-a-chatgpt-conversation-after-the-usage-limit-2n90)
+- [Coding on a Phone Sucks — So I Put a Linux Terminal and 4 AI Agents Inside One App](https://dev.to/spidertox/coding-on-a-phone-sucks-so-i-put-a-linux-terminal-and-4-ai-agents-inside-one-app-3le0)
+- [Your Website Looks Fast on Your Laptop. Your Customer Is on a Cheap Android.](https://dev.to/aujisse/your-website-looks-fast-on-your-laptop-your-customer-is-on-a-cheap-android-4o82)
+- [AI Captions in Bangla Are Broken in a Specific Way. Here Is the Fix](https://dev.to/faraz_farhan_83ed23a154a2/ai-captions-in-bangla-are-broken-in-a-specific-way-here-is-the-fix-53lh)
+- [You Logged Out. Your JWT Did Not Get the Memo 🎟️](https://dev.to/aheadkit/you-logged-out-your-jwt-did-not-get-the-memo-4jh3)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
