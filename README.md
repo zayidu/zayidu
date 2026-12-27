@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [GitHub discovery without the hype feed: building prestar in pure Go](https://dev.to/meksikan_gotzicken/github-discovery-without-the-hype-feed-building-prestar-in-pure-go-257p)
-- [Salesforce AI-Assisted Coding Interview: Run the Tests Before You Trust the Agent](https://dev.to/sahil_30/salesforce-ai-assisted-coding-interview-run-the-tests-before-you-trust-the-agent-950)
-- [Node.js SaaS Account Listing Through 3 Server Ownership Checks for Logistics](https://dev.to/wadesterling3125/nodejs-saas-account-listing-through-3-server-ownership-checks-for-logistics-28hf)
-- [Uber Depth in Specialization: Get the Machine Coding Running Before the Concurrency Follow-up](https://dev.to/sahil_30/uber-depth-in-specialization-get-the-machine-coding-running-before-the-concurrency-follow-up-3jdl)
-- [FoxSwarm v1.4 for Google Antigravity: Per-Agent Skills, Live Launch Checks &amp; Blind Jury](https://dev.to/yanisyk/foxswarm-v14-for-google-antigravity-per-agent-skills-live-launch-checks-blind-jury-5b64)
+- [I built a zero-dependency security checker for AI-coded apps &lpar;and handled 147 MB GitHub repos&rpar;](https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225)
+- [Message Ordering in Pub/Sub: Why Partitioning by Key Is the Answer &lpar;System Design&rpar;](https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk)
+- [The AI Box on My Desk Makes My Game&#39;s Assets](https://dev.to/smolabuilds/the-ai-box-on-my-desk-makes-my-games-assets-18km)
+- [Living Pseudocode: A Different Approach to AI-Assisted Software Development](https://dev.to/mikehoh/living-pseudocode-a-different-approach-to-ai-assisted-software-development-3djo)
+- [SPU Protocol: A Verifiable Receipt Is a Boundary, Not a Badge](https://dev.to/reinaldo_freitas_2f1d4b5e/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-59hg)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
