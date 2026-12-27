@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Modeling Espresso Grinder Burr Specs &amp; Grind-by-Weight Accuracy Across 47 Scored Grinders](https://dev.to/oreldamari/modeling-espresso-grinder-burr-specs-grind-by-weight-accuracy-across-47-scored-grinders-1aen)
-- [UGG Tasman resale on StockX: 43 of 60 last sold below retail](https://dev.to/mindmoxie/ugg-tasman-resale-on-stockx-43-of-60-last-sold-below-retail-5fc8)
-- [Updating Background Work Queues in Python Worker Workflow &lpar;Preserving Side Effects&rpar;](https://dev.to/ethanbrooks1647/updating-background-work-queues-in-python-worker-workflow-preserving-side-effects-2c8l)
-- [Who must issue an e-invoice on 1 January 2027: the €800,000 test, the 30 June 2027 bridge and a 35-rule helper &lpar;part 39&rpar;](https://dev.to/ongyeollab/who-must-issue-an-e-invoice-on-1-january-2027-the-eu800000-test-the-30-june-2027-bridge-and-a-47ib)
-- [Generate User Illustrations in 2026 — Validate Returned Image Format Before Handoff](https://dev.to/philemonshaw8453/generate-user-illustrations-in-2026-validate-returned-image-format-before-handoff-64n)
+- [A free, open source reader that groups one story across the left, centre and right](https://dev.to/rninej/a-free-open-source-reader-that-groups-one-story-across-the-left-centre-and-right-cma)
+- [Sdcb Chats shipped a public placeholder key that signed anonymous file links](https://dev.to/jeffreyciend/sdcb-chats-shipped-a-public-placeholder-key-that-signed-anonymous-file-links-27l2)
+- [Rendering Crisp Outlined Meme Text on HTML5 Canvas: Wrapping, Stroke Order, and DPR Scaling](https://dev.to/rudy_steiner_fe8d01a5c492/rendering-crisp-outlined-meme-text-on-html5-canvas-wrapping-stroke-order-and-dpr-scaling-5de2)
+- [Trunk-Based Writing: Small Daily Merges to One Manuscript Instead of Long-Lived Drafts](https://dev.to/builtwithrubel/trunk-based-writing-small-daily-merges-to-one-manuscript-instead-of-long-lived-drafts-55n6)
+- [Cutting 59.8% of Image Payload &lpar;and Fixing Entity Schema&rpar; on a Live Browser-Game Fan Hub](https://dev.to/hdlgboxuywer/cutting-598-of-image-payload-and-fixing-entity-schema-on-a-live-browser-game-fan-hub-4bee)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
