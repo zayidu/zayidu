@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [How to continue a ChatGPT conversation after the usage limit?](https://dev.to/izgorodin/how-to-continue-a-chatgpt-conversation-after-the-usage-limit-2n90)
-- [Coding on a Phone Sucks — So I Put a Linux Terminal and 4 AI Agents Inside One App](https://dev.to/spidertox/coding-on-a-phone-sucks-so-i-put-a-linux-terminal-and-4-ai-agents-inside-one-app-3le0)
-- [Your Website Looks Fast on Your Laptop. Your Customer Is on a Cheap Android.](https://dev.to/aujisse/your-website-looks-fast-on-your-laptop-your-customer-is-on-a-cheap-android-4o82)
-- [AI Captions in Bangla Are Broken in a Specific Way. Here Is the Fix](https://dev.to/faraz_farhan_83ed23a154a2/ai-captions-in-bangla-are-broken-in-a-specific-way-here-is-the-fix-53lh)
-- [You Logged Out. Your JWT Did Not Get the Memo 🎟️](https://dev.to/aheadkit/you-logged-out-your-jwt-did-not-get-the-memo-4jh3)
+- [GitHub discovery without the hype feed: building prestar in pure Go](https://dev.to/meksikan_gotzicken/github-discovery-without-the-hype-feed-building-prestar-in-pure-go-257p)
+- [Salesforce AI-Assisted Coding Interview: Run the Tests Before You Trust the Agent](https://dev.to/sahil_30/salesforce-ai-assisted-coding-interview-run-the-tests-before-you-trust-the-agent-950)
+- [Node.js SaaS Account Listing Through 3 Server Ownership Checks for Logistics](https://dev.to/wadesterling3125/nodejs-saas-account-listing-through-3-server-ownership-checks-for-logistics-28hf)
+- [Uber Depth in Specialization: Get the Machine Coding Running Before the Concurrency Follow-up](https://dev.to/sahil_30/uber-depth-in-specialization-get-the-machine-coding-running-before-the-concurrency-follow-up-3jdl)
+- [FoxSwarm v1.4 for Google Antigravity: Per-Agent Skills, Live Launch Checks &amp; Blind Jury](https://dev.to/yanisyk/foxswarm-v14-for-google-antigravity-per-agent-skills-live-launch-checks-blind-jury-5b64)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
