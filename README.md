@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [I built a zero-dependency security checker for AI-coded apps &lpar;and handled 147 MB GitHub repos&rpar;](https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225)
-- [Message Ordering in Pub/Sub: Why Partitioning by Key Is the Answer &lpar;System Design&rpar;](https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk)
-- [The AI Box on My Desk Makes My Game&#39;s Assets](https://dev.to/smolabuilds/the-ai-box-on-my-desk-makes-my-games-assets-18km)
-- [Living Pseudocode: A Different Approach to AI-Assisted Software Development](https://dev.to/mikehoh/living-pseudocode-a-different-approach-to-ai-assisted-software-development-3djo)
-- [SPU Protocol: A Verifiable Receipt Is a Boundary, Not a Badge](https://dev.to/reinaldo_freitas_2f1d4b5e/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-59hg)
+- [Alarm off. Instagram open. Still in bed. What are the best apps to help me quit social media, or at least use it less? &lpar;2027&rpar;](https://dev.to/ayumu_kitabayashi_8e0de96/alarm-off-instagram-open-still-in-bed-what-are-the-best-apps-to-help-me-quit-social-media-or-at-g25)
+- [Pre-PO Ceramic BOM Schema Checks: Blocking Calibre Drift and Wet-Slip Gaps in Hotel Tenders](https://dev.to/wesley_hernandezb_53b0ac2/pre-po-ceramic-bom-schema-checks-blocking-calibre-drift-and-wet-slip-gaps-in-hotel-tenders-4k1o)
+- [Kling 4.5 Preview API: two editions, model ids and draft mode](https://dev.to/sunsiyuan/kling-45-preview-api-two-editions-model-ids-and-draft-mode-4ec4)
+- [Prototype pollution: one merge changes every lookup](https://dev.to/hackbox/prototype-pollution-one-merge-changes-every-lookup-1938)
+- [Reading a QR code from a screenshot in the browser, without uploading it](https://dev.to/anass_wac/reading-a-qr-code-from-a-screenshot-in-the-browser-without-uploading-it-2b9d)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
