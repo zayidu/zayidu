@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [How to run structural equation modeling in HeronStat — and check the result in R](https://dev.to/heronstat2026/how-to-run-structural-equation-modeling-in-heronstat-and-check-the-result-in-r-3be)
-- [How do you test a chatbot when the old price is still correct?](https://dev.to/deepak_alonode/how-do-you-test-a-chatbot-when-the-old-price-is-still-correct-3e0k)
-- [Codex vs Claude Code vs Antigravity for Flutter: A Practical Handbook](https://dev.to/techwithsam/codex-vs-claude-code-vs-antigravity-for-flutter-a-practical-handbook-4ij2)
-- [How to automate MFA and SSO login testing](https://dev.to/testautomate_ai/how-to-automate-mfa-and-sso-login-testing-37fp)
-- [Free feature flags: seats, requests or projects — which limit hits first?](https://dev.to/daymethod/free-feature-flags-seats-requests-or-projects-which-limit-hits-first-2d1n)
+- [Python Context Managers: Beyond Files, Managing API Sessions and Database Connections](https://dev.to/holly_ai/python-context-managers-beyond-files-managing-api-sessions-and-database-connections-3e7a)
+- [Comment structurer une base de connaissances de 450 guides de diagnostic informatique avec Markdown et CSV](https://dev.to/pcportabletn/comment-structurer-une-base-de-connaissances-de-450-guides-de-diagnostic-informatique-avec-markdown-31l6)
+- [umux 2.1: import your herdr setup, then make it yours](https://dev.to/crystalplatforms/umux-21-import-your-herdr-setup-then-make-it-yours-3228)
+- [Migrating from Lemon Squeezy to Polar.sh: Subscriptions, License Keys and Webhooks](https://dev.to/grokster558/migrating-from-lemon-squeezy-to-polarsh-subscriptions-license-keys-and-webhooks-2ekh)
+- [I built an open-source middleware library for validating and protecting LLM agent tool calls](https://dev.to/ahmed_samir_26/i-built-an-open-source-middleware-library-for-validating-and-protecting-llm-agent-tool-calls-22p6)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
