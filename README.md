@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Alarm off. Instagram open. Still in bed. What are the best apps to help me quit social media, or at least use it less? &lpar;2027&rpar;](https://dev.to/ayumu_kitabayashi_8e0de96/alarm-off-instagram-open-still-in-bed-what-are-the-best-apps-to-help-me-quit-social-media-or-at-g25)
-- [Pre-PO Ceramic BOM Schema Checks: Blocking Calibre Drift and Wet-Slip Gaps in Hotel Tenders](https://dev.to/wesley_hernandezb_53b0ac2/pre-po-ceramic-bom-schema-checks-blocking-calibre-drift-and-wet-slip-gaps-in-hotel-tenders-4k1o)
-- [Kling 4.5 Preview API: two editions, model ids and draft mode](https://dev.to/sunsiyuan/kling-45-preview-api-two-editions-model-ids-and-draft-mode-4ec4)
-- [Prototype pollution: one merge changes every lookup](https://dev.to/hackbox/prototype-pollution-one-merge-changes-every-lookup-1938)
-- [Reading a QR code from a screenshot in the browser, without uploading it](https://dev.to/anass_wac/reading-a-qr-code-from-a-screenshot-in-the-browser-without-uploading-it-2b9d)
+- [How to run structural equation modeling in HeronStat — and check the result in R](https://dev.to/heronstat2026/how-to-run-structural-equation-modeling-in-heronstat-and-check-the-result-in-r-3be)
+- [How do you test a chatbot when the old price is still correct?](https://dev.to/deepak_alonode/how-do-you-test-a-chatbot-when-the-old-price-is-still-correct-3e0k)
+- [Codex vs Claude Code vs Antigravity for Flutter: A Practical Handbook](https://dev.to/techwithsam/codex-vs-claude-code-vs-antigravity-for-flutter-a-practical-handbook-4ij2)
+- [How to automate MFA and SSO login testing](https://dev.to/testautomate_ai/how-to-automate-mfa-and-sso-login-testing-37fp)
+- [Free feature flags: seats, requests or projects — which limit hits first?](https://dev.to/daymethod/free-feature-flags-seats-requests-or-projects-which-limit-hits-first-2d1n)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
