@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [الواجهة الشبكية ليست سلكاً: ترتيب التهيئة في ESP-NETIF ولماذا يهم](https://dev.to/mosalah_iot/lwjh-lshbky-lyst-slkan-trtyb-lthyy-fy-esp-netif-wlmdh-yhm-1m8o)
-- [Moving Lambda to Graviton without guesswork: an arm64 playbook](https://dev.to/sascha-ms/moving-lambda-to-graviton-without-guesswork-an-arm64-playbook-4811)
-- [Walk a CNAME chain hop by hop in Python](https://dev.to/whoisfreaks/walk-a-cname-chain-hop-by-hop-in-python-2n1k)
-- [Lauren Tan&#39;s software factory: bots build, you choose](https://dev.to/iamayuv/lauren-tans-software-factory-bots-build-you-choose-2aml)
-- [Laravel email templates: how to make your own design](https://dev.to/typefoundry/laravel-email-templates-how-to-make-your-own-design-2idd)
+- [Closing a MonkeyAI Onboarding Ticket: Two Records, One Sign-In Check](https://dev.to/byteio_501/closing-a-monkeyai-onboarding-ticket-two-records-one-sign-in-check-3i81)
+- [How to refund a crypto payment in WooCommerce](https://dev.to/stablevoy/how-to-refund-a-crypto-payment-in-woocommerce-445k)
+- [Your prompt worked twice. Ship it? Bad idea.](https://dev.to/darianvoester/your-prompt-worked-twice-ship-it-bad-idea-1hmn)
+- [Why I built an offline Android LAN scanner in Rust instead of using Fing](https://dev.to/fabricnp/why-i-built-an-offline-android-lan-scanner-in-rust-instead-of-using-fing-5hj1)
+- [How I built an Android head-unit launcher with 433 3D car models](https://dev.to/vrumlauncher/how-i-built-an-android-head-unit-launcher-with-433-3d-car-models-2jcj)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
