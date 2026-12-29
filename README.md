@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Why a five-second FFmpeg segment lasted 250 frames on my workbench](https://dev.to/cimmy_su_ed9aa55ba124ef39/why-a-five-second-ffmpeg-segment-lasted-250-frames-on-my-workbench-3c1f)
-- [A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK holds](https://dev.to/chobonggi3/a-636-mb-dex-527-entries-zero-so-files-what-else-the-102-photo-size-reducer-apk-holds-87j)
-- [Two thumbnail jobs gave me 14 images each. Their last frames differed.](https://dev.to/cimmy_su_ed9aa55ba124ef39/two-thumbnail-jobs-gave-me-14-images-each-their-last-frames-differed-1pn7)
-- [How I built a pub quiz questions pipeline that checks every answer against Wikipedia](https://dev.to/jay_pubquizlab/how-i-built-a-pub-quiz-questions-pipeline-that-checks-every-answer-against-wikipedia-2fn6)
-- [Inspecting Delivery Events for Application Error Reports — Diagnosing Failed Checkout Requests Without Logging Secrets](https://dev.to/magnusnilsson2124/inspecting-delivery-events-for-application-error-reports-diagnosing-failed-checkout-requests-4l9m)
+- [الواجهة الشبكية ليست سلكاً: ترتيب التهيئة في ESP-NETIF ولماذا يهم](https://dev.to/mosalah_iot/lwjh-lshbky-lyst-slkan-trtyb-lthyy-fy-esp-netif-wlmdh-yhm-1m8o)
+- [Moving Lambda to Graviton without guesswork: an arm64 playbook](https://dev.to/sascha-ms/moving-lambda-to-graviton-without-guesswork-an-arm64-playbook-4811)
+- [Walk a CNAME chain hop by hop in Python](https://dev.to/whoisfreaks/walk-a-cname-chain-hop-by-hop-in-python-2n1k)
+- [Lauren Tan&#39;s software factory: bots build, you choose](https://dev.to/iamayuv/lauren-tans-software-factory-bots-build-you-choose-2aml)
+- [Laravel email templates: how to make your own design](https://dev.to/typefoundry/laravel-email-templates-how-to-make-your-own-design-2idd)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
