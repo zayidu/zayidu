@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Python Context Managers: Beyond Files, Managing API Sessions and Database Connections](https://dev.to/holly_ai/python-context-managers-beyond-files-managing-api-sessions-and-database-connections-3e7a)
-- [Comment structurer une base de connaissances de 450 guides de diagnostic informatique avec Markdown et CSV](https://dev.to/pcportabletn/comment-structurer-une-base-de-connaissances-de-450-guides-de-diagnostic-informatique-avec-markdown-31l6)
-- [umux 2.1: import your herdr setup, then make it yours](https://dev.to/crystalplatforms/umux-21-import-your-herdr-setup-then-make-it-yours-3228)
-- [Migrating from Lemon Squeezy to Polar.sh: Subscriptions, License Keys and Webhooks](https://dev.to/grokster558/migrating-from-lemon-squeezy-to-polarsh-subscriptions-license-keys-and-webhooks-2ekh)
-- [I built an open-source middleware library for validating and protecting LLM agent tool calls](https://dev.to/ahmed_samir_26/i-built-an-open-source-middleware-library-for-validating-and-protecting-llm-agent-tool-calls-22p6)
+- [Why a five-second FFmpeg segment lasted 250 frames on my workbench](https://dev.to/cimmy_su_ed9aa55ba124ef39/why-a-five-second-ffmpeg-segment-lasted-250-frames-on-my-workbench-3c1f)
+- [A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK holds](https://dev.to/chobonggi3/a-636-mb-dex-527-entries-zero-so-files-what-else-the-102-photo-size-reducer-apk-holds-87j)
+- [Two thumbnail jobs gave me 14 images each. Their last frames differed.](https://dev.to/cimmy_su_ed9aa55ba124ef39/two-thumbnail-jobs-gave-me-14-images-each-their-last-frames-differed-1pn7)
+- [How I built a pub quiz questions pipeline that checks every answer against Wikipedia](https://dev.to/jay_pubquizlab/how-i-built-a-pub-quiz-questions-pipeline-that-checks-every-answer-against-wikipedia-2fn6)
+- [Inspecting Delivery Events for Application Error Reports — Diagnosing Failed Checkout Requests Without Logging Secrets](https://dev.to/magnusnilsson2124/inspecting-delivery-events-for-application-error-reports-diagnosing-failed-checkout-requests-4l9m)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
