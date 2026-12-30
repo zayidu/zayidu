@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Planning a Computer Vision Project: 6 Decisions to Make Before You Train Anything](https://dev.to/lightanimation/planning-a-computer-vision-project-6-decisions-to-make-before-you-train-anything-3egf)
-- [5 ways to build a habit in 2027 &lpar;that&#39;s still alive in February&rpar;](https://dev.to/james_anderson_h/5-ways-to-build-a-habit-in-2027-thats-still-alive-in-february-2cem)
-- [Bedrock Prompt Caching: Supported Is Not a Hit, and the Break-Even Maths](https://dev.to/damogallagher/bedrock-prompt-caching-supported-is-not-a-hit-and-the-break-even-maths-5203)
-- [Why Your 24/7 Crypto Bot Bleeds Overnight: Time-of-Day Telemetry &amp; Order-Flow Clustering &lpar;Log #5&rpar;](https://dev.to/rmchel/why-your-247-crypto-bot-bleeds-overnight-time-of-day-telemetry-order-flow-clustering-log-5-3568)
-- [ISO 5–8 Semiconductor Laboratory Cleanrooms: What Changes Between Classes and What It Costs](https://dev.to/polaris-gcc/iso-5-8-semiconductor-laboratory-cleanrooms-what-changes-between-classes-and-what-it-costs-5cn7)
+- [I built Avatar Studio to stream in OBS with a mic and no webcam](https://dev.to/david_m/i-built-avatar-studio-to-stream-in-obs-with-a-mic-and-no-webcam-4o3k)
+- [Why Your CSS Styles Are Ignored](https://dev.to/dlewis95/why-your-css-styles-are-ignored-5d0m)
+- [How I built the personal statement opening generator in StatementLab](https://dev.to/jay_statementlab/how-i-built-the-personal-statement-opening-generator-in-statementlab-34ag)
+- [Four failures to test before you trust an API integration](https://dev.to/kashifmustafa_ak/four-failures-to-test-before-you-trust-an-api-integration-1h5f)
+- [My AI passed 10,000 chats. Then a reader asked if my fake customer ever says no.](https://dev.to/diya730/my-ai-passed-10000-chats-then-a-reader-asked-if-my-fake-customer-ever-says-no-10b4)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
