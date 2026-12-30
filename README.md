@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [10 Git Commands I Wish I&#39;d Learned in My First Year of CS](https://dev.to/pablo_moreno/10-git-commands-i-wish-id-learned-in-my-first-year-of-cs-h84)
-- [Make the AI Threat Model Cite the Code](https://dev.to/shubhamkumbhalkar/make-the-ai-threat-model-cite-the-code-dj6)
-- [ISO/IEC 25010](https://dev.to/daniel_11mitchell/isoiec-25010-3icf)
-- [ReelFarm Alternatives for App Founders: Done-for-You TikTok Slideshows and Tools Compared](https://dev.to/bruceferreiro/reelfarm-alternatives-for-app-founders-done-for-you-tiktok-slideshows-and-tools-compared-36od)
-- [Opening Start or File Explorer while you share your screen? Your recent files can come along &lpar;Windows 11&rpar;](https://dev.to/madobecraft/opening-start-or-file-explorer-while-you-share-your-screen-your-recent-files-can-come-along-3jh3)
+- [Planning a Computer Vision Project: 6 Decisions to Make Before You Train Anything](https://dev.to/lightanimation/planning-a-computer-vision-project-6-decisions-to-make-before-you-train-anything-3egf)
+- [5 ways to build a habit in 2027 &lpar;that&#39;s still alive in February&rpar;](https://dev.to/james_anderson_h/5-ways-to-build-a-habit-in-2027-thats-still-alive-in-february-2cem)
+- [Bedrock Prompt Caching: Supported Is Not a Hit, and the Break-Even Maths](https://dev.to/damogallagher/bedrock-prompt-caching-supported-is-not-a-hit-and-the-break-even-maths-5203)
+- [Why Your 24/7 Crypto Bot Bleeds Overnight: Time-of-Day Telemetry &amp; Order-Flow Clustering &lpar;Log #5&rpar;](https://dev.to/rmchel/why-your-247-crypto-bot-bleeds-overnight-time-of-day-telemetry-order-flow-clustering-log-5-3568)
+- [ISO 5–8 Semiconductor Laboratory Cleanrooms: What Changes Between Classes and What It Costs](https://dev.to/polaris-gcc/iso-5-8-semiconductor-laboratory-cleanrooms-what-changes-between-classes-and-what-it-costs-5cn7)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
