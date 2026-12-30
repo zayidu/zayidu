@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [I built Avatar Studio to stream in OBS with a mic and no webcam](https://dev.to/david_m/i-built-avatar-studio-to-stream-in-obs-with-a-mic-and-no-webcam-4o3k)
-- [Why Your CSS Styles Are Ignored](https://dev.to/dlewis95/why-your-css-styles-are-ignored-5d0m)
-- [How I built the personal statement opening generator in StatementLab](https://dev.to/jay_statementlab/how-i-built-the-personal-statement-opening-generator-in-statementlab-34ag)
-- [Four failures to test before you trust an API integration](https://dev.to/kashifmustafa_ak/four-failures-to-test-before-you-trust-an-api-integration-1h5f)
-- [My AI passed 10,000 chats. Then a reader asked if my fake customer ever says no.](https://dev.to/diya730/my-ai-passed-10000-chats-then-a-reader-asked-if-my-fake-customer-ever-says-no-10b4)
+- [How to Open and Check a DXF File Online Before You Cut, Print, or Send It Out](https://dev.to/ethancolecad/how-to-open-and-check-a-dxf-file-online-before-you-cut-print-or-send-it-out-2paf)
+- [CVE-2026-149566: assess administrator access and command execution risk](https://dev.to/katherinewestbrook/cve-2026-149566-assess-administrator-access-and-command-execution-risk-2ki9)
+- [I Directed AI Agents to Build in 2026. In 2027, I Want to Understand More of What They Build](https://dev.to/cristiandicen/i-directed-ai-agents-to-build-in-2026-in-2027-i-want-to-understand-more-of-what-they-build-27n2)
+- [Livewire 4.4.14 corrige ejecución remota de código: revisa tu app Laravel](https://dev.to/hlo21/livewire-4414-corrige-ejecucion-remota-de-codigo-revisa-tu-app-laravel-3ned)
+- [Top 10 bugs in C and C++ projects in 2026](https://dev.to/pvsdev/top-10-bugs-in-c-and-c-projects-in-2026-2noe)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
