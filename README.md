@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Closing a MonkeyAI Onboarding Ticket: Two Records, One Sign-In Check](https://dev.to/byteio_501/closing-a-monkeyai-onboarding-ticket-two-records-one-sign-in-check-3i81)
-- [How to refund a crypto payment in WooCommerce](https://dev.to/stablevoy/how-to-refund-a-crypto-payment-in-woocommerce-445k)
-- [Your prompt worked twice. Ship it? Bad idea.](https://dev.to/darianvoester/your-prompt-worked-twice-ship-it-bad-idea-1hmn)
-- [Why I built an offline Android LAN scanner in Rust instead of using Fing](https://dev.to/fabricnp/why-i-built-an-offline-android-lan-scanner-in-rust-instead-of-using-fing-5hj1)
-- [How I built an Android head-unit launcher with 433 3D car models](https://dev.to/vrumlauncher/how-i-built-an-android-head-unit-launcher-with-433-3d-car-models-2jcj)
+- [10 Git Commands I Wish I&#39;d Learned in My First Year of CS](https://dev.to/pablo_moreno/10-git-commands-i-wish-id-learned-in-my-first-year-of-cs-h84)
+- [Make the AI Threat Model Cite the Code](https://dev.to/shubhamkumbhalkar/make-the-ai-threat-model-cite-the-code-dj6)
+- [ISO/IEC 25010](https://dev.to/daniel_11mitchell/isoiec-25010-3icf)
+- [ReelFarm Alternatives for App Founders: Done-for-You TikTok Slideshows and Tools Compared](https://dev.to/bruceferreiro/reelfarm-alternatives-for-app-founders-done-for-you-tiktok-slideshows-and-tools-compared-36od)
+- [Opening Start or File Explorer while you share your screen? Your recent files can come along &lpar;Windows 11&rpar;](https://dev.to/madobecraft/opening-start-or-file-explorer-while-you-share-your-screen-your-recent-files-can-come-along-3jh3)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
