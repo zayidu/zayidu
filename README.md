@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Your leaderboard rank is not my workload: how to evaluate hosted LLM APIs](https://dev.to/mrchen1225/your-leaderboard-rank-is-not-my-workload-how-to-evaluate-hosted-llm-apis-2j44)
-- [Validating Markdown Frontmatter and Internal Links Before Publishing &lpar;Python + Git Pre-Commit Hook&rpar;](https://dev.to/educraftlab/validating-markdown-frontmatter-and-internal-links-before-publishing-python-git-pre-commit-hook-3pp8)
-- [Your Japanese client loved the mockup. That wasn&#39;t a yes](https://dev.to/ruta_lab/your-japanese-client-loved-the-mockup-that-wasnt-a-yes-38h2)
-- [My 2026 in Flutter: what we built, what you read, and thank you](https://dev.to/techwithsam/my-2026-in-flutter-what-we-built-what-you-read-and-thank-you-70)
-- [Record Bug Demos &amp; Voiceovers in Your Browser Without Loom Limits, Watermarks, or Cloud Uploads](https://dev.to/yusuf_kaya/record-bug-demos-voiceovers-in-your-browser-without-loom-limits-watermarks-or-cloud-uploads-5gch)
+- [Why Chrome Web Store Rejects HTML5 Canvas PNGs &lpar;And Writing a Pure-JS 24-Bit PNG24 Packager&rpar;](https://dev.to/onyxcodelab/why-chrome-web-store-rejects-html5-canvas-pngs-and-writing-a-pure-js-24-bit-png24-packager-1gmm)
+- [18 Prompt Injection Tests Your AI Agent Must Pass Before It Touches Payments](https://dev.to/dcarterops/18-prompt-injection-tests-your-ai-agent-must-pass-before-it-touches-payments-28p3)
+- [I built a 100% local Chrome extension that exports a page&#39;s :root CSS variables to CSS, Tailwind v4 @theme, and JSON](https://dev.to/nuli5/i-built-a-100-local-chrome-extension-that-exports-a-pages-root-css-variables-to-css-tailwind-v4-3fg6)
+- [Building UI Design Templates with v0: From Prompt to Component System](https://dev.to/promptedsite/building-ui-design-templates-with-v0-from-prompt-to-component-system-305e)
+- [Agentic Design Patterns: From LLM Prompts to Reliable Systems](https://dev.to/appexuk/agentic-design-patterns-from-llm-prompts-to-reliable-systems-3d38)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
