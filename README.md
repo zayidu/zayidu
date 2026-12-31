@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Open and Check a DXF File Online Before You Cut, Print, or Send It Out](https://dev.to/ethancolecad/how-to-open-and-check-a-dxf-file-online-before-you-cut-print-or-send-it-out-2paf)
-- [CVE-2026-149566: assess administrator access and command execution risk](https://dev.to/katherinewestbrook/cve-2026-149566-assess-administrator-access-and-command-execution-risk-2ki9)
-- [I Directed AI Agents to Build in 2026. In 2027, I Want to Understand More of What They Build](https://dev.to/cristiandicen/i-directed-ai-agents-to-build-in-2026-in-2027-i-want-to-understand-more-of-what-they-build-27n2)
-- [Livewire 4.4.14 corrige ejecución remota de código: revisa tu app Laravel](https://dev.to/hlo21/livewire-4414-corrige-ejecucion-remota-de-codigo-revisa-tu-app-laravel-3ned)
-- [Top 10 bugs in C and C++ projects in 2026](https://dev.to/pvsdev/top-10-bugs-in-c-and-c-projects-in-2026-2noe)
+- [I stopped making the LLM copy 500 tab IDs. The wait went from 45 seconds to 4](https://dev.to/tabzipsa/i-stopped-making-the-llm-copy-500-tab-ids-the-wait-went-from-45-seconds-to-4-4oaj)
+- [How I Built 5 Zero-Proxy, Official-API MCP Servers in Python &lpar;FastMCP + 256MB Stateless HTTP&rpar;](https://dev.to/tudou666/how-i-built-5-zero-proxy-official-api-mcp-servers-in-python-fastmcp-256mb-stateless-http-p4k)
+- [SysPilot reaches 100 Linux diagnostic tools](https://dev.to/satyammore/syspilot-reaches-100-linux-diagnostic-tools-44hc)
+- [I built an all-in-one feedback portal, AI help desk, and roadmap for SaaS teams](https://dev.to/_39c51ada0c1929768f6e3e/i-built-an-all-in-one-feedback-portal-ai-help-desk-and-roadmap-for-saas-teams-25lj)
+- [What Building a Zero-Budget Health App Taught Me About My 2027 Goals](https://dev.to/link_lee_70191b473c52b1f7/what-building-a-zero-budget-health-app-taught-me-about-my-2027-goals-l0e)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
