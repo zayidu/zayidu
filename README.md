@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [I stopped making the LLM copy 500 tab IDs. The wait went from 45 seconds to 4](https://dev.to/tabzipsa/i-stopped-making-the-llm-copy-500-tab-ids-the-wait-went-from-45-seconds-to-4-4oaj)
-- [How I Built 5 Zero-Proxy, Official-API MCP Servers in Python &lpar;FastMCP + 256MB Stateless HTTP&rpar;](https://dev.to/tudou666/how-i-built-5-zero-proxy-official-api-mcp-servers-in-python-fastmcp-256mb-stateless-http-p4k)
-- [SysPilot reaches 100 Linux diagnostic tools](https://dev.to/satyammore/syspilot-reaches-100-linux-diagnostic-tools-44hc)
-- [I built an all-in-one feedback portal, AI help desk, and roadmap for SaaS teams](https://dev.to/_39c51ada0c1929768f6e3e/i-built-an-all-in-one-feedback-portal-ai-help-desk-and-roadmap-for-saas-teams-25lj)
-- [What Building a Zero-Budget Health App Taught Me About My 2027 Goals](https://dev.to/link_lee_70191b473c52b1f7/what-building-a-zero-budget-health-app-taught-me-about-my-2027-goals-l0e)
+- [Your leaderboard rank is not my workload: how to evaluate hosted LLM APIs](https://dev.to/mrchen1225/your-leaderboard-rank-is-not-my-workload-how-to-evaluate-hosted-llm-apis-2j44)
+- [Validating Markdown Frontmatter and Internal Links Before Publishing &lpar;Python + Git Pre-Commit Hook&rpar;](https://dev.to/educraftlab/validating-markdown-frontmatter-and-internal-links-before-publishing-python-git-pre-commit-hook-3pp8)
+- [Your Japanese client loved the mockup. That wasn&#39;t a yes](https://dev.to/ruta_lab/your-japanese-client-loved-the-mockup-that-wasnt-a-yes-38h2)
+- [My 2026 in Flutter: what we built, what you read, and thank you](https://dev.to/techwithsam/my-2026-in-flutter-what-we-built-what-you-read-and-thank-you-70)
+- [Record Bug Demos &amp; Voiceovers in Your Browser Without Loom Limits, Watermarks, or Cloud Uploads](https://dev.to/yusuf_kaya/record-bug-demos-voiceovers-in-your-browser-without-loom-limits-watermarks-or-cloud-uploads-5gch)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
