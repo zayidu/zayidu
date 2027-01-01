@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [I built 15 small APIs for Arabic and Gulf developers — here&#39;s why](https://dev.to/mohamed_abdulla_c4c4e3426/i-built-15-small-apis-for-arabic-and-gulf-developers-heres-why-6o6)
-- [Hiring a Freelance Web Developer in Nepal: Real NPR Prices, Ownership Traps, and a Milestone Plan](https://dev.to/wilxondosm/hiring-a-freelance-web-developer-in-nepal-real-npr-prices-ownership-traps-and-a-milestone-plan-12d6)
-- [Compressing a PDF to a Target Size in the Browser with pdf.js and jsPDF](https://dev.to/resizekboffiical/compressing-a-pdf-to-a-target-size-in-the-browser-with-pdfjs-and-jspdf-4cd1)
-- [My malaria classifier leaked patients. Here&#39;s how I fixed it](https://dev.to/bocha/my-malaria-classifier-leaked-patients-heres-how-i-fixed-it-19oh)
-- [Schedule Posts at 9am Local All Year: Store Wall-Clock Slots and Resolve DST With Python&#39;s zoneinfo](https://dev.to/danidiemzy/schedule-posts-at-9am-local-all-year-store-wall-clock-slots-and-resolve-dst-with-pythons-zoneinfo-4adf)
+- [Day 26: Observability: tracing a run you can actually debug](https://dev.to/harshavardhan_katkam/day-26-observability-tracing-a-run-you-can-actually-debug-2bf5)
+- [What I learned building a terminal tool with Claude Code](https://dev.to/komiclabs/what-i-learned-building-a-terminal-tool-with-claude-code-3b9l)
+- [Loading the first street before the whole planet in a browser game](https://dev.to/zuse007/loading-the-first-street-before-the-whole-planet-in-a-browser-game-1g3c)
+- [Hello, 2027! Let&#39;s Build Better.](https://dev.to/kingice97/hello-2027-lets-build-better-2ejm)
+- [I patched a Flutter call plugin until my fork fell apart. Then I rewrote it.](https://dev.to/kennt_kim/i-patched-a-flutter-call-plugin-until-my-fork-fell-apart-then-i-rewrote-it-4034)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
