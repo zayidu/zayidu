@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Why Chrome Web Store Rejects HTML5 Canvas PNGs &lpar;And Writing a Pure-JS 24-Bit PNG24 Packager&rpar;](https://dev.to/onyxcodelab/why-chrome-web-store-rejects-html5-canvas-pngs-and-writing-a-pure-js-24-bit-png24-packager-1gmm)
-- [18 Prompt Injection Tests Your AI Agent Must Pass Before It Touches Payments](https://dev.to/dcarterops/18-prompt-injection-tests-your-ai-agent-must-pass-before-it-touches-payments-28p3)
-- [I built a 100% local Chrome extension that exports a page&#39;s :root CSS variables to CSS, Tailwind v4 @theme, and JSON](https://dev.to/nuli5/i-built-a-100-local-chrome-extension-that-exports-a-pages-root-css-variables-to-css-tailwind-v4-3fg6)
-- [Building UI Design Templates with v0: From Prompt to Component System](https://dev.to/promptedsite/building-ui-design-templates-with-v0-from-prompt-to-component-system-305e)
-- [Agentic Design Patterns: From LLM Prompts to Reliable Systems](https://dev.to/appexuk/agentic-design-patterns-from-llm-prompts-to-reliable-systems-3d38)
+- [Seven Predictions for AI in 2027 That I Am Willing to Be Wrong About](https://dev.to/faraz_farhan_83ed23a154a2/seven-predictions-for-ai-in-2027-that-i-am-willing-to-be-wrong-about-1gop)
+- [7 Ways to Ingest Structured Application Logs in Python — Diagnose Customer Failures with Correlation IDs](https://dev.to/killianberg5391/7-ways-to-ingest-structured-application-logs-in-python-diagnose-customer-failures-with-363k)
+- [The 4-Star Hotel Hotwire Hides Until You Pay — We Guessed It Right 93% of the Time](https://dev.to/knagymate/the-4-star-hotel-hotwire-hides-until-you-pay-we-guessed-it-right-93-of-the-time-29p0)
+- [沒有 GPU 也能做 AI 影片：雲端 Image-to-Video 入門指南](https://dev.to/freddyh_ai/mei-you-gpu-ye-neng-zuo-ai-ying-pian-yun-duan-image-to-video-ru-men-zhi-nan-5a85)
+- [2027 Marketplace API Spending Budget Audits in Small SaaS Admin Dashboards During Key Drills](https://dev.to/brennthorn8571/2027-marketplace-api-spending-budget-audits-in-small-saas-admin-dashboards-during-key-drills-49e0)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
