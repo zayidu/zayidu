@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Day 26: Observability: tracing a run you can actually debug](https://dev.to/harshavardhan_katkam/day-26-observability-tracing-a-run-you-can-actually-debug-2bf5)
-- [What I learned building a terminal tool with Claude Code](https://dev.to/komiclabs/what-i-learned-building-a-terminal-tool-with-claude-code-3b9l)
-- [Loading the first street before the whole planet in a browser game](https://dev.to/zuse007/loading-the-first-street-before-the-whole-planet-in-a-browser-game-1g3c)
-- [Hello, 2027! Let&#39;s Build Better.](https://dev.to/kingice97/hello-2027-lets-build-better-2ejm)
-- [I patched a Flutter call plugin until my fork fell apart. Then I rewrote it.](https://dev.to/kennt_kim/i-patched-a-flutter-call-plugin-until-my-fork-fell-apart-then-i-rewrote-it-4034)
+- [How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained](https://dev.to/calderhayes9638/how-to-record-user-consent-preferences-in-saas-settings-permission-ownership-explained-9ob)
+- [CVE-2026-162911: Distinguish the Caller-ID Risk From Other SIP Paths](https://dev.to/fredericktolliver/cve-2026-162911-distinguish-the-caller-id-risk-from-other-sip-paths-17p6)
+- [Save the Disagreement. Cut the Duplicate: A Practical CRM Deduplication Checklist](https://dev.to/oussamabuilds/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplication-checklist-2i00)
+- [7 settings your compose.yaml is missing on a home server](https://dev.to/max_homelab/7-settings-your-composeyaml-is-missing-on-a-home-server-35gh)
+- [Why a Small Code Completion Can Consume Thousands of Tokens](https://dev.to/mtbdorion/why-a-small-code-completion-can-consume-thousands-of-tokens-2894)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
