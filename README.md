@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Seven Predictions for AI in 2027 That I Am Willing to Be Wrong About](https://dev.to/faraz_farhan_83ed23a154a2/seven-predictions-for-ai-in-2027-that-i-am-willing-to-be-wrong-about-1gop)
-- [7 Ways to Ingest Structured Application Logs in Python — Diagnose Customer Failures with Correlation IDs](https://dev.to/killianberg5391/7-ways-to-ingest-structured-application-logs-in-python-diagnose-customer-failures-with-363k)
-- [The 4-Star Hotel Hotwire Hides Until You Pay — We Guessed It Right 93% of the Time](https://dev.to/knagymate/the-4-star-hotel-hotwire-hides-until-you-pay-we-guessed-it-right-93-of-the-time-29p0)
-- [沒有 GPU 也能做 AI 影片：雲端 Image-to-Video 入門指南](https://dev.to/freddyh_ai/mei-you-gpu-ye-neng-zuo-ai-ying-pian-yun-duan-image-to-video-ru-men-zhi-nan-5a85)
-- [2027 Marketplace API Spending Budget Audits in Small SaaS Admin Dashboards During Key Drills](https://dev.to/brennthorn8571/2027-marketplace-api-spending-budget-audits-in-small-saas-admin-dashboards-during-key-drills-49e0)
+- [I built 15 small APIs for Arabic and Gulf developers — here&#39;s why](https://dev.to/mohamed_abdulla_c4c4e3426/i-built-15-small-apis-for-arabic-and-gulf-developers-heres-why-6o6)
+- [Hiring a Freelance Web Developer in Nepal: Real NPR Prices, Ownership Traps, and a Milestone Plan](https://dev.to/wilxondosm/hiring-a-freelance-web-developer-in-nepal-real-npr-prices-ownership-traps-and-a-milestone-plan-12d6)
+- [Compressing a PDF to a Target Size in the Browser with pdf.js and jsPDF](https://dev.to/resizekboffiical/compressing-a-pdf-to-a-target-size-in-the-browser-with-pdfjs-and-jspdf-4cd1)
+- [My malaria classifier leaked patients. Here&#39;s how I fixed it](https://dev.to/bocha/my-malaria-classifier-leaked-patients-heres-how-i-fixed-it-19oh)
+- [Schedule Posts at 9am Local All Year: Store Wall-Clock Slots and Resolve DST With Python&#39;s zoneinfo](https://dev.to/danidiemzy/schedule-posts-at-9am-local-all-year-store-wall-clock-slots-and-resolve-dst-with-pythons-zoneinfo-4adf)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
