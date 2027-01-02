@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Stack Overflow 2026 Developer Survey Analysis: AI Agents, Verification &amp; Q&amp;A Shifts](https://dev.to/researcho/stack-overflow-2026-developer-survey-analysis-ai-agents-verification-qa-shifts-3fl9)
-- [I built a zero-backend CSV PDF Report tool that runs 100% in the browser &lpar;+ why I paired it with a $40 Fiverr automation test&rpar;](https://dev.to/dondwefact/i-built-a-zero-backend-csv-pdf-report-tool-that-runs-100-in-the-browser-why-i-paired-it-with-a-5gdg)
-- [Reflect Slow: I Found a Bad Number in My Own Prompt](https://dev.to/ron_dagdag/reflect-slow-i-found-a-bad-number-in-my-own-prompt-2851)
-- [My First Zenodo DOI, and the &#39;I&#39;m Not a Robot&#39; Box That Never Appeared](https://dev.to/hoelee/my-first-zenodo-doi-and-the-im-not-a-robot-box-that-never-appeared-27ig)
-- [Fewer Refusals Are Not the Whole Benchmark: Evaluating Abliterated LLMs for Security Work](https://dev.to/abliteratedai/fewer-refusals-are-not-the-whole-benchmark-evaluating-abliterated-llms-for-security-work-4fen)
+- [Checksum Divergences Between boto3 1.36+ and S3-Compatible Storage: Pitfalls, Diagnostics, and Building a Verification CLI](https://dev.to/toai/checksum-divergences-between-boto3-136-and-s3-compatible-storage-pitfalls-diagnostics-and-5flk)
+- [Building a Houseplant Symptom Checker: Why &#39;Yellow Leaves&#39; Has Five Different Causes](https://dev.to/zohaibrr16/building-a-houseplant-symptom-checker-why-yellow-leaves-has-five-different-causes-1h0c)
+- [The inverted Microsoft 365 Block credential trap &lpar;and Okta CSV gotchas&rpar; in quarterly access reviews](https://dev.to/cojenapps/the-inverted-microsoft-365-block-credential-trap-and-okta-csv-gotchas-in-quarterly-access-reviews-aj0)
+- [AI](https://dev.to/jamesives/ai-3cl1)
+- [Your code depends on APIs you don&#39;t control. Test it with one you do.](https://dev.to/edu2105/your-code-depends-on-apis-you-dont-control-test-it-with-one-you-do-4p5a)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
