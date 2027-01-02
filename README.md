@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained](https://dev.to/calderhayes9638/how-to-record-user-consent-preferences-in-saas-settings-permission-ownership-explained-9ob)
-- [CVE-2026-162911: Distinguish the Caller-ID Risk From Other SIP Paths](https://dev.to/fredericktolliver/cve-2026-162911-distinguish-the-caller-id-risk-from-other-sip-paths-17p6)
-- [Save the Disagreement. Cut the Duplicate: A Practical CRM Deduplication Checklist](https://dev.to/oussamabuilds/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplication-checklist-2i00)
-- [7 settings your compose.yaml is missing on a home server](https://dev.to/max_homelab/7-settings-your-composeyaml-is-missing-on-a-home-server-35gh)
-- [Why a Small Code Completion Can Consume Thousands of Tokens](https://dev.to/mtbdorion/why-a-small-code-completion-can-consume-thousands-of-tokens-2894)
+- [Stack Overflow 2026 Developer Survey Analysis: AI Agents, Verification &amp; Q&amp;A Shifts](https://dev.to/researcho/stack-overflow-2026-developer-survey-analysis-ai-agents-verification-qa-shifts-3fl9)
+- [I built a zero-backend CSV PDF Report tool that runs 100% in the browser &lpar;+ why I paired it with a $40 Fiverr automation test&rpar;](https://dev.to/dondwefact/i-built-a-zero-backend-csv-pdf-report-tool-that-runs-100-in-the-browser-why-i-paired-it-with-a-5gdg)
+- [Reflect Slow: I Found a Bad Number in My Own Prompt](https://dev.to/ron_dagdag/reflect-slow-i-found-a-bad-number-in-my-own-prompt-2851)
+- [My First Zenodo DOI, and the &#39;I&#39;m Not a Robot&#39; Box That Never Appeared](https://dev.to/hoelee/my-first-zenodo-doi-and-the-im-not-a-robot-box-that-never-appeared-27ig)
+- [Fewer Refusals Are Not the Whole Benchmark: Evaluating Abliterated LLMs for Security Work](https://dev.to/abliteratedai/fewer-refusals-are-not-the-whole-benchmark-evaluating-abliterated-llms-for-security-work-4fen)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
