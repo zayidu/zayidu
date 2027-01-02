@@ -194,11 +194,11 @@ Thanks for stopping by—have an amazing day! ✨
 <!-- # Blog posts -->
 
 <!-- BLOG-POST-LIST:START -->
-- [Checksum Divergences Between boto3 1.36+ and S3-Compatible Storage: Pitfalls, Diagnostics, and Building a Verification CLI](https://dev.to/toai/checksum-divergences-between-boto3-136-and-s3-compatible-storage-pitfalls-diagnostics-and-5flk)
-- [Building a Houseplant Symptom Checker: Why &#39;Yellow Leaves&#39; Has Five Different Causes](https://dev.to/zohaibrr16/building-a-houseplant-symptom-checker-why-yellow-leaves-has-five-different-causes-1h0c)
-- [The inverted Microsoft 365 Block credential trap &lpar;and Okta CSV gotchas&rpar; in quarterly access reviews](https://dev.to/cojenapps/the-inverted-microsoft-365-block-credential-trap-and-okta-csv-gotchas-in-quarterly-access-reviews-aj0)
-- [AI](https://dev.to/jamesives/ai-3cl1)
-- [Your code depends on APIs you don&#39;t control. Test it with one you do.](https://dev.to/edu2105/your-code-depends-on-apis-you-dont-control-test-it-with-one-you-do-4p5a)
+- [How Shazam Finds a Song by Throwing Most of It Away](https://dev.to/archstack/how-shazam-finds-a-song-by-throwing-most-of-it-away-47h9)
+- [Redis Branching](https://dev.to/mehmetakar/redis-branching-3h5p)
+- [Verifying Transactional SMS Messages in Account Notification Backends — A 4 Layer Workflow](https://dev.to/holdenfox8476/verifying-transactional-sms-messages-in-account-notification-backends-a-4-layer-workflow-lo3)
+- [Health Canada recalls Dose IQ and Arco X-rays over bundled software](https://dev.to/strongthium/health-canada-recalls-dose-iq-and-arco-x-rays-over-bundled-software-op4)
+- [The victory lap is the only lap my palm drives perfectly](https://dev.to/markjeff/the-victory-lap-is-the-only-lap-my-palm-drives-perfectly-377p)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- **zayidu/zayidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
